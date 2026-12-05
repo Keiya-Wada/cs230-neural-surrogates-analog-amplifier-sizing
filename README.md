@@ -1,4 +1,6 @@
-# Neural Surrogates for Analog Amplifier Sizing
+# GradSize
+
+**Using Deep Learning for Analog Circuit Design Optimization**
 
 This repository contains the code for our Stanford CS230 final project (see [Citation](#citation)). We train neural surrogates that predict an analog amplifier's gain, unity-gain bandwidth (UGBW), phase margin (PM) and power from its sizing, and use them in two settings. Every reported design result is checked with SPICE simulation.
 
@@ -8,7 +10,7 @@ This repository contains the code for our Stanford CS230 final project (see [Cit
 2. an AC classifier: is the frequency response acceptable?
 3. a regressor: the four metrics.
 
-With the weights frozen, gradient descent moves the ten inputs until the surrogate predicts that a request is met, and the best candidates are verified in ngspice (`code/inverse_design/`). The benchmark in `benchmark/` compares this with Bayesian optimization (BO) that simulates every candidate, on pre-registered hard requests.
+With the weights frozen, gradient descent moves the ten inputs until the surrogate predicts that a request is met, as in adversarial attacks, and the best candidates are verified in ngspice. We call this system **GradSize** (`code/inverse_design/`). The benchmark in `benchmark/` compares this with Bayesian optimization (BO) that simulates every candidate, on pre-registered hard requests.
 
 **Track B: topology as input.** We give the circuit's topology to the model and test whether it predicts amplifiers it has never seen, on 16 SKY130 transistor-level topologies and on Ckt-Bench-101 (4,541 behavioral op-amp topologies).
 
@@ -99,7 +101,8 @@ python models/track-a-final/predict.py --input models/track-a-final/example_inpu
 | Experiment | Result | Source |
 | --- | --- | --- |
 | Surrogate accuracy (test split, read once) | OP classifier: 7 errors on 1,500 designs (99.5%). AC classifier: 73 errors on 5,160 variants (98.6%). Regressor 99th-percentile error: gain 0.50 dB, UGBW 2.90%, PM 2.19°, power 0.16% | `models/track-a-final/README.md` |
-| Experiment I: first SPICE-verified design for 19 hard requests × 3 repeats (budget 300 runs) | Solved of 57 (median runs to first pass, total runs): **inverse design 51 (2, 102)**, BO from stored data 57 (4, 230), BO cold start 57 (58, 3,349). A post hoc zero-margin fallback raises inverse design to 52 | `benchmark/results/2026-12-02-exp1-exp2-v1/` |
+| Development requests (30, used during development, not held out) | All 30 solved; the first candidate passed for 29 (62 simulation runs in all) | `code/inverse_design/README.md` |
+| Experiment I: first SPICE-verified design for 19 hard requests × 3 repeats (budget 300 runs) | Solved of 57 (median runs to first pass, total runs): **GradSize 51 (2, 102)**, BO from stored data 57 (4, 230), BO cold start 57 (58, 3,349). A post hoc zero-margin fallback raises GradSize to 52 | `benchmark/results/2026-12-02-exp1-exp2-v1/` |
 | Experiment II: UGBW–power front, eight power caps (60–210 µW) | 155 of 240 candidates passed SPICE; hypervolume of the stored front +18.0%; best verified UGBW 2.1–2.9× the stored best at 60–145 µW, 1.07× at 210 µW | `benchmark/results/2026-12-02-exp1-exp2-v1/` |
 | Data coverage | Adding designs at two weak sizing edges cut regressor validation MSE by 37% (1.01×10⁻³ → 6.39×10⁻⁴) | `experiments/2026-11-24-regressor-targeted-edges-3seed/` |
 | Unseen-topology prediction (16 SKY130 topologies; Ckt-Bench-101, 4,541 topologies) | SKY130: 0 of 12 topology-aware model–target pairs meet the success rule; the GNN (M4) has the lowest unseen-topology gain MAE, 14.0 dB vs 22.5 dB for the training median (p = 0.01), and 6.8 dB on seen topologies. Ckt-Bench-101: 7 of 9 pairs pass; M4 lowers gain error 0.678 → 0.095, PM 0.980 → 0.619 and bandwidth 0.708 → 0.260 (benchmark units) | `experiments/2026-11-29-multi-topology-sizing/`, `experiments/2026-11-30-cktbench101/` |
@@ -134,12 +137,12 @@ Each experiment folder has a README with its question, protocol, commands and re
 
 ## Citation
 
-Huan Lu, Jason Su, Keiya Wada. *Neural Surrogates for Analog Amplifier Sizing: Fewer SPICE Calls on a Fixed Topology, Limited Transfer to Unseen Topologies.* Stanford CS230 final project, 2026.
+Jason Su, Huan Lu, Keiya Wada. *GradSize: Using Deep Learning for Analog Circuit Design Optimization.* Stanford CS230 final project, 2026.
 
 ```bibtex
-@misc{lu2026neuralsurrogates,
-  title  = {Neural Surrogates for Analog Amplifier Sizing: Fewer {SPICE} Calls on a Fixed Topology, Limited Transfer to Unseen Topologies},
-  author = {Lu, Huan and Su, Jason and Wada, Keiya},
+@misc{su2026gradsize,
+  title  = {{GradSize}: Using Deep Learning for Analog Circuit Design Optimization},
+  author = {Su, Jason and Lu, Huan and Wada, Keiya},
   year   = {2026},
   note   = {Stanford CS230 final project}
 }
@@ -151,4 +154,6 @@ The code in this repository is released under the MIT License (see [LICENSE](LIC
 
 ## Acknowledgments
 
-[AnalogGym](https://github.com/CODA-Team/AnalogGym) by CODA-Team, the [SkyWater SKY130 PDK](https://github.com/google/skywater-pdk), [ngspice](https://ngspice.sourceforge.io/), and the Stanford CS230 course staff.
+We thank our project mentor Bassem Akoush for his guidance, Markus Leibl (Technical University of Munich) for feedback on how to frame the problem, and Yash Suvidh Kankariya (CS230 course staff) for suggesting reinforcement learning during project office hours.
+
+This work builds on [AnalogGym](https://github.com/CODA-Team/AnalogGym) by CODA-Team, the [SkyWater SKY130 PDK](https://github.com/google/skywater-pdk), [ngspice](https://ngspice.sourceforge.io/), and the Stanford CS230 course staff.
