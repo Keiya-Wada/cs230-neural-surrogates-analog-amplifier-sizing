@@ -1,0 +1,17 @@
+circuit,nfet,pfet,caps,resistors,diode_connected,output_incident,internal_nodes,max_internal_degree
+amp_acbc,13,14,2,0,5,3,13,6
+amp_affc,16,14,2,0,5,4,15,8
+amp_az,10,11,2,3,3,3,12,5
+amp_azc,12,13,3,4,4,3,15,5
+amp_cfcc,12,12,1,0,4,3,12,6
+amp_clia,13,12,2,1,5,3,13,7
+amp_dacfc,16,21,2,0,4,3,20,8
+amp_dfcfc1,13,13,2,0,4,3,13,6
+amp_dfcfc2,13,13,2,0,4,3,13,7
+amp_iac,16,18,2,1,3,3,21,8
+amp_nmcf,12,12,2,0,4,4,12,6
+amp_nmcnr,12,12,2,1,4,3,13,6
+amp_pfc,12,12,2,0,4,3,12,6
+amp_raffc,12,12,2,0,4,3,12,7
+amp_smc,12,12,1,0,4,3,12,6
+amp_tcfc,14,18,2,0,4,4,19,7

@@ -1,0 +1,68 @@
+{
+  "experiment_id": "acq-v2v3v4e5a-12800-nmc0p5-trainval-torch",
+  "runs_root": "runs",
+  "data": {
+    "ml_dir": "data/generated/acq_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_trainval/ml"
+  },
+  "seeds": {
+    "select": 17,
+    "final": [
+      17,
+      29,
+      43
+    ]
+  },
+  "tasks": {
+    "classifier": {
+      "features": [
+        "W1_um",
+        "L1_um",
+        "W2_um",
+        "L2_um",
+        "W3_um",
+        "L3_um",
+        "Ibias_uA",
+        "C0_pF",
+        "C1_pF",
+        "R0_ohm"
+      ],
+      "label_key": "ac_acceptable",
+      "threshold": 0.5,
+      "model": {
+        "hidden": [
+          32,
+          32
+        ],
+        "activation": "relu",
+        "alpha": 0.01,
+        "dtype": "float64",
+        "device": "cpu",
+        "adam": {
+          "epochs": 500,
+          "batch_size": 64,
+          "learning_rate": 0.001,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08
+        },
+        "lbfgs": null
+      },
+      "select_grid": []
+    }
+  },
+  "instrumentation": {
+    "tensorboard": true,
+    "classifier": {
+      "eval_every": 1,
+      "checkpoint_every": 25
+    },
+    "warnings": {
+      "val_increase_frac": 0.05,
+      "patience_evals": 50,
+      "plateau_evals": 200,
+      "grad_norm": 1000.0
+    }
+  }
+}

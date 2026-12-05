@@ -1,0 +1,42 @@
+{
+  "dataset_name": "leung_nmcnr_fresh_7d",
+  "run_id": "FILL_IN",
+  "generated_at_utc": null,
+  "source": {
+    "analoggym_git_commit": "0a9d139",
+    "source_netlist_sha256": null,
+    "generated_testbench_sha256": null,
+    "pdk_corner": "tt",
+    "pdk_revision": null
+  },
+  "environment": {
+    "ngspice_version": null,
+    "python_version": null,
+    "machine": null
+  },
+  "configuration": {
+    "generator_yaml_sha256": null,
+    "validator_policy_version": "2.1.0",
+    "validator_policy_sha256": null
+  },
+  "sampling": {
+    "seed": 230,
+    "requested_samples": 10000,
+    "method": "latin_hypercube",
+    "origin": "new_generator_samples_only"
+  },
+  "conditions": {
+    "vdd_v": 1.8,
+    "temperature_c": 25.0
+  },
+  "split": {
+    "seed": 230,
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15,
+    "assignment_source": "newly_generated_sample_ids"
+  },
+  "is_template": true,
+  "dataset_mode": "from_scratch",
+  "output_run_directory": "data/generated/<RUN_ID>"
+}

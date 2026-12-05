@@ -1,0 +1,8 @@
+sample_id,subset,true_op_label,p_valid_ensemble,error_type
+v2-001671,v2_test_previously_used,1,0.364734581,valid_rejected
+v2-003724,v2_test_previously_used,0,0.506821957,invalid_accepted
+v2-004412,v2_test_previously_used,1,0.459084018,valid_rejected
+v2-004968,v2_test_previously_used,0,0.589404503,invalid_accepted
+v3-000223,v3_test_clean,0,0.560244262,invalid_accepted
+v3-001872,v3_test_clean,0,0.604180224,invalid_accepted
+v3-003200,v3_test_clean,1,0.0361263507,valid_rejected

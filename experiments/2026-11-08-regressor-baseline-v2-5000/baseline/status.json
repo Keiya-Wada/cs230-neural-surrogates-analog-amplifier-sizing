@@ -1,0 +1,14 @@
+{
+  "state": "completed",
+  "phase": "done",
+  "completed_epoch": 4000,
+  "created": "2026-11-08T16:25:27+00:00",
+  "updated": "2026-11-08T16:30:14+00:00",
+  "total_epochs": 4000,
+  "best_validation_loss": 0.0035350362850998596,
+  "best_validation_step": 4000,
+  "last_checkpoint": "final",
+  "elapsed_s": 285.62,
+  "final_validation_loss": 0.0035350362850998596,
+  "exported_rows": 40
+}

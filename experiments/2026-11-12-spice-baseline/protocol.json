@@ -1,0 +1,56 @@
+{
+  "protocol_name": "spice_only_optimization_baseline",
+  "protocol_version": "1.0.0",
+  "frozen_date": "2026-11-12",
+  "status": "documented assumptions, frozen before the full run",
+  "purpose": "Task #1 baseline: find a sizing that meets a performance target using only direct SPICE evaluations. Later gradient-based (#2) and RL (#3) experiments are compared on these targets, design space, success rule and cost accounting.",
+  "simulator": {
+    "generator_config": "data/generator/config/nmcnr_v2_5000.yaml",
+    "conditions": "SKY130 tt, 25 C, VDD 1.8 V, VCM 0.30 V, CL 10 pF unless the target overrides CL",
+    "ngspice": "47 (hpretl/iic-osic-tools image); cross-checked against committed ngspice 44.2 run cfd2124fc2, see runs/crosscheck_01 and README",
+    "validator": "OP policy 2.2.0 + measurement policy 2.3.0 (validator_v2_3.yaml), unchanged"
+  },
+  "design_space": {
+    "note": "10 variables = the November regressor inputs. Searched in normalized u in [0,1]^10 with log scaling of every variable. W/L/Ibias bounds = generator config; C0/C1 = generator 0.5-2x of AnalogGym defaults (5 pF, 3 pF); R0 bounds cover the committed archive range 344-37,654 ohm.",
+    "variables": {
+      "W1_um": [0.42, 8.0], "L1_um": [0.18, 8.0],
+      "W2_um": [0.42, 8.0], "L2_um": [0.18, 8.0],
+      "W3_um": [0.42, 8.0], "L3_um": [0.18, 8.0],
+      "Ibias_uA": [1.5, 6.0],
+      "C0_pF": [2.5, 10.0], "C1_pF": [1.5, 6.0],
+      "R0_ohm": [300.0, 40000.0]
+    },
+    "scale": "log"
+  },
+  "targets": {
+    "source_note": "Profiles from docs/briefs/2026-10-26-circuit-designer-brief.txt lines 59-88 (labelled illustrative there). Settling and overshoot are dropped: the generator runs DC+AC only, no transient. Ladder L0-L4 interpolates relaxed->balanced at 10 pF (gain/PM linear, UGBW log, power fixed 111.5 uW). archive_rows_passing = rows of committed run cfd2124fc2 regressor.jsonl (2,313 rows) meeting all four specs; informational only, the archive is NOT used by the optimizers.",
+    "list": [
+      {"id": "L0_relaxed10", "cl_pF": 10, "gain_db_min": 120.0,  "ugbw_hz_min": 500000.0,  "pm_deg_min": 60.0, "power_uw_max": 111.5, "archive_rows_passing": 346},
+      {"id": "L1",           "cl_pF": 10, "gain_db_min": 123.75, "ugbw_hz_min": 707106.8,  "pm_deg_min": 67.5, "power_uw_max": 111.5, "archive_rows_passing": 159},
+      {"id": "L2",           "cl_pF": 10, "gain_db_min": 127.5,  "ugbw_hz_min": 1000000.0, "pm_deg_min": 75.0, "power_uw_max": 111.5, "archive_rows_passing": 35},
+      {"id": "L3",           "cl_pF": 10, "gain_db_min": 131.25, "ugbw_hz_min": 1414213.6, "pm_deg_min": 82.5, "power_uw_max": 111.5, "archive_rows_passing": 9},
+      {"id": "L4_balanced",  "cl_pF": 10, "gain_db_min": 135.0,  "ugbw_hz_min": 2000000.0, "pm_deg_min": 90.0, "power_uw_max": 111.5, "archive_rows_passing": 0},
+      {"id": "fast",         "cl_pF": 10, "gain_db_min": 125.0,  "ugbw_hz_min": 4000000.0, "pm_deg_min": 60.0, "power_uw_max": 112.0, "archive_rows_passing": 1},
+      {"id": "high_gain",    "cl_pF": 10, "gain_db_min": 145.0,  "ugbw_hz_min": 1500000.0, "pm_deg_min": 60.0, "power_uw_max": 112.0, "archive_rows_passing": 0},
+      {"id": "relaxed_100pF","cl_pF": 100,"gain_db_min": 120.0,  "ugbw_hz_min": 500000.0,  "pm_deg_min": 60.0, "power_uw_max": 112.0, "archive_rows_passing": null}
+    ]
+  },
+  "success_rule": "OP-valid AND all four measurements trusted (regression_eligible, which excludes multiple unity crossings and suspect phase) AND gain>=min AND UGBW>=min AND PM>=min AND power<=max, from a fresh SPICE evaluation.",
+  "objective": {
+    "violation": "max(0,(gain_min-gain)/10dB) + max(0,log10(ugbw_min/ugbw)) + max(0,(pm_min-pm)/30deg) + max(0,power/power_max-1); 0 means pass",
+    "penalties": "DC not converged or evaluator error: 100. OP invalid: 10 + 0.5 x number of failed transistors. OP valid but a measurement untrusted: 5."
+  },
+  "optimizers": {
+    "random": "uniform in u-space, 8 batches of 16",
+    "cem": "diagonal Gaussian in u-space; generation 0 uniform (16); then 7 generations of 16 sampled from N(mu, sigma) clipped to [0,1]; elites = best 4; mu,sigma <- 0.3*old + 0.7*elite stats; sigma floor 0.02"
+  },
+  "budget": {
+    "evaluations_per_run": 128,
+    "batch_size": 16,
+    "seeds": [0, 1, 2],
+    "stop_rule": "stop after the batch in which the first success occurs; all evaluations in executed batches are charged",
+    "cost_units": "charged SPICE evaluations (1 DC job, plus 1 AC job only if OP-valid); wall time recorded but machine-dependent"
+  },
+  "reported_metrics": ["success (per target x optimizer x seed)", "evaluations to first success (index in charged order)", "charged evaluations", "DC and AC job counts", "best violation", "wall time"],
+  "not_claimed": "No global optimum, infeasibility, PVT, transient/settling, loaded-stability or hardware claims. 3 seeds are descriptive."
+}

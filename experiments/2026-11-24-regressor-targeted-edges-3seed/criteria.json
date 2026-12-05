@@ -1,0 +1,117 @@
+{
+  "A1_edges_paired_by_seed": {
+    "pass": true,
+    "detail": {
+      "old_val_narrow_W2": {
+        "17": {
+          "targeted": 0.0006764646058876598,
+          "baseline": 0.005826622698250173,
+          "pass": true
+        },
+        "29": {
+          "targeted": 0.0005702134807014359,
+          "baseline": 0.0024925064261965423,
+          "pass": true
+        },
+        "43": {
+          "targeted": 0.000520576033930026,
+          "baseline": 0.002975773752850724,
+          "pass": true
+        }
+      },
+      "old_val_short_L3": {
+        "17": {
+          "targeted": 0.0007518211353672694,
+          "baseline": 0.0022705652065019935,
+          "pass": true
+        },
+        "29": {
+          "targeted": 0.0007394569137942811,
+          "baseline": 0.0015666347117942977,
+          "pass": true
+        },
+        "43": {
+          "targeted": 0.00038873163297683025,
+          "baseline": 0.0020685948354160926,
+          "pass": true
+        }
+      },
+      "new_val_v4_all": {
+        "17": {
+          "targeted": 0.0023045934795290846,
+          "baseline": 0.006011748155211293,
+          "pass": true
+        },
+        "29": {
+          "targeted": 0.00556999469496063,
+          "baseline": 0.008086211226493627,
+          "pass": true
+        },
+        "43": {
+          "targeted": 0.0012900571585469766,
+          "baseline": 0.004687573716014994,
+          "pass": true
+        }
+      }
+    }
+  },
+  "A2_edges_beyond_seed_noise": {
+    "pass": true,
+    "detail": {
+      "old_val_narrow_W2": {
+        "targeted_mean": 0.0005890847068397072,
+        "baseline_min_seed": 0.0024925064261965423,
+        "pass": true
+      },
+      "old_val_short_L3": {
+        "targeted_mean": 0.0006266698940461269,
+        "baseline_min_seed": 0.0015666347117942977,
+        "pass": true
+      },
+      "new_val_v4_all": {
+        "targeted_mean": 0.003054881777678897,
+        "baseline_min_seed": 0.004687573716014994,
+        "pass": true
+      }
+    }
+  },
+  "B1_rest_not_worse": {
+    "pass": true,
+    "detail": {
+      "targeted_mean": 0.0006424328054310604,
+      "baseline_mean": 0.0006686413447467816,
+      "rel": -0.03919670765445493,
+      "pass": true
+    }
+  },
+  "B2_old_val_p99_guard": {
+    "pass": false,
+    "detail": {
+      "gain": {
+        "targeted_mean": 0.707587569597782,
+        "baseline_mean": 1.2921785793605145,
+        "rel": -0.45240729037006666,
+        "pass": true
+      },
+      "ugbw": {
+        "targeted_mean": 4.650619197497036,
+        "baseline_mean": 4.415555721924914,
+        "rel": 0.05323530952286326,
+        "pass": false
+      },
+      "pm": {
+        "targeted_mean": 3.5543744488328386,
+        "baseline_mean": 3.9198304694684776,
+        "rel": -0.09323260877789807,
+        "pass": true
+      },
+      "power": {
+        "targeted_mean": 0.2982508636594147,
+        "baseline_mean": 0.39988510015867434,
+        "rel": -0.25415859820466224,
+        "pass": true
+      }
+    }
+  },
+  "all_pass": false
+}

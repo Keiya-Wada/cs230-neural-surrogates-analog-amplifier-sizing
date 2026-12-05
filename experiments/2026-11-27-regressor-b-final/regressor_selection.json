@@ -1,0 +1,81 @@
+{
+  "task": "regressor",
+  "stage": "owner decision 2026-11-27 on validation evidence: model B (no grid search; train + val only, test not loaded)",
+  "decision": {
+    "date": "2026-11-27",
+    "by": "owner",
+    "quote": "Yes. I am going to select B, and going to target the tail issue with UGBW",
+    "freeze_request": "OK. Let's run the test set and froze the model. Next step will be integrating the two models",
+    "record": "docs/decisions.md, entry 2026-11-25 (regressor training data: add the high-alpha designs)"
+  },
+  "evidence": [
+    "experiments/2026-11-25-regressor-high-alpha",
+    "experiments/2026-11-27-ugbw-tail-diagnosis"
+  ],
+  "member_stage": "ha-C12k",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "member_run_ids": [
+    "ha-C12k-86db3fda-s17-20261125T183318Z-bda5",
+    "ha-C12k-86db3fda-s29-20261125T201940Z-f3d2",
+    "ha-C12k-86db3fda-s43-20261125T215941Z-9d78"
+  ],
+  "weights": "end-of-recipe checkpoints/final.pt (epoch 12000); not best.pt",
+  "ensemble_rule": "mean of the members' standardized outputs, then the train-fitted inverse transform",
+  "selected_model": {
+    "hidden": [
+      64,
+      64,
+      64
+    ],
+    "activation": "tanh",
+    "alpha": 0.0001,
+    "dtype": "float64",
+    "device": "cpu",
+    "adam": {
+      "epochs": 12000,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "schedule": {
+        "type": "constant_then_cosine",
+        "decay_start": 9000,
+        "min_lr": 1e-05
+      }
+    },
+    "lbfgs": null
+  },
+  "config": "code/circuit_torch/configs/nmcnr_v2v3v4e5a_12800_trainval.json",
+  "config_sha256": "04030e95f2f901aeee1c414cf6056ced5d24169a7ccef187cc6a761f6bcbdd34",
+  "data": {
+    "ml_dir": "data/generated/pooled_nmcnr_v2_v3_v4edges_v5a_12800_trainval/ml",
+    "validated_jsonl": "data/generated/pooled_nmcnr_v2_v3_v4edges_v5a_12800_trainval/validated/samples.jsonl"
+  },
+  "dataset_hashes": {
+    "classifier.jsonl": "d0a7bb4b16794a28b942d3f092046596f7bb2d33adabe06b830cf1dd94733800",
+    "regressor.jsonl": "b85a7cc3f172aad4d3ad93153b27c1748195a3a1be27e12dc71d3105ae4e14e0"
+  },
+  "split_hash": "2931cba35b7c0bd1708e269ed1af40c9fff5d9ac2a9a7cc8ab1d87ada56a3dd4",
+  "split_counts": {
+    "train": {
+      "rows": 23703,
+      "designs": 5424
+    },
+    "val": {
+      "rows": 5113,
+      "designs": 1172
+    },
+    "test": {
+      "rows": 0,
+      "designs": 0
+    }
+  },
+  "preprocessing_sha256": "7d1ed8bd17d6a03747c9b576662129cefdb1c124be94c7eafd2347d789be12e5"
+}

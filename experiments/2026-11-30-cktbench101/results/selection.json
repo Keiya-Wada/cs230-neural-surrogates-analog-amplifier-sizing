@@ -1,0 +1,1088 @@
+{
+ "M4_unseen_topology_0": {
+  "hp": {
+   "layers": 2,
+   "hidden": 128,
+   "wd": 0.0001
+  },
+  "epochs": 35,
+  "steps": 1120,
+  "selection": [
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 68,
+    "score": 0.355470210313797
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 68,
+    "score": 0.3537442982196808
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 35,
+    "score": 0.3327360451221466
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 35,
+    "score": 0.33465901017189026
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 42,
+    "score": 0.34328389167785645
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 47,
+    "score": 0.3441337049007416
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 33,
+    "score": 0.33785295486450195
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 23,
+    "score": 0.3454125225543976
+   }
+  ]
+ },
+ "M4_unseen_topology_1": {
+  "hp": {
+   "layers": 3,
+   "hidden": 128,
+   "wd": 0.0001
+  },
+  "epochs": 35,
+  "steps": 1120,
+  "selection": [
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 68,
+    "score": 0.365188330411911
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 68,
+    "score": 0.35813307762145996
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 49,
+    "score": 0.35800203680992126
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 48,
+    "score": 0.34888482093811035
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 51,
+    "score": 0.3615373373031616
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 40,
+    "score": 0.3663765490055084
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 35,
+    "score": 0.3443889617919922
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 35,
+    "score": 0.34953537583351135
+   }
+  ]
+ },
+ "M4_unseen_topology_2": {
+  "hp": {
+   "layers": 2,
+   "hidden": 128,
+   "wd": 0.0001
+  },
+  "epochs": 41,
+  "steps": 1312,
+  "selection": [
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 58,
+    "score": 0.35571613907814026
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 62,
+    "score": 0.3552473485469818
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 41,
+    "score": 0.3400113582611084
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 39,
+    "score": 0.34549233317375183
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 51,
+    "score": 0.34738990664482117
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 48,
+    "score": 0.3448253870010376
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 48,
+    "score": 0.3406951427459717
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 25,
+    "score": 0.3403186798095703
+   }
+  ]
+ },
+ "M4_unseen_topology_3": {
+  "hp": {
+   "layers": 2,
+   "hidden": 128,
+   "wd": 0.001
+  },
+  "epochs": 70,
+  "steps": 2240,
+  "selection": [
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 59,
+    "score": 0.3643752634525299
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 59,
+    "score": 0.3668639659881592
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 38,
+    "score": 0.3428206443786621
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 70,
+    "score": 0.3401643931865692
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 45,
+    "score": 0.35297802090644836
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 44,
+    "score": 0.3501291275024414
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 39,
+    "score": 0.34298038482666016
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 39,
+    "score": 0.34167978167533875
+   }
+  ]
+ },
+ "M4_unseen_topology_4": {
+  "hp": {
+   "layers": 3,
+   "hidden": 128,
+   "wd": 0.0001
+  },
+  "epochs": 31,
+  "steps": 992,
+  "selection": [
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 58,
+    "score": 0.3695838749408722
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 58,
+    "score": 0.36244985461235046
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 43,
+    "score": 0.348415732383728
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 43,
+    "score": 0.3477464020252228
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 40,
+    "score": 0.3622020184993744
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 43,
+    "score": 0.3597724139690399
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 31,
+    "score": 0.3462204933166504
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 44,
+    "score": 0.3492871820926666
+   }
+  ]
+ },
+ "M4_seen_topology_0": {
+  "hp": {
+   "layers": 3,
+   "hidden": 128,
+   "wd": 0.0001
+  },
+  "epochs": 72,
+  "steps": 1584,
+  "selection": [
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 76,
+    "score": 0.3149910867214203
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 151,
+    "score": 0.3068199157714844
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 56,
+    "score": 0.30295732617378235
+   },
+   {
+    "hp": {
+     "layers": 2,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 88,
+    "score": 0.2981441915035248
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.0001
+    },
+    "epochs": 73,
+    "score": 0.3089810907840729
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 64,
+     "wd": 0.001
+    },
+    "epochs": 137,
+    "score": 0.306292325258255
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.0001
+    },
+    "epochs": 72,
+    "score": 0.2928202450275421
+   },
+   {
+    "hp": {
+     "layers": 3,
+     "hidden": 128,
+     "wd": 0.001
+    },
+    "epochs": 74,
+    "score": 0.2936207950115204
+   }
+  ]
+ },
+ "M3_unseen_topology_0": {
+  "hp": {
+   "width": 128,
+   "depth": 3,
+   "wd": 0.001
+  },
+  "epochs": 22,
+  "steps": 704,
+  "selection": [
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 44,
+    "score": 0.5604237914085388
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 44,
+    "score": 0.5606124401092529
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 28,
+    "score": 0.556224524974823
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 35,
+    "score": 0.5556820034980774
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 35,
+    "score": 0.5591644644737244
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 35,
+    "score": 0.559586226940155
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 22,
+    "score": 0.5548756718635559
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 22,
+    "score": 0.5542774796485901
+   }
+  ]
+ },
+ "M3_unseen_topology_1": {
+  "hp": {
+   "width": 128,
+   "depth": 3,
+   "wd": 0.001
+  },
+  "epochs": 22,
+  "steps": 704,
+  "selection": [
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 50,
+    "score": 0.576698362827301
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 49,
+    "score": 0.5772027373313904
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 37,
+    "score": 0.5777536630630493
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 37,
+    "score": 0.5770868062973022
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 22,
+    "score": 0.5803468227386475
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 22,
+    "score": 0.5797936320304871
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 22,
+    "score": 0.5755259990692139
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 22,
+    "score": 0.5750301480293274
+   }
+  ]
+ },
+ "M3_unseen_topology_2": {
+  "hp": {
+   "width": 128,
+   "depth": 3,
+   "wd": 0.0001
+  },
+  "epochs": 20,
+  "steps": 640,
+  "selection": [
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 72,
+    "score": 0.564765214920044
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 72,
+    "score": 0.5643047094345093
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 40,
+    "score": 0.5629819631576538
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 33,
+    "score": 0.563454806804657
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 45,
+    "score": 0.565958559513092
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 45,
+    "score": 0.565496027469635
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 19,
+    "score": 0.561951220035553
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 19,
+    "score": 0.5633054971694946
+   }
+  ]
+ },
+ "M3_unseen_topology_3": {
+  "hp": {
+   "width": 128,
+   "depth": 3,
+   "wd": 0.001
+  },
+  "epochs": 28,
+  "steps": 896,
+  "selection": [
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 63,
+    "score": 0.5623213648796082
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 63,
+    "score": 0.5622460246086121
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 41,
+    "score": 0.5643997192382812
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 41,
+    "score": 0.5630044341087341
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 41,
+    "score": 0.5628332495689392
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 34,
+    "score": 0.5621580481529236
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 28,
+    "score": 0.5581719279289246
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 28,
+    "score": 0.5575721859931946
+   }
+  ]
+ },
+ "M3_unseen_topology_4": {
+  "hp": {
+   "width": 128,
+   "depth": 3,
+   "wd": 0.001
+  },
+  "epochs": 20,
+  "steps": 640,
+  "selection": [
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 49,
+    "score": 0.5953701138496399
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 49,
+    "score": 0.5948970913887024
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 31,
+    "score": 0.592393696308136
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 31,
+    "score": 0.5918628573417664
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 45,
+    "score": 0.5942636132240295
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 39,
+    "score": 0.5936474204063416
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 21,
+    "score": 0.5913591384887695
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 18,
+    "score": 0.5912768244743347
+   }
+  ]
+ },
+ "M3_seen_topology_0": {
+  "hp": {
+   "width": 64,
+   "depth": 3,
+   "wd": 0.001
+  },
+  "epochs": 57,
+  "steps": 1254,
+  "selection": [
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 53,
+    "score": 0.521108090877533
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 53,
+    "score": 0.5204706788063049
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 68,
+    "score": 0.5136411786079407
+   },
+   {
+    "hp": {
+     "width": 64,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 57,
+    "score": 0.5126262903213501
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.0001
+    },
+    "epochs": 41,
+    "score": 0.5214881300926208
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 2,
+     "wd": 0.001
+    },
+    "epochs": 41,
+    "score": 0.521490752696991
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.0001
+    },
+    "epochs": 28,
+    "score": 0.5207058191299438
+   },
+   {
+    "hp": {
+     "width": 128,
+     "depth": 3,
+     "wd": 0.001
+    },
+    "epochs": 28,
+    "score": 0.5211306214332581
+   }
+  ]
+ },
+ "M0_unseen_topology_0": {},
+ "M0_unseen_topology_1": {},
+ "M0_unseen_topology_2": {},
+ "M0_unseen_topology_3": {},
+ "M0_unseen_topology_4": {},
+ "M1_unseen_topology_0": {
+  "alphas": [
+   0.1,
+   0.1,
+   0.1
+  ]
+ },
+ "M1_unseen_topology_1": {
+  "alphas": [
+   0.1,
+   100.0,
+   0.1
+  ]
+ },
+ "M1_unseen_topology_2": {
+  "alphas": [
+   0.1,
+   100.0,
+   0.1
+  ]
+ },
+ "M1_unseen_topology_3": {
+  "alphas": [
+   0.1,
+   0.1,
+   0.1
+  ]
+ },
+ "M1_unseen_topology_4": {
+  "alphas": [
+   0.1,
+   100.0,
+   0.1
+  ]
+ },
+ "M2_unseen_topology_0": {
+  "alphas": [
+   0.1,
+   0.1,
+   0.1
+  ]
+ },
+ "M2_unseen_topology_1": {
+  "alphas": [
+   0.1,
+   10.0,
+   0.1
+  ]
+ },
+ "M2_unseen_topology_2": {
+  "alphas": [
+   0.1,
+   100.0,
+   100.0
+  ]
+ },
+ "M2_unseen_topology_3": {
+  "alphas": [
+   0.1,
+   0.1,
+   0.1
+  ]
+ },
+ "M2_unseen_topology_4": {
+  "alphas": [
+   0.1,
+   100.0,
+   100.0
+  ]
+ },
+ "M0_seen_topology_0": {},
+ "M1_seen_topology_0": {
+  "alphas": [
+   0.1,
+   100.0,
+   100.0
+  ]
+ },
+ "M2_seen_topology_0": {
+  "alphas": [
+   0.1,
+   0.1,
+   100.0
+  ]
+ }
+}

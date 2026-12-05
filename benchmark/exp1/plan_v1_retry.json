@@ -1,0 +1,13 @@
+{
+ "name": "exp1_v1_retry",
+ "description": "Experiment I, the owner's retry amendment of 2026-12-02 (benchmark/exp1/README.md, 'Amendment: retries with new starting points'): the system's v1 jobs on requests that are feasible in principle and that ended after three rounds without a new candidate, run again with up to five retries. Same seeds, budgets and settings as plan_v1.json; rounds 0-2 must reproduce v1.",
+ "requests": {
+  "path": "benchmark/requests/hard_v1.json",
+  "sha256": "2005796cbcc3603ff3058de138e48432087472c97c395759ca34bbf9df530559"
+ },
+ "out": "runs/benchmark/exp1_v1_retry",
+ "jobs": [
+  {"task": "T1", "methods": ["system"], "repeats": 3, "budget": 300, "request_ids": ["hard-t40-05", "hard-t40-07"]},
+  {"task": "T3", "methods": ["system"], "repeats": 1, "budget": 100, "request_ids": ["hard-t40-01", "hard-t40-05"]}
+ ]
+}

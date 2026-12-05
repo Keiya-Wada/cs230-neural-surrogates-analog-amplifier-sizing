@@ -1,0 +1,12 @@
+simulated designs (evaluation records): inside the box and on the grids?
+  exp1_v1/bo_cold          2884 designs, outside the box 0, off the grids 0
+  exp1_v1/bo_init           947 designs, outside the box 0, off the grids 0
+  exp1_v1/system           1171 designs, outside the box 0, off the grids 0
+  exp2_v1/mobo              240 designs, outside the box 0, off the grids 0
+  exp2_v1/system            240 designs, outside the box 0, off the grids 0
+  total 5482 designs, outside the box 0, off the grids 0
+
+T1 first passing designs (exp1_v1), inputs exactly at a bound:
+  system   51 passing designs; at a bound: {'C0_pF': 14, 'C1_pF': 28, 'Ibias_uA': 8, 'W1_um': 1, 'W2_um': 1, 'W3_um': 3}
+  bo_init  57 passing designs; at a bound: {'C0_pF': 35, 'C1_pF': 44, 'Ibias_uA': 15}
+  bo_cold  57 passing designs; at a bound: {'C0_pF': 42, 'C1_pF': 35, 'Ibias_uA': 15, 'L1_um': 5, 'L2_um': 6, 'W1_um': 4, 'W2_um': 4, 'W3_um': 6}

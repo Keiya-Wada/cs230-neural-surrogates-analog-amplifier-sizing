@@ -1,0 +1,74 @@
+# Policy for fresh data generation: 24-transistor OP checks and strict measurement quality.
+policy_version: '2.1.0'
+circuit: Leung_NMCNR_Pin_3
+source_netlist: AnalogGym/Amplifier/spice_netlist/Leung_NMCNR_Pin_3
+inputs:
+  required: [W1_um, L1_um, W2_um, L2_um, W3_um, L3_um, Ibias_uA]
+  strictly_positive: true
+# Explicit .op convergence evidence from the collector is required.
+# Warning messages from intermediate GMIN/source-stepping attempts alone do
+# not mean DC failure if the final .op solution succeeded.
+dc_convergence:
+  require_zero_returncode: true
+  require_solution_present: true
+
+# Device types/terminal nets transcribed from CODA-Team/AnalogGym main.
+# For reproducibility, run --netlist against your pinned checkout before production.
+operating_point:
+  policy: all_24_on_in_saturation
+  expected_instance: xop5
+  expected_temperature_c: 25.0
+  temperature_tolerance_c: 0.1
+  min_overdrive_v: 0.0        # heuristic: require VGS > VTH (or VSG > |VTH|)
+  min_saturation_margin_v: 0.01  # experiment default, NOT PDK-certified
+  min_abs_drain_current_a: 1.0e-12
+  require_model_vdsat: true  # unknown without model-reported VDSAT
+  shared_net_voltage_tolerance_v: 1.0e-5
+  # xop5 pin mapping in the original DC power/operating-point testbench.
+  pin_aliases: {GNDA: vss, VDDA: vdddc, VINN: vout6, VINP: opin, VOUT: vout6}
+  devices:
+    xm0:  {type: pmos, terminals: [net013, net013, VDDA, VDDA]}
+    xm1:  {type: pmos, terminals: [VB4, net013, VDDA, VDDA]}
+    xm2:  {type: pmos, terminals: [DM_1, net013, VDDA, VDDA]}
+    xm3:  {type: pmos, terminals: [VB3, net013, VDDA, VDDA]}
+    xm4:  {type: pmos, terminals: [net31, net013, VDDA, VDDA]}
+    xm5:  {type: pmos, terminals: [VOUTN, VOUTN, VDDA, VDDA]}
+    xm6:  {type: pmos, terminals: [net050, VOUTN, VDDA, VDDA]}
+    xm7:  {type: pmos, terminals: [net049, net013, VDDA, VDDA]}
+    xm8:  {type: pmos, terminals: [DM_2, VINN, net31, net31]}
+    xm9:  {type: pmos, terminals: [net063, VINP, net31, net31]}
+    xm10: {type: pmos, terminals: [net043, net050, VDDA, VDDA]}
+    xm11: {type: pmos, terminals: [VOUT, net013, VDDA, VDDA]}
+    xm12: {type: nmos, terminals: [VB4, VB3, net54, GNDA]}
+    xm13: {type: nmos, terminals: [DM_1, VB3, net56, GNDA]}
+    xm14: {type: nmos, terminals: [VB3, VB3, GNDA, GNDA]}
+    xm15: {type: nmos, terminals: [VOUTN, VB3, DM_2, GNDA]}
+    xm16: {type: nmos, terminals: [net050, VB3, net063, GNDA]}
+    xm17: {type: nmos, terminals: [net54, VB4, GNDA, GNDA]}
+    xm18: {type: nmos, terminals: [net56, VB4, GNDA, GNDA]}
+    xm19: {type: nmos, terminals: [DM_2, VB4, GNDA, GNDA]}
+    xm20: {type: nmos, terminals: [net063, VB4, GNDA, GNDA]}
+    xm21: {type: nmos, terminals: [net043, net043, GNDA, GNDA]}
+    xm22: {type: nmos, terminals: [net049, net043, GNDA, GNDA]}
+    xm23: {type: nmos, terminals: [VOUT, net049, GNDA, GNDA]}
+
+ac:
+  trace_kind: open_loop_gain
+  min_points: 30
+  max_log10_frequency_step: 0.11 # <= 0.11 decades between samples (~10/dec)
+  max_low_frequency_hz: 0.11 # low-frequency gain measured ~0.1 Hz, consistent with TB
+  phase_margin_method: 180_plus_unwrapped_phase_degrees
+  require_feedback_sign_calibrated: true
+  reject_crossing_at_sweep_boundary: true
+  require_downward_unity_crossing: true
+  phase_margin_bounds_deg: [-180.0, 360.0]
+
+power:
+  expected_voltage_source: VVDDdc
+  expected_instance: xop5
+  expected_temperature_c: 25.0
+  temperature_tolerance_c: 0.1
+  expected_supply_voltage_v: 1.8
+  supply_voltage_tolerance_v: 0.001
+  require_positive_power: true
+

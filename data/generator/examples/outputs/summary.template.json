@@ -1,0 +1,23 @@
+{
+  "dataset_name": "leung_nmcnr_fresh_7d",
+  "total_designs": null,
+  "dc_converged": null,
+  "dc_failed_or_unknown": null,
+  "op_valid": null,
+  "op_invalid": null,
+  "op_unknown": null,
+  "measurement_valid_among_op_valid": null,
+  "measurement_invalid_among_op_valid": null,
+  "multiple_unity_crossings": null,
+  "classifier_rows": null,
+  "regressor_rows": null,
+  "per_split_counts": {
+    "train": null,
+    "val": null,
+    "test": null
+  },
+  "failure_reason_counts": {},
+  "is_template": true,
+  "dataset_mode": "from_scratch",
+  "newly_sampled_designs": null
+}

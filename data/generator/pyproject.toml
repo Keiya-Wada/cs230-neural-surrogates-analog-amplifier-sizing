@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "analoggym-dataset-generator-fresh"
+version = "0.3.0"
+description = "From-scratch AnalogGym/ngspice dataset generator with the v2.1 result validator"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0", "numpy>=1.24", "analoggym-result-validator"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "validator/tests"]
+markers = ["ngspice: needs ngspice, the SKY130 PDK and the pinned AnalogGym checkout (see .env)"]

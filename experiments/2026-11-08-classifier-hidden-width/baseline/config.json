@@ -1,0 +1,106 @@
+{
+  "task": "classifier",
+  "stage": "compare",
+  "seed": 17,
+  "config_name": "fe578cbb",
+  "model": {
+    "hidden": [
+      128,
+      128
+    ],
+    "activation": "relu",
+    "alpha": 0.01,
+    "dtype": "float64",
+    "device": "cpu",
+    "adam": {
+      "epochs": 500,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08
+    },
+    "lbfgs": null
+  },
+  "architecture": {
+    "layers": [
+      7,
+      128,
+      128,
+      1
+    ],
+    "activation": "relu",
+    "output": "logit -> sigmoid",
+    "library": "PyTorch 2.15.0+cpu",
+    "dtype": "float64",
+    "init": "Glorot uniform (scikit-learn convention)"
+  },
+  "features": [
+    "W1_um",
+    "L1_um",
+    "W2_um",
+    "L2_um",
+    "W3_um",
+    "L3_um",
+    "Ibias_uA"
+  ],
+  "targets": [],
+  "threshold": 0.5,
+  "engine_version": "torch-mlp/1",
+  "dataset_hashes": {
+    "classifier.jsonl": "fd9c0191c5678735bc59d2415b9078a3631ad6d1f2ff41f801b8f1dd191d2643",
+    "regressor.jsonl": "c07ed20bfcf28f5404a6a02e514370b825ed99eb9d9a1c4668fd5810a291e3c0"
+  },
+  "split_hash": "eb99063518b2ae892468ce53a855b78d28e4fe4c9f5bff3aa718141a1a7a9f1c",
+  "split_counts": {
+    "train": {
+      "rows": 700,
+      "designs": 700
+    },
+    "val": {
+      "rows": 150,
+      "designs": 150
+    },
+    "test": {
+      "rows": 150,
+      "designs": 150
+    }
+  },
+  "splits_loaded": [
+    "train",
+    "val"
+  ],
+  "preprocessing_sha256": "3077b8dc1ab14ea6a872130059f2342ff219ce1fe50d6672f2aaf15fee57aad6",
+  "instrumentation": {
+    "eval_every": 10,
+    "checkpoint_every": 25,
+    "warnings": {
+      "val_increase_frac": 0.05,
+      "patience_evals": 5,
+      "plateau_evals": 20,
+      "grad_norm": 1000.0
+    },
+    "tensorboard": true
+  },
+  "data": {
+    "ml_dir": "data/generated/20261027T174038Z_cfd2124fc2/ml",
+    "validated_jsonl": "data/generated/20261027T174038Z_cfd2124fc2/validated/samples.jsonl"
+  },
+  "code": {
+    "git_commit": "98542690547234e17cb436cb0908131c70b0bb84",
+    "circuit_torch_dirty": true
+  },
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.3.5",
+    "torch": "2.15.0+cpu",
+    "torch_threads": 16,
+    "cuda_available": false
+  },
+  "experiment_id": "nmcnr-v1-1000-torch",
+  "run_id": "compare-fe578cbb-s17-20261030T175109Z-7325",
+  "training_fingerprint": "99c928866fb8ecf2529562126d7cffcf9fc0d4c049555894f92d755c0977ecbb"
+}

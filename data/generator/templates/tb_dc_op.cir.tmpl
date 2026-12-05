@@ -1,0 +1,27 @@
+* DC operating-point job: {{CIRCUIT}} sample {{SAMPLE_ID}}
+* Derived from AnalogGym TB_Amplifier_ACDC.cir "DC ALL TB" (xop5 unity-gain buffer, VVDDdc supply).
+* Rendered by analoggym_generator.netlist_builder; do not edit by hand.
+{{INCLUDES}}
+.param supply_voltage={{VDD}}
+.param vcm_v={{VCM}}
+.param PARAM_CLOAD={{CLOAD}}
+.temp {{TEMP}}
+{{EXTRA_OPTIONS}}
+V2 vss 0 0
+Vindc opin 0 'vcm_v'
+VVDDdc VDDdc 0 'supply_voltage'
+xop5 vss vdddc vout6 opin vout6 {{SUBCKT}}
+Cload5 vout6 0 'PARAM_CLOAD'
+* Temperature evidence: v(tprobe) equals the simulator temperature in Celsius.
+Btprobe tprobe 0 V=temper
+
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=12
+op
+* Every wrdata starts with v(tprobe): it exists only in a solved op plot, so a failed
+* .op writes no solution files (device @-parameters alone would print stale values).
+{{WRDATA}}
+.endc
+.end

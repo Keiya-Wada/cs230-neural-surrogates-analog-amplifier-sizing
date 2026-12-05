@@ -1,0 +1,18 @@
+{
+  "sample_id": "SYNTHETIC_ONLY_000",
+  "split": "train",
+  "inputs": {
+    "W1_um": 1.1,
+    "L1_um": 0.5,
+    "W2_um": 1.2,
+    "L2_um": 0.8,
+    "W3_um": 2.0,
+    "L3_um": 1.0,
+    "Ibias_uA": 3.0
+  },
+  "op_label": 1,
+  "policy_version": "2.1.0",
+  "source": "SYNTHETIC_EXAMPLE_ONLY",
+  "run_id": "<RUN_ID>",
+  "dataset_mode": "from_scratch"
+}

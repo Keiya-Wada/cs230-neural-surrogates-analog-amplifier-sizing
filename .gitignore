@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+.pytest_cache/
+*.zip
+*.tar.gz
+
+# Local AnalogGym generator runs (large; not committed)
+data/generated/
+
+# Monitored training runs (checkpoints, event files); large and machine-generated
+/runs/
+
+# Local-only scratch files (templates, downloads)
+/tmp/

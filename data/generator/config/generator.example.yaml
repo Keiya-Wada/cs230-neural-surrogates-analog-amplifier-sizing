@@ -1,0 +1,219 @@
+# FROM-SCRATCH GENERATOR CONFIGURATION.
+# Paths are relative to the project root. ${VAR} and ${VAR:-default} are expanded from the
+# environment and from the project's .env file (already-set environment variables win).
+# Choose one source revision for reproducibility; verify its connectivity locally.
+project:
+  name: leung_nmcnr_fresh_7d
+  dataset_mode: from_scratch    # sampler creates every real input; no imported samples
+  circuit: Leung_NMCNR_Pin_3
+  generator_version: '0.3.0'
+  seed: 230
+
+sources:
+  analoggym_root: '${ANALOGGYM_ROOT:-third_party/AnalogGym}'
+  expected_analoggym_commit: '0a9d139'
+  circuit_netlist: AnalogGym/Amplifier/spice_netlist/Leung_NMCNR_Pin_3
+  design_variables: AnalogGym/Amplifier/design_variables/Leung_NMCNR_Pin_3
+  testbench: AnalogGym/Amplifier/amp_spice_testbench/TB_Amplifier_ACDC.cir
+  # Directory that contains libs.tech/ngspice (e.g. the unzipped AnalogGym PDK/sky130_pdk.zip).
+  pdk_root: '${SKY130_PDK_ROOT}'
+  pdk_corner: tt
+  # Corner library included like the AnalogGym ACDC testbench does; {corner} is substituted.
+  pdk_model_lib: libs.tech/ngspice/corners/{corner}.spice
+
+circuit_conditions:
+  vdd_v: 1.8
+  temperature_c: 25.0
+  # Input common mode: AnalogGym's default for this amplifier, VCM = 300m in
+  # design_variables/Leung_NMCNR_Pin_3 (vcm_source: design_variables). The ACDC testbench
+  # instead uses VCM_ratio = 0.25 -> 0.45 V (vcm_source: testbench, vcm_v: 0.45).
+  # VCM changes the DC operating point (e.g. xm4 tail headroom), unlike CL.
+  vcm_source: design_variables
+  vcm_v: 0.30
+  # Load capacitance: AnalogGym's default for this amplifier, CLOAD = 10 pF in
+  # design_variables/Leung_NMCNR_Pin_3 (cload_source: design_variables). The ACDC testbench
+  # instead uses PARAM_CLOAD = 500 pF (cload_source: testbench). With 500 pF no 0.5-2x
+  # compensation variant was stable; with 10 pF, 27/30 pilot designs reach PM >= 45 deg
+  # (BUILD_CHECKLIST Phase 7).
+  cload_source: design_variables
+  cload_f: 10.0e-12
+  # Freeze all other transistor sizing and all compensation/load settings.
+  freeze_unlisted_parameters: true
+  # Verify these against the pinned testbench; no implicit guesses.
+  reference_bench_verified: false   # true skips the source comparison of vdd/vcm_v/cload_f
+
+sampling:
+  n_samples: 1000      # NEW sampled designs (first NN experiment; ~56% OP-valid -> ~560 x 4 AC runs)
+  method: latin_hypercube     # latin_hypercube | uniform_random
+  seed: 230
+  input_source: sampler_only   # never load external datasets, labels or synthetic fixtures
+  enforce_device_geometry_constraints: true   # W >= 0.42 um, L >= 0.15 um (SKY130 01v8 model bins)
+  # Sampled W/L are rounded to the 5 nm manufacturing grid; Ibias to 1 nA.
+  geometry_grid_um: 0.005
+  current_grid_uA: 0.001
+  # Bounds are experimental—not process-certified or guaranteed to converge.
+  variables:
+    W1_um:
+      min: 0.42
+      max: 8.0
+      spice_parameter: MOSFET_8_2_W_gm1_PMOS
+      applies_to: [xm8, xm9]
+    L1_um:
+      min: 0.18
+      max: 8.0
+      spice_parameter: MOSFET_8_2_L_gm1_PMOS
+      applies_to: [xm8, xm9]
+    W2_um:
+      min: 0.42
+      max: 8.0
+      spice_parameter: MOSFET_10_1_W_gm2_PMOS
+      applies_to: [xm10]
+    L2_um:
+      min: 0.18
+      max: 8.0
+      spice_parameter: MOSFET_10_1_L_gm2_PMOS
+      applies_to: [xm10]
+    W3_um:
+      min: 0.42
+      max: 8.0
+      spice_parameter: MOSFET_23_1_W_gm3_NMOS
+      applies_to: [xm23]
+    L3_um:
+      min: 0.18
+      max: 8.0
+      spice_parameter: MOSFET_23_1_L_gm3_NMOS
+      applies_to: [xm23]
+    Ibias_uA:
+      min: 1.5
+      max: 6.0
+      spice_parameter: CURRENT_0_BIAS
+      applies_to: [I0]
+      note: 'Exploratory range; verify fresh-simulation convergence and device region yield.'
+
+simulation:
+  executable: '${NGSPICE_BIN:-ngspice}'
+  workers: 12              # parallel ngspice processes; 0 -> CPU count - 1
+  batch_mode: true
+  # Distinct result status for final .op and AC, even if using shared testbench.
+  separate_dc_and_ac_evidence: true
+  run_timeout_seconds: 120
+  retries:
+    max_attempts: 1
+    retry_only_on_infrastructure_or_convergence_failure: true
+  dc:
+    analysis: '.op'
+    require_final_convergence_evidence: true
+    # Do not infer success merely from process return code or log absence.
+    require_fresh_solution_output: true
+    extra_options: []        # extra SPICE lines for the DC job only (tests use this to force a failure)
+    # ngspice's last-resort "transient op" can claim success without a true DC solution;
+    # false -> such samples get DC status unknown (unlabeled, never label 0).
+    accept_transient_op_solution: false
+  ac:
+    analysis: '.ac'
+    sweep: dec
+    points_per_decade: 40
+    start_hz: 0.1
+    stop_hz: 1.0e+9
+    complex_open_loop_trace: true
+    feedback_sign_calibration_required: true
+
+# Stage 2: compensation-network variants. Every design gets one DC run (-> classifier).
+# Each OP-valid design then gets several AC runs that change only C0, C1 and R0
+# (-> ten-input regressor). The DC solution is reused: C0/C1 are open and R0 carries no
+# DC current; each AC job re-solves its own op and must agree within dc_reuse_tolerance_v.
+compensation:
+  enabled: true
+  seed: 230
+  # alpha_strata_across_designs: each OP-valid design gets the reference + one variant per alpha
+  # stratum (lower / middle / upper third of log alpha); per stratum, one Latin hypercube over
+  # (C0, C1, alpha) is drawn ACROSS designs. (per_design_lhs: N LHS variants within each design.)
+  # 4 configurations per design favors many unique transistor designs over many variants each.
+  sampling_scheme: alpha_strata_across_designs
+  alpha_strata: 3
+  method: latin_hypercube
+  variants_per_design: 3        # sampled variants (= alpha_strata); plus the reference -> 4 per design
+  include_reference_variant: true   # comp_000 = AnalogGym defaults (C0 5 pF, C1 3 pF, R0 10 kOhm)
+  max_op_valid_designs: null    # null = all OP-valid designs; set e.g. 30 for a pilot
+  dc_reuse_tolerance_v: 1.0e-4
+  capacitors:
+    C0:
+      spice_parameter: CAPACITOR_0
+      reference: analoggym_default  # bounds = scale_range x default (or give range_pF instead)
+      scale_range: [0.5, 2.0]
+      scale: log
+      grid_pF: 0.001
+    C1:
+      spice_parameter: CAPACITOR_1
+      reference: analoggym_default
+      scale_range: [0.5, 2.0]
+      scale: log
+      grid_pF: 0.001
+  resistor:
+    R0:
+      spice_parameter: RESISTOR_0
+      method: gm_guided         # R0 = alpha / gm(gm_device) from the design's DC solution
+      gm_device: xm23
+      alpha_range: [0.25, 4.0]
+      alpha_scale: log
+      r_range_ohm: [100.0, 1.0e+6]  # practical range; alpha is narrowed so R0 stays inside it
+      grid_ohm: 1.0
+
+collection:
+  dc_op_instance: xop5
+  dc_power_source: VVDDdc
+  ac_instance: xop1
+  n_transistors: 24
+  device_names: [xm0, xm1, xm2, xm3, xm4, xm5, xm6, xm7,
+                 xm8, xm9, xm10, xm11, xm12, xm13, xm14, xm15,
+                 xm16, xm17, xm18, xm19, xm20, xm21, xm22, xm23]
+  required_device_fields: [type, vd_v, vg_v, vs_v, vb_v, vth_v, vdsat_v, id_a, gds_s, gm_s]
+  # SKY130 xm instances are subcircuits; probe hierarchy must be discovered.
+  raw_ac_trace_fields: [frequency_hz, gain_real, gain_imag]
+
+validation:
+  package: validator
+  # 2.2.0: role-based OP rules. 2.1.0 (validator_v2.yaml, all 24 on and saturated) labeled
+  # 0/100 pilot designs valid because the fixed bias network runs in weak inversion/triode.
+  policy_file: validator/config/validator_v2_4.yaml   # OP 2.2.0 + measurement 2.4.0 (2.3.0 + near-crossing margin)
+  op_policy: device_roles
+  require_confirmed_dc_convergence: true
+  # Measurement failure never changes a known OP classification label.
+  regression_policy: all_four_trusted
+  exclude_multiple_unity_crossings_from_regression: true
+  # Near-multiple-crossing margin (2026-11-28; needs measurement policy 2.4.0+). A single-crossing variant is excluded
+  # from regression when a secondary turning point of |A| (a minimum at/above 0 dB or a maximum at/below 0 dB) comes
+  # within margin_db of 0 dB, or when the sweep cannot rule that out. PROVISIONAL screening margin, not a PVT
+  # guarantee. Overrides the policy file's ac.near_multiple_crossing; runs with different margins do not pool.
+  near_multiple_crossing:
+    enabled: true
+    margin_db: 0.5
+  performance_spec_filter: false
+
+outputs:
+  # All paths below are relative to root. Resolve ${RUN_ID} to a unique new run ID.
+  root: data/generated/${RUN_ID}
+  run_id_strategy: timestamp_plus_config_hash
+  require_new_run_directory: true
+  refuse_append_to_existing: true
+  resume_existing_run: false     # explicit, identity-checked resume is a future extension
+  per_sample_runs: samples
+  input_samples_jsonl: design_samples.jsonl
+  normalized_samples_jsonl: normalized/samples.jsonl
+  validated_samples_jsonl: validated/samples.jsonl
+  classifier_jsonl: ml/classifier.jsonl
+  regressor_jsonl: ml/regressor.jsonl
+  run_manifest_json: run_manifest.json
+  summary_json: summary.json
+  keep_failed_runs: true
+  keep_raw: failed         # failed: successful units keep netlists + logs, lose output tables (values are in normalized JSONL)
+  write_atomic: true
+
+splits:
+  enabled: true
+  seed: 230
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  # Assign NEW splits from newly sampled IDs, before filtering; never import split files.
+  assign_once_before_filtering: true

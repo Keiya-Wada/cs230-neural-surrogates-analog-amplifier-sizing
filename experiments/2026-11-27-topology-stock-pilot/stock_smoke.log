@@ -1,0 +1,45 @@
+  [ok] amp_acbc / AMP_ACBC_ACDC.cir
+  [ok] amp_acbc / AMP_ACBC_Tran.cir
+  [ok] amp_affc / AMP_AFFC_ACDC.cir
+  [ok] amp_affc / AMP_AFFC_Tran.cir
+  [ok] amp_az / AMP_AZ_ACDC.cir
+  [ok] amp_az / AMP_AZ_Tran.cir
+  [ok] amp_azc / AMP_AZC_ACDC.cir
+  [FAIL(timeout)] amp_azc / AMP_AZC_Tran.cir
+  [ok] amp_cfcc / AMP_CFCC_ACDC.cir
+  [ok] amp_cfcc / AMP_CFCC_Tran.cir
+  [ok] amp_clia / AMP_CLIA_ACDC.cir
+  [ok] amp_clia / AMP_CLIA_Tran.cir
+  [ok] amp_dacfc / AMP_DACFC_ACDC.cir
+  [ok] amp_dacfc / AMP_DACFC_Tran.cir
+  [ok] amp_dfcfc1 / AMP_DFCFC1_ACDC.cir
+  [ok] amp_dfcfc1 / AMP_DFCFC1_Tran.cir
+  [ok] amp_dfcfc2 / AMP_DFCFC2_ACDC.cir
+  [ok] amp_dfcfc2 / AMP_DFCFC2_Tran.cir
+  [ok] amp_iac / AMP_IAC_ACDC.cir
+  [ok] amp_iac / AMP_IAC_Tran.cir
+  [ok] amp_nmcf / AMP_NMCF_ACDC.cir
+  [ok] amp_nmcf / AMP_NMCF_Tran.cir
+  [ok] amp_nmcnr / AMP_NMCNR_ACDC.cir
+  [ok] amp_nmcnr / AMP_NMCNR_Tran.cir
+  [ok] amp_pfc / AMP_PFC_ACDC.cir
+  [ok] amp_pfc / AMP_PFC_Tran.cir
+  [ok] amp_raffc / AMP_RAFFC_ACDC.cir
+  [ok] amp_raffc / AMP_RAFFC_Tran.cir
+  [ok] amp_smc / AMP_SMC_ACDC.cir
+  [ok] amp_smc / AMP_SMC_Tran.cir
+  [ok] amp_tcfc / AMP_TCFC_ACDC.cir
+  [ok] amp_tcfc / AMP_TCFC_Tran.cir
+  [ok] ldo_basic / LDO_BASIC_ACDC.cir
+  [ok] ldo_basic / LDO_BASIC_Tran.cir
+  [ok] ref_sub_vi / REF_SUB_VI_TB.cir
+  [ok] ref_three_output / REF_THREE_OUTPUT_TB.cir
+  [ok] sensor_fe_11_6t / SENSOR_FE_11_6T_TB.cir
+  [ok] sensor_fe_25_6t / SENSOR_FE_25_6T_TB.cir
+  [ok] sensor_fe_31_3t / SENSOR_FE_31_3T_TB.cir
+  [ok] sensor_ptat_2t / SENSOR_PTAT_2T_TB.cir
+  [ok] sensor_ptat_65 / SENSOR_PTAT_65_TB.cir
+  [ok] sensor_ptat_classic / SENSOR_PTAT_CLASSIC_TB.cir
+
+24/25 instances passed
+failed: amp_azc

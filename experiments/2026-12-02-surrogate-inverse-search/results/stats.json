@@ -1,0 +1,299 @@
+{
+ "primary": {
+  "a": "inverse_pretrained",
+  "b": "cem",
+  "solved_a": 60,
+  "solved_b": 50,
+  "n_runs_each": 70,
+  "fisher_p": 0.06264428751460513,
+  "mean_cost_a": 24.485714285714284,
+  "mean_cost_b": 65.64285714285714,
+  "mean_cost_diff": -41.15714285714286,
+  "perm_p": 9.999000099990002e-05,
+  "per_target": {
+   "L0_relaxed10": {
+    "mean_cost_a": 1.5,
+    "mean_cost_b": 8.2,
+    "solved_a": 10,
+    "solved_b": 10
+   },
+   "L1": {
+    "mean_cost_a": 2.8,
+    "mean_cost_b": 21.6,
+    "solved_a": 10,
+    "solved_b": 10
+   },
+   "L2": {
+    "mean_cost_a": 13.0,
+    "mean_cost_b": 28.2,
+    "solved_a": 10,
+    "solved_b": 10
+   },
+   "L3": {
+    "mean_cost_a": 9.1,
+    "mean_cost_b": 48.2,
+    "solved_a": 10,
+    "solved_b": 10
+   },
+   "L4_balanced": {
+    "mean_cost_a": 12.7,
+    "mean_cost_b": 119.7,
+    "solved_a": 10,
+    "solved_b": 5
+   },
+   "fast": {
+    "mean_cost_a": 3.3,
+    "mean_cost_b": 104.6,
+    "solved_a": 10,
+    "solved_b": 5
+   },
+   "high_gain": {
+    "mean_cost_a": 129.0,
+    "mean_cost_b": 129.0,
+    "solved_a": 0,
+    "solved_b": 0
+   }
+  }
+ },
+ "secondary": [
+  {
+   "a": "inverse_pretrained",
+   "b": "inverse_scratch",
+   "solved_a": 60,
+   "solved_b": 54,
+   "n_runs_each": 70,
+   "fisher_p": 0.2770698379323963,
+   "mean_cost_a": 24.485714285714284,
+   "mean_cost_b": 55.457142857142856,
+   "mean_cost_diff": -30.97142857142857,
+   "perm_p": 9.999000099990002e-05,
+   "per_target": {
+    "L0_relaxed10": {
+     "mean_cost_a": 1.5,
+     "mean_cost_b": 9.5,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L1": {
+     "mean_cost_a": 2.8,
+     "mean_cost_b": 23.6,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L2": {
+     "mean_cost_a": 13.0,
+     "mean_cost_b": 35.5,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L3": {
+     "mean_cost_a": 9.1,
+     "mean_cost_b": 43.6,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L4_balanced": {
+     "mean_cost_a": 12.7,
+     "mean_cost_b": 106.4,
+     "solved_a": 10,
+     "solved_b": 4
+    },
+    "fast": {
+     "mean_cost_a": 3.3,
+     "mean_cost_b": 40.6,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "high_gain": {
+     "mean_cost_a": 129.0,
+     "mean_cost_b": 129.0,
+     "solved_a": 0,
+     "solved_b": 0
+    }
+   }
+  },
+  {
+   "a": "inverse_scratch",
+   "b": "cem",
+   "solved_a": 54,
+   "solved_b": 50,
+   "n_runs_each": 70,
+   "fisher_p": 0.562211483594871,
+   "mean_cost_a": 55.457142857142856,
+   "mean_cost_b": 65.64285714285714,
+   "mean_cost_diff": -10.185714285714283,
+   "perm_p": 0.0082991700829917,
+   "per_target": {
+    "L0_relaxed10": {
+     "mean_cost_a": 9.5,
+     "mean_cost_b": 8.2,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L1": {
+     "mean_cost_a": 23.6,
+     "mean_cost_b": 21.6,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L2": {
+     "mean_cost_a": 35.5,
+     "mean_cost_b": 28.2,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L3": {
+     "mean_cost_a": 43.6,
+     "mean_cost_b": 48.2,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L4_balanced": {
+     "mean_cost_a": 106.4,
+     "mean_cost_b": 119.7,
+     "solved_a": 4,
+     "solved_b": 5
+    },
+    "fast": {
+     "mean_cost_a": 40.6,
+     "mean_cost_b": 104.6,
+     "solved_a": 10,
+     "solved_b": 5
+    },
+    "high_gain": {
+     "mean_cost_a": 129.0,
+     "mean_cost_b": 129.0,
+     "solved_a": 0,
+     "solved_b": 0
+    }
+   }
+  }
+ ],
+ "amendment_A1": [
+  {
+   "a": "inverse_pretrained",
+   "b": "bo",
+   "solved_a": 60,
+   "solved_b": 60,
+   "n_runs_each": 70,
+   "fisher_p": 1.0,
+   "mean_cost_a": 24.485714285714284,
+   "mean_cost_b": 41.128571428571426,
+   "mean_cost_diff": -16.642857142857142,
+   "perm_p": 9.999000099990002e-05,
+   "per_target": {
+    "L0_relaxed10": {
+     "mean_cost_a": 1.5,
+     "mean_cost_b": 6.5,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L1": {
+     "mean_cost_a": 2.8,
+     "mean_cost_b": 12.8,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L2": {
+     "mean_cost_a": 13.0,
+     "mean_cost_b": 23.5,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L3": {
+     "mean_cost_a": 9.1,
+     "mean_cost_b": 29.8,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L4_balanced": {
+     "mean_cost_a": 12.7,
+     "mean_cost_b": 42.2,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "fast": {
+     "mean_cost_a": 3.3,
+     "mean_cost_b": 44.1,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "high_gain": {
+     "mean_cost_a": 129.0,
+     "mean_cost_b": 129.0,
+     "solved_a": 0,
+     "solved_b": 0
+    }
+   }
+  },
+  {
+   "a": "inverse_scratch",
+   "b": "bo",
+   "solved_a": 54,
+   "solved_b": 60,
+   "n_runs_each": 70,
+   "fisher_p": 0.2770698379323963,
+   "mean_cost_a": 55.457142857142856,
+   "mean_cost_b": 41.128571428571426,
+   "mean_cost_diff": 14.32857142857143,
+   "perm_p": 9.999000099990002e-05,
+   "per_target": {
+    "L0_relaxed10": {
+     "mean_cost_a": 9.5,
+     "mean_cost_b": 6.5,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L1": {
+     "mean_cost_a": 23.6,
+     "mean_cost_b": 12.8,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L2": {
+     "mean_cost_a": 35.5,
+     "mean_cost_b": 23.5,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L3": {
+     "mean_cost_a": 43.6,
+     "mean_cost_b": 29.8,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "L4_balanced": {
+     "mean_cost_a": 106.4,
+     "mean_cost_b": 42.2,
+     "solved_a": 4,
+     "solved_b": 10
+    },
+    "fast": {
+     "mean_cost_a": 40.6,
+     "mean_cost_b": 44.1,
+     "solved_a": 10,
+     "solved_b": 10
+    },
+    "high_gain": {
+     "mean_cost_a": 129.0,
+     "mean_cost_b": 129.0,
+     "solved_a": 0,
+     "solved_b": 0
+    }
+   }
+  }
+ ],
+ "censor_value": 129,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ]
+}

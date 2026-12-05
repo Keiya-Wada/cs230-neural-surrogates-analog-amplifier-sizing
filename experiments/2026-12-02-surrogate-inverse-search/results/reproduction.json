@@ -1,0 +1,342 @@
+{
+ "n": 42,
+ "n_match": 42,
+ "rows": [
+  {
+   "target": "L0_relaxed10",
+   "optimizer": "cem",
+   "seed": 0,
+   "committed": 5,
+   "now": 5,
+   "match": true
+  },
+  {
+   "target": "L0_relaxed10",
+   "optimizer": "cem",
+   "seed": 1,
+   "committed": 4,
+   "now": 4,
+   "match": true
+  },
+  {
+   "target": "L0_relaxed10",
+   "optimizer": "cem",
+   "seed": 2,
+   "committed": 5,
+   "now": 5,
+   "match": true
+  },
+  {
+   "target": "L0_relaxed10",
+   "optimizer": "random",
+   "seed": 0,
+   "committed": 3,
+   "now": 3,
+   "match": true
+  },
+  {
+   "target": "L0_relaxed10",
+   "optimizer": "random",
+   "seed": 1,
+   "committed": 5,
+   "now": 5,
+   "match": true
+  },
+  {
+   "target": "L0_relaxed10",
+   "optimizer": "random",
+   "seed": 2,
+   "committed": 6,
+   "now": 6,
+   "match": true
+  },
+  {
+   "target": "L1",
+   "optimizer": "cem",
+   "seed": 0,
+   "committed": 27,
+   "now": 27,
+   "match": true
+  },
+  {
+   "target": "L1",
+   "optimizer": "cem",
+   "seed": 1,
+   "committed": 1,
+   "now": 1,
+   "match": true
+  },
+  {
+   "target": "L1",
+   "optimizer": "cem",
+   "seed": 2,
+   "committed": 15,
+   "now": 15,
+   "match": true
+  },
+  {
+   "target": "L1",
+   "optimizer": "random",
+   "seed": 0,
+   "committed": 10,
+   "now": 10,
+   "match": true
+  },
+  {
+   "target": "L1",
+   "optimizer": "random",
+   "seed": 1,
+   "committed": 15,
+   "now": 15,
+   "match": true
+  },
+  {
+   "target": "L1",
+   "optimizer": "random",
+   "seed": 2,
+   "committed": 72,
+   "now": 72,
+   "match": true
+  },
+  {
+   "target": "L2",
+   "optimizer": "cem",
+   "seed": 0,
+   "committed": 50,
+   "now": 50,
+   "match": true
+  },
+  {
+   "target": "L2",
+   "optimizer": "cem",
+   "seed": 1,
+   "committed": 32,
+   "now": 32,
+   "match": true
+  },
+  {
+   "target": "L2",
+   "optimizer": "cem",
+   "seed": 2,
+   "committed": 8,
+   "now": 8,
+   "match": true
+  },
+  {
+   "target": "L2",
+   "optimizer": "random",
+   "seed": 0,
+   "committed": 6,
+   "now": 6,
+   "match": true
+  },
+  {
+   "target": "L2",
+   "optimizer": "random",
+   "seed": 1,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "L2",
+   "optimizer": "random",
+   "seed": 2,
+   "committed": 29,
+   "now": 29,
+   "match": true
+  },
+  {
+   "target": "L3",
+   "optimizer": "cem",
+   "seed": 0,
+   "committed": 14,
+   "now": 14,
+   "match": true
+  },
+  {
+   "target": "L3",
+   "optimizer": "cem",
+   "seed": 1,
+   "committed": 37,
+   "now": 37,
+   "match": true
+  },
+  {
+   "target": "L3",
+   "optimizer": "cem",
+   "seed": 2,
+   "committed": 62,
+   "now": 62,
+   "match": true
+  },
+  {
+   "target": "L3",
+   "optimizer": "random",
+   "seed": 0,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "L3",
+   "optimizer": "random",
+   "seed": 1,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "L3",
+   "optimizer": "random",
+   "seed": 2,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "L4_balanced",
+   "optimizer": "cem",
+   "seed": 0,
+   "committed": 115,
+   "now": 115,
+   "match": true
+  },
+  {
+   "target": "L4_balanced",
+   "optimizer": "cem",
+   "seed": 1,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "L4_balanced",
+   "optimizer": "cem",
+   "seed": 2,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "L4_balanced",
+   "optimizer": "random",
+   "seed": 0,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "L4_balanced",
+   "optimizer": "random",
+   "seed": 1,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "L4_balanced",
+   "optimizer": "random",
+   "seed": 2,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "fast",
+   "optimizer": "cem",
+   "seed": 0,
+   "committed": 107,
+   "now": 107,
+   "match": true
+  },
+  {
+   "target": "fast",
+   "optimizer": "cem",
+   "seed": 1,
+   "committed": 99,
+   "now": 99,
+   "match": true
+  },
+  {
+   "target": "fast",
+   "optimizer": "cem",
+   "seed": 2,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "fast",
+   "optimizer": "random",
+   "seed": 0,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "fast",
+   "optimizer": "random",
+   "seed": 1,
+   "committed": 88,
+   "now": 88,
+   "match": true
+  },
+  {
+   "target": "fast",
+   "optimizer": "random",
+   "seed": 2,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "high_gain",
+   "optimizer": "cem",
+   "seed": 0,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "high_gain",
+   "optimizer": "cem",
+   "seed": 1,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "high_gain",
+   "optimizer": "cem",
+   "seed": 2,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "high_gain",
+   "optimizer": "random",
+   "seed": 0,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "high_gain",
+   "optimizer": "random",
+   "seed": 1,
+   "committed": null,
+   "now": null,
+   "match": true
+  },
+  {
+   "target": "high_gain",
+   "optimizer": "random",
+   "seed": 2,
+   "committed": null,
+   "now": null,
+   "match": true
+  }
+ ]
+}

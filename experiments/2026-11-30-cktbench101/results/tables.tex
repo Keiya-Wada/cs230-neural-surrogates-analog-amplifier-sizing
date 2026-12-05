@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\small
+\caption{Ckt-Bench-101 (behavioral op-amps{,} third-party Spectre labels in the benchmark's units). Held-out-topology mean absolute error{,} averaged over 4{,}541 topologies (5-fold grouped split); brackets: 95\% bootstrap interval over topologies. 769 circuits at the bandwidth floor are excluded from BW only.}
+\label{tab:ocb-unseen}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Model & Gain & PM & $\log_{10}$ BW & Seen-topology gain \\
+\midrule
+M0 Train median & 0.678 \scriptsize[0.669, 0.688] & 0.980 \scriptsize[0.967, 0.992] & 0.708 \scriptsize[0.697, 0.720] & 0.726 \\
+M1 Ridge: pooled values & 0.661 \scriptsize[0.652, 0.671] & 0.983 \scriptsize[0.971, 0.996] & 0.708 \scriptsize[0.698, 0.719] & 0.675 \\
+M2 Ridge: topology counts & 0.466 \scriptsize[0.457, 0.474] & 0.978 \scriptsize[0.965, 0.991] & 0.763 \scriptsize[0.753, 0.773] & 0.479 \\
+M3 MLP: counts + per-type values & 0.418 \scriptsize[0.409, 0.427] & 0.815 \scriptsize[0.802, 0.828] & 0.441 \scriptsize[0.431, 0.452] & 0.446 \\
+M4 GNN: device graph & \textbf{0.095} \scriptsize[0.092, 0.098] & \textbf{0.619} \scriptsize[0.607, 0.632] & \textbf{0.260} \scriptsize[0.251, 0.268] & 0.117 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+

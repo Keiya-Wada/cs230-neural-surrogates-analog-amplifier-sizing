@@ -1,0 +1,3 @@
+{"step": 100, "time": 1793382672.414824, "kind": "warning", "message": "validation loss 0.09773 has been >5% above its best 0.08651 (step 40) for 5 evaluations"}
+{"step": 240, "time": 1793382674.4338107, "kind": "warning", "message": "no new best validation loss for 20 evaluations (best 0.08651 at step 40)"}
+{"step": 500, "time": 1793382678.3441205, "kind": "info", "message": "completed; final checkpoint saved (best.pt is for inspection only)"}

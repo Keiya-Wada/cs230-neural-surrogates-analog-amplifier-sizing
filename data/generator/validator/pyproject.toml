@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "analoggym-result-validator"
+version = "0.2.0"
+description = "Versioned operating-point and performance validation for the AnalogGym Leung_NMCNR_Pin_3 amplifier"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0,<7"]
+
+[tool.setuptools.packages.find]
+include = ["result_validator*"]
+
+[project.scripts]
+analoggym-validate = "result_validator.__main__:main"
+analoggym-validate-batch = "result_validator.batch:main"

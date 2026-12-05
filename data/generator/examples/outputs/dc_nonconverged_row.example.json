@@ -1,0 +1,32 @@
+{
+  "sample_id": "FAILED_DC_EXAMPLE",
+  "inputs": {
+    "W1_um": 0.5,
+    "L1_um": 0.5,
+    "W2_um": 1.0,
+    "L2_um": 1.0,
+    "W3_um": 2.0,
+    "L3_um": 2.0,
+    "Ibias_uA": 3.0
+  },
+  "simulation": {
+    "dc": {
+      "returncode": 1,
+      "converged": false,
+      "solution_present": false
+    },
+    "ac": {
+      "returncode": null,
+      "completed": false
+    }
+  },
+  "expected_validation": {
+    "dc_convergence": {
+      "status": "not_converged"
+    },
+    "op_valid_v2": null,
+    "classifier_eligible": false,
+    "regression_eligible": false
+  },
+  "source": "ILLUSTRATIVE_NOT_A_REAL_SIMULATION"
+}

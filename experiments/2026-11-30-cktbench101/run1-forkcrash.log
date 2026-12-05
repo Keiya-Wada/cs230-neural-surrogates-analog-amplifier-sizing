@@ -1,0 +1,262 @@
+{'circuits': 10000, 'topologies': 4541, 'bw_missing': 769, 'fold_test_topologies': [909, 908, 908, 908, 908]}
+folds done
+objc[29510]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29510]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29508]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29508]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29506]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29506]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29509]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29509]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29505]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29505]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29507]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29507]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29512]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29512]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29516]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29516]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29520]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29520]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29514]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29514]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29521]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29521]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29523]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29523]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29528]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29528]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29533]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29533]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29534]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29534]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29531]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29531]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29540]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29540]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29537]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29537]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29542]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29542]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29546]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29546]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29545]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29545]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29547]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29547]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29553]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29553]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29551]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29551]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29554]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29554]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29559]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29559]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29557]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29557]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29561]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29561]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29563]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29563]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29565]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29565]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29568]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29568]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29566]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29566]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29570]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29570]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29572]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29572]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29575]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29575]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29577]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29577]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29580]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29580]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29582]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29582]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29578]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29578]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29584]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29584]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29586]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29586]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29589]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29589]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29592]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29592]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29596]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29596]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29590]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29590]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29594]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29594]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29598]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29598]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29600]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29600]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29602]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29602]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29604]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29604]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29605]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29605]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29608]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29608]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29610]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29610]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29612]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29612]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29616]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29616]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29614]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29614]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29620]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29620]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29618]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29618]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29622]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29622]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29624]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29624]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29626]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29626]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29628]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29628]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29630]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29630]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29632]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29632]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29634]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29634]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29636]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29636]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29638]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29638]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29639]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29639]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29642]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29642]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29644]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29644]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29646]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29646]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29648]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29648]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29651]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29651]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29649]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29649]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29654]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29654]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29656]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29656]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29658]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29658]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29660]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29660]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29661]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29661]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29663]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29663]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29665]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29665]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29668]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29668]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29670]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29670]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29672]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29672]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29675]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29675]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29673]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29673]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29676]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29676]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29678]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29678]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29681]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29681]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29683]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29683]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29687]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29687]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29685]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29685]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29689]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29689]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29691]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29691]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29692]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29692]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29695]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29695]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29697]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29697]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29699]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29699]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29701]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29701]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29703]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29703]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29705]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29705]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29708]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29708]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29709]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29709]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29711]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29711]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29713]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29713]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29715]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29715]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29717]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29717]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29719]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29719]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29724]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29724]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29722]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29722]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29730]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29730]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29728]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29728]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29726]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29726]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29732]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29732]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29735]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29735]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29737]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29737]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29738]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29738]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29740]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29740]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29741]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29741]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29744]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29744]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29746]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29746]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29749]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29749]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29753]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29753]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29751]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29751]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29755]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29755]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29757]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29757]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29761]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29761]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29759]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29759]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29763]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29763]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.
+objc[29765]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called.
+objc[29765]: +[NSMutableString initialize] may have been in progress in another thread when fork() was called. We cannot safely call it or ignore it in the fork() child process. Crashing instead. Set a breakpoint on objc_initializeAfterForkError to debug.

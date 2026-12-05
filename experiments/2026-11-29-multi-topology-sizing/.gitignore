@@ -1,0 +1,6 @@
+ext/
+.venv/
+scratch-*/
+run-*/sims/
+__pycache__/
+results/jobs/

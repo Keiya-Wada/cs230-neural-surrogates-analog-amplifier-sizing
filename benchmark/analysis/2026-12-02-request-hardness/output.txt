@@ -1,0 +1,27 @@
+input b85a7cc3f172  regressor.jsonl
+input f77750d4d4db  classifier.jsonl
+input 5de41839bcbe  development.json
+input d87598c0b8d2  frontier.json
+input 4cf6e9b4a4f8  report.json
+
+acceptable variants inside the box: train 11898, val 2493 (358 acceptable variants outside the box left out)
+  gain dB   min    74.755  p1    96.118  p50   123.385  p99   135.983  max   139.636
+  UGBW MHz  min     0.172  p1     0.345  p50     1.131  p99     4.380  max    13.871
+  PM deg    min    10.329  p1    27.322  p50    71.301  p99   109.537  max   127.700
+  power uW  min    55.716  p1    56.753  p50   114.703  p99   218.072  max   222.707
+  area um2  min  2165.943  p1  2630.455  p50  4417.192  p99  7692.986  max  8524.809
+power = 37.0704 uW/uA * Ibias + 0.1934 uW (train, R2 0.999991); floor at 1.5 uA = 55.80 uW
+area share of C0+C1: median 93.5% (transistors median 285 um2, capacitors 4000 um2)
+
+lookup baseline (no area specification in these sets; eps against train, p10 / median / p90)
+  development: train lookup solves 30/30 (median 1208 matching); train+val 30/30; eps -58.5% / -46.1% / -33.5%
+  frontier   : train lookup solves 9/30 (median 0 matching); train+val 30/30; eps -6.2% / 1.4% / 16.7%
+    cross-check with the file's simulated_designs_meeting: equal for 30/30
+
+5-objective front of train+val: 267 variants; with an input at a bound 35.6% (all acceptable 19.5%); at the Ibias floor 15.0%
+  the 49 val variants on this front, eps against train: 0.2% / 4.9% / 17.6%
+
+system's SPICE-passing frontier-run candidates: 278; all inside the box: True; not weakly dominated by a stored train+val variant: 277
+  eps against train+val: 14.8% / 32.3% / 45.5%
+  with an input at a bound: 92%; W1 35%, W2 9%, W3 14%, Ibias 62%, C0 14%, C1 14%
+  against their own request (medians): UGBW x1.06, power x0.80, gain +2.6 dB

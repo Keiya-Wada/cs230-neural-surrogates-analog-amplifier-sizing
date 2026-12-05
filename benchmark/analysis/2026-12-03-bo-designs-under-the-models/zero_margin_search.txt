@@ -1,0 +1,27 @@
+
+hard-t40-07 r0 round 6 (seed 634, zero margins): replay matches the run, 0 of 64 final designs predicted feasible
+  limits: gain >= 134.14 dB, UGBW >= 2.336 MHz, PM >= 75.0 deg, power <= 56.00 uW, area <= 2076.2 um2
+  pass both gates: 62 of 64
+  specifications missed (gated designs): gain 13, UGBW 55, PM 36, power 59, area 62
+  area minus its limit, median +116.1 um2 (min +14.0); gain minus its spec, median +1.88 dB
+  loss terms, median over gated designs: specifications 25*perf = 0.338, trust 5*relu((d-0.4)/0.4)^2 = 0.025
+  distance to the nearest training design: median 0.43 (range 0.25-0.49); trust radius 0.4
+  median C0 2.500 pF, C1 1.562 pF, Ibias 1.602 uA (box minimum 2.5, 1.5, 1.5)
+
+hard-t40-05 r0 round 6 (seed 632, zero margins): replay matches the run, 0 of 64 final designs predicted feasible
+  limits: gain >= 135.32 dB, UGBW >= 4.118 MHz, PM >= 74.3 deg, power <= 104.66 uW, area <= 2097.9 um2
+  pass both gates: 61 of 64
+  specifications missed (gated designs): gain 23, UGBW 51, PM 30, power 33, area 60
+  area minus its limit, median +143.2 um2 (min -0.1); gain minus its spec, median +0.29 dB
+  loss terms, median over gated designs: specifications 25*perf = 0.894, trust 5*relu((d-0.4)/0.4)^2 = 0.002
+  distance to the nearest training design: median 0.41 (range 0.30-0.53); trust radius 0.4
+  median C0 2.563 pF, C1 1.509 pF, Ibias 2.811 uA (box minimum 2.5, 1.5, 1.5)
+
+hard-t40-05 r2 round 7 (seed 20747, zero margins): replay matches the run, 1 of 64 final designs predicted feasible
+  limits: gain >= 135.32 dB, UGBW >= 4.118 MHz, PM >= 74.3 deg, power <= 104.66 uW, area <= 2097.9 um2
+  pass both gates: 63 of 64
+  specifications missed (gated designs): gain 26, UGBW 52, PM 22, power 27, area 62
+  area minus its limit, median +380.6 um2 (min -0.4); gain minus its spec, median +0.18 dB
+  loss terms, median over gated designs: specifications 25*perf = 2.076, trust 5*relu((d-0.4)/0.4)^2 = 0.000
+  distance to the nearest training design: median 0.40 (range 0.30-0.51); trust radius 0.4
+  median C0 2.792 pF, C1 1.599 pF, Ibias 2.744 uA (box minimum 2.5, 1.5, 1.5)

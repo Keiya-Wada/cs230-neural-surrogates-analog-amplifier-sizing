@@ -1,0 +1,6 @@
+{
+  "baseline_run": "compare-fe578cbb-s17-20261030T175109Z-7325",
+  "rerun": "width-h128-fe578cbb-s17-20261108T124713Z-9e18",
+  "same_training_fingerprint": true,
+  "final_weights_bit_identical": true
+}

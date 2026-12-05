@@ -1,0 +1,961 @@
+{
+  "stored_acceptable_variants": 14391,
+  "hashes": {
+    "dc": "d0a7bb4b16794a28b942d3f092046596f7bb2d33adabe06b830cf1dd94733800",
+    "ac": "f77750d4d4dbc4eafaf21d3463ab3b2be1d10c4e9f3e288259f6e55f18985241",
+    "regressor": "b85a7cc3f172aad4d3ad93153b27c1748195a3a1be27e12dc71d3105ae4e14e0"
+  },
+  "requests_file": "benchmark\\requests\\hard_v1.json",
+  "requests": [
+    {
+      "request_id": "hard-t10-01",
+      "tier": 0.1,
+      "eps": 0.1,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.2374400667083594,
+        "ugbw": 0.028559516364394414,
+        "pm": 0.48168994510457924,
+        "power": 0.5637551247307345,
+        "area": 0.011743450767841012
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 8,
+        "pm": 2,
+        "power": 1,
+        "area": 3
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 0.827853703164493,
+        "ugbw_factor": 1.1,
+        "power_factor": 1.1,
+        "area_factor": 1.1
+      },
+      "specs": {
+        "min_gain_db": 128.42858836563124,
+        "min_ugbw_mhz": 3.334756642142452,
+        "min_pm_deg": 72.1662757849134,
+        "max_power_uw": 123.77924657813453,
+        "max_area_um2": 2670.502616363636
+      }
+    },
+    {
+      "request_id": "hard-t10-02",
+      "tier": 0.1,
+      "eps": 0.1,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.11326523521645473,
+        "ugbw": 0.066916823014384,
+        "pm": 0.8109234938503231,
+        "power": 0.283024112292405,
+        "area": 0.0013897574873184629
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 1,
+        "area": 3
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 0.827853703164493,
+        "ugbw_factor": 1.1,
+        "power_factor": 1.0999999999999999,
+        "area_factor": 1.1
+      },
+      "specs": {
+        "min_gain_db": 131.3772419385368,
+        "min_ugbw_mhz": 2.5474471182626255,
+        "min_pm_deg": 52.373954128309265,
+        "max_power_uw": 87.25556293340726,
+        "max_area_um2": 2329.4924018181814
+      }
+    },
+    {
+      "request_id": "hard-t10-03",
+      "tier": 0.1,
+      "eps": 0.1,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.05385310263359044,
+        "ugbw": 0.03113056771593357,
+        "pm": 0.43985824473629354,
+        "power": 0.6230977694392329,
+        "area": 0.011673962893475089
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 2,
+        "pm": 1,
+        "power": 1,
+        "area": 2
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 0.827853703164493,
+        "ugbw_factor": 1.1,
+        "power_factor": 1.1,
+        "area_factor": 1.1
+      },
+      "specs": {
+        "min_gain_db": 133.22357042881282,
+        "min_ugbw_mhz": 3.2352538389794723,
+        "min_pm_deg": 74.25945552927486,
+        "max_power_uw": 133.20928853096726,
+        "max_area_um2": 2670.102849090909
+      }
+    },
+    {
+      "request_id": "hard-t10-04",
+      "tier": 0.1,
+      "eps": 0.1,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.10513515391564172,
+        "ugbw": 0.0348134250573275,
+        "pm": 0.4260301577374748,
+        "power": 0.5463136682648878,
+        "area": 0.017719407963310403
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 4,
+        "pm": 1,
+        "power": 4,
+        "area": 2
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 0.827853703164493,
+        "ugbw_factor": 1.1,
+        "power_factor": 1.1000000000000003,
+        "area_factor": 1.1
+      },
+      "specs": {
+        "min_gain_db": 131.5579020900336,
+        "min_ugbw_mhz": 3.139260238156391,
+        "min_pm_deg": 75.0,
+        "max_power_uw": 121.39675674612545,
+        "max_area_um2": 2788.6788563636355
+      }
+    },
+    {
+      "request_id": "hard-t20-01",
+      "tier": 0.2,
+      "eps": 0.2,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.2032520325203252,
+        "ugbw": 0.02077687443541102,
+        "pm": 0.48168994510457924,
+        "power": 0.49127927176707664,
+        "area": 0.0034743937182961575
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 2,
+        "pm": 0,
+        "power": 0,
+        "area": 2
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 1.5836249209525022,
+        "ugbw_factor": 1.2,
+        "power_factor": 1.2,
+        "area_factor": 1.2
+      },
+      "specs": {
+        "min_gain_db": 129.18435958341925,
+        "min_ugbw_mhz": 3.637916336882675,
+        "min_pm_deg": 72.1662757849134,
+        "max_power_uw": 113.46430936329,
+        "max_area_um2": 2447.9607316666666
+      }
+    },
+    {
+      "request_id": "hard-t20-02",
+      "tier": 0.2,
+      "eps": 0.2,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.042804530609408656,
+        "ugbw": 0.26731985268570635,
+        "pm": 0.4260301577374748,
+        "power": 0.002223611979709541,
+        "area": 0.04989229379473282
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 7,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 1.5836249209525022,
+        "ugbw_factor": 1.2,
+        "power_factor": 1.1538838096453927,
+        "area_factor": 1.2
+      },
+      "specs": {
+        "min_gain_db": 133.71228515158666,
+        "min_ugbw_mhz": 1.5664959381265047,
+        "min_pm_deg": 75.0,
+        "max_power_uw": 56.0,
+        "max_area_um2": 3183.6571675
+      }
+    },
+    {
+      "request_id": "hard-t20-03",
+      "tier": 0.2,
+      "eps": 0.2,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.08547008547008547,
+        "ugbw": 0.05211590577444236,
+        "pm": 0.8109234938503231,
+        "power": 0.22055451323744008,
+        "area": 0.0
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 2
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 1.5836249209525022,
+        "ugbw_factor": 1.2,
+        "power_factor": 1.1999999999999997,
+        "area_factor": 1.2
+      },
+      "specs": {
+        "min_gain_db": 132.1330131563248,
+        "min_ugbw_mhz": 2.7790332199228636,
+        "min_pm_deg": 52.373954128309265,
+        "max_power_uw": 79.98426602229,
+        "max_area_um2": 2135.368035
+      }
+    },
+    {
+      "request_id": "hard-t20-04",
+      "tier": 0.2,
+      "eps": 0.2,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.03759294003196442,
+        "ugbw": 0.02320895003821833,
+        "pm": 0.43985824473629354,
+        "power": 0.5513167952192343,
+        "area": 0.0034743937182961575
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 1.5836249209525022,
+        "ugbw_factor": 1.2,
+        "power_factor": 1.2000000000000002,
+        "area_factor": 1.2
+      },
+      "specs": {
+        "min_gain_db": 133.97934164660083,
+        "min_ugbw_mhz": 3.5293678243412425,
+        "min_pm_deg": 74.25945552927486,
+        "max_power_uw": 122.10851448672,
+        "max_area_um2": 2447.5942783333335
+      }
+    },
+    {
+      "request_id": "hard-t20-05",
+      "tier": 0.2,
+      "eps": 0.2,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.06309498992425822,
+        "ugbw": 0.25258842332013065,
+        "pm": 0.4260301577374748,
+        "power": 0.002223611979709541,
+        "area": 0.02098533805850879
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 6,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 1.699533555210536,
+        "ugbw_factor": 1.2161206914592873,
+        "power_factor": 1.0400144742314998,
+        "area_factor": 1.2161206914592873
+      },
+      "specs": {
+        "min_gain_db": 132.90426842669203,
+        "min_ugbw_mhz": 1.6023697664175283,
+        "min_pm_deg": 75.0,
+        "max_power_uw": 56.0,
+        "max_area_um2": 2838.22755113081
+      }
+    },
+    {
+      "request_id": "hard-t20-06",
+      "tier": 0.2,
+      "eps": 0.2,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.07977207977207977,
+        "ugbw": 0.025988465012855257,
+        "pm": 0.4260301577374748,
+        "power": 0.4742547425474255,
+        "area": 0.0068792995622263915
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 1.5836249209525022,
+        "ugbw_factor": 1.2,
+        "power_factor": 1.2,
+        "area_factor": 1.2
+      },
+      "specs": {
+        "min_gain_db": 132.3136733078216,
+        "min_ugbw_mhz": 3.4246475325342445,
+        "min_pm_deg": 75.0,
+        "max_power_uw": 111.28036035061501,
+        "max_area_um2": 2556.288951666666
+      }
+    },
+    {
+      "request_id": "hard-t30-01",
+      "tier": 0.3,
+      "eps": 0.3,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.17253839205058719,
+        "ugbw": 0.014800917239941631,
+        "pm": 0.48168994510457924,
+        "power": 0.4220693488986172,
+        "area": 0.0004169272461955389
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.2788670461367246,
+        "ugbw_factor": 1.3,
+        "power_factor": 1.3000000000000003,
+        "area_factor": 1.3
+      },
+      "specs": {
+        "min_gain_db": 129.87960170860347,
+        "min_ugbw_mhz": 3.941076031622898,
+        "min_pm_deg": 72.1662757849134,
+        "max_power_uw": 104.73628556611382,
+        "max_area_um2": 2259.65606
+      }
+    },
+    {
+      "request_id": "hard-t30-02",
+      "tier": 0.3,
+      "eps": 0.3,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.01959558057119033,
+        "ugbw": 0.14432631505802238,
+        "pm": 0.5707039121673269,
+        "power": 0.002223611979709541,
+        "area": 0.0
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.2788670461367246,
+        "ugbw_factor": 1.3,
+        "power_factor": 1.0185927555162857,
+        "area_factor": 1.2999999999999998
+      },
+      "specs": {
+        "min_gain_db": 135.20755712251395,
+        "min_ugbw_mhz": 1.986514757007741,
+        "min_pm_deg": 67.63834052119758,
+        "max_power_uw": 56.0,
+        "max_area_um2": 2109.0830761538464
+      }
+    },
+    {
+      "request_id": "hard-t30-03",
+      "tier": 0.3,
+      "eps": 0.3,
+      "feasible": false,
+      "alone_share": {
+        "gain": 0.06490167465777222,
+        "ugbw": 0.03974706413730804,
+        "pm": 0.8109234938503231,
+        "power": 0.1669098742269474,
+        "area": 0.0
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 1
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.2788670461367246,
+        "ugbw_factor": 1.3,
+        "power_factor": 1.2999999999999998,
+        "area_factor": 1.3
+      },
+      "specs": {
+        "min_gain_db": 132.82825528150903,
+        "min_ugbw_mhz": 3.0106193215831025,
+        "min_pm_deg": 52.373954128309265,
+        "max_power_uw": 73.83163017442153,
+        "max_area_um2": 1971.1089553846152
+      }
+    },
+    {
+      "request_id": "hard-t30-04",
+      "tier": 0.3,
+      "eps": 0.3,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.026683343756514488,
+        "ugbw": 0.01674657772218748,
+        "pm": 0.43985824473629354,
+        "power": 0.48439997220485026,
+        "area": 0.0004169272461955389
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.2788670461367246,
+        "ugbw_factor": 1.3,
+        "power_factor": 1.3000000000000003,
+        "area_factor": 1.3000000000000003
+      },
+      "specs": {
+        "min_gain_db": 134.67458377178505,
+        "min_ugbw_mhz": 3.8234818097030128,
+        "min_pm_deg": 74.25945552927486,
+        "max_power_uw": 112.71555183389538,
+        "max_area_um2": 2259.3177953846152
+      }
+    },
+    {
+      "request_id": "hard-t30-05",
+      "tier": 0.3,
+      "eps": 0.3,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.05982905982905983,
+        "ugbw": 0.01903967757626294,
+        "pm": 0.4260301577374748,
+        "power": 0.40726843165867554,
+        "area": 0.001876172607879925
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.2788670461367246,
+        "ugbw_factor": 1.3,
+        "power_factor": 1.3,
+        "area_factor": 1.2999999999999998
+      },
+      "specs": {
+        "min_gain_db": 133.00891543300582,
+        "min_ugbw_mhz": 3.7100348269120986,
+        "min_pm_deg": 75.0,
+        "max_power_uw": 102.72033263133692,
+        "max_area_um2": 2359.6513399999994
+      }
+    },
+    {
+      "request_id": "hard-t40-01",
+      "tier": 0.4,
+      "eps": 0.4,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.14675839066082969,
+        "ugbw": 0.011396011396011397,
+        "pm": 0.48168994510457924,
+        "power": 0.3636300465568758,
+        "area": 0.0
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.9225607135647635,
+        "ugbw_factor": 1.4,
+        "power_factor": 1.4,
+        "area_factor": 1.4
+      },
+      "specs": {
+        "min_gain_db": 130.5232953760315,
+        "min_ugbw_mhz": 4.2442357263631205,
+        "min_pm_deg": 72.1662757849134,
+        "max_power_uw": 97.25512231139143,
+        "max_area_um2": 2098.2520557142857
+      }
+    },
+    {
+      "request_id": "hard-t40-02",
+      "tier": 0.4,
+      "eps": 0.4,
+      "feasible": false,
+      "alone_share": {
+        "gain": 0.009033423667570008,
+        "ugbw": 0.14446529080675422,
+        "pm": 0.5367938294767564,
+        "power": 0.002223611979709541,
+        "area": 0.0
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 3.2294450603269524,
+        "ugbw_factor": 1.4503481089073802,
+        "power_factor": 1.2346601731222502,
+        "area_factor": 1.4503481089073802
+      },
+      "specs": {
+        "min_gain_db": 136.11984241374518,
+        "min_ugbw_mhz": 1.986112264452162,
+        "min_pm_deg": 69.4260777975945,
+        "max_power_uw": 56.0,
+        "max_area_um2": 1963.0453485714283
+      }
+    },
+    {
+      "request_id": "hard-t40-03",
+      "tier": 0.4,
+      "eps": 0.4,
+      "feasible": false,
+      "alone_share": {
+        "gain": 0.049127927176707664,
+        "ugbw": 0.031061079841567647,
+        "pm": 0.8109234938503231,
+        "power": 0.11805989854770342,
+        "area": 0.0
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 1
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.9225607135647635,
+        "ugbw_factor": 1.4,
+        "power_factor": 1.3999999999999997,
+        "area_factor": 1.4
+      },
+      "specs": {
+        "min_gain_db": 133.47194894893707,
+        "min_ugbw_mhz": 3.2422054232433406,
+        "min_pm_deg": 52.373954128309265,
+        "max_power_uw": 68.55794230482,
+        "max_area_um2": 1830.3154585714285
+      }
+    },
+    {
+      "request_id": "hard-t40-04",
+      "tier": 0.4,
+      "eps": 0.4,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.031061079841567647,
+        "ugbw": 0.08130081300813008,
+        "pm": 0.4260301577374748,
+        "power": 0.002223611979709541,
+        "area": 0.0002779514974636926
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 3.0399322250278544,
+        "ugbw_factor": 1.4190464489938583,
+        "power_factor": 1.151724216911464,
+        "area_factor": 1.4190464489938581
+      },
+      "specs": {
+        "min_gain_db": 134.36057573076738,
+        "min_ugbw_mhz": 2.3915934007050708,
+        "min_pm_deg": 75.0,
+        "max_power_uw": 56.0,
+        "max_area_um2": 2208.8597580596647
+      }
+    },
+    {
+      "request_id": "hard-t40-05",
+      "tier": 0.4,
+      "eps": 0.4,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.01813633520950594,
+        "ugbw": 0.01236884163713432,
+        "pm": 0.43985824473629354,
+        "power": 0.42172190952678756,
+        "area": 0.0
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.9225607135647635,
+        "ugbw_factor": 1.4,
+        "power_factor": 1.4000000000000001,
+        "area_factor": 1.4
+      },
+      "specs": {
+        "min_gain_db": 135.3182774392131,
+        "min_ugbw_mhz": 4.117595795064783,
+        "min_pm_deg": 74.25945552927486,
+        "max_power_uw": 104.66444098861713,
+        "max_area_um2": 2097.937952857143
+      }
+    },
+    {
+      "request_id": "hard-t40-06",
+      "tier": 0.4,
+      "eps": 0.4,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.044333263845458964,
+        "ugbw": 0.014245014245014245,
+        "pm": 0.4260301577374748,
+        "power": 0.3470224445834202,
+        "area": 6.948787436592315e-05
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.9225607135647635,
+        "ugbw_factor": 1.4,
+        "power_factor": 1.4000000000000001,
+        "area_factor": 1.4000000000000001
+      },
+      "specs": {
+        "min_gain_db": 133.65260910043386,
+        "min_ugbw_mhz": 3.995422121289952,
+        "min_pm_deg": 75.0,
+        "max_power_uw": 95.38316601481286,
+        "max_area_um2": 2191.104815714285
+      }
+    },
+    {
+      "request_id": "hard-t40-07",
+      "tier": 0.4,
+      "eps": 0.4,
+      "feasible": true,
+      "alone_share": {
+        "gain": 0.034952400806059346,
+        "ugbw": 0.08811062469599056,
+        "pm": 0.4260301577374748,
+        "power": 0.002223611979709541,
+        "area": 0.0
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.9225607135647635,
+        "ugbw_factor": 1.4,
+        "power_factor": 1.151724216911464,
+        "area_factor": 1.4
+      },
+      "specs": {
+        "min_gain_db": 134.13719642942144,
+        "min_ugbw_mhz": 2.3363659732474606,
+        "min_pm_deg": 75.0,
+        "max_power_uw": 56.0,
+        "max_area_um2": 2076.20867
+      }
+    },
+    {
+      "request_id": "hard-t40-08",
+      "tier": 0.4,
+      "eps": 0.4,
+      "feasible": false,
+      "alone_share": {
+        "gain": 0.011673962893475089,
+        "ugbw": 0.11569731081926204,
+        "pm": 0.5707039121673269,
+        "power": 0.002223611979709541,
+        "area": 0.0
+      },
+      "all_but_one": {
+        "gain": 0,
+        "ugbw": 0,
+        "pm": 0,
+        "power": 0,
+        "area": 0
+      },
+      "all": 0,
+      "tightening": {
+        "gain_db": 2.9225607135647635,
+        "ugbw_factor": 1.4,
+        "power_factor": 1.0185927555162857,
+        "area_factor": 1.4
+      },
+      "specs": {
+        "min_gain_db": 135.851250789942,
+        "min_ugbw_mhz": 2.139323584469875,
+        "min_pm_deg": 67.63834052119758,
+        "max_power_uw": 56.0,
+        "max_area_um2": 1958.4342850000003
+      }
+    }
+  ],
+  "tiers": {
+    "0.10": {
+      "requests_feasible": 4,
+      "requests_total": 4,
+      "gain_tightening_db": 0.8278537031645016,
+      "median_share_meeting_hardest_single_spec": 0.01170870683065805,
+      "median_share_meeting_each_spec": {
+        "gain": 0.10920019456604824,
+        "ugbw": 0.03297199638663054,
+        "pm": 0.4607740949204364,
+        "power": 0.5550343964978112,
+        "area": 0.01170870683065805
+      },
+      "median_best_all_but_one": 3.5,
+      "requests_met_by_a_stored_variant": 0,
+      "spec_ranges": {
+        "min_gain_db": [
+          128.42858836563124,
+          133.22357042881282
+        ],
+        "min_ugbw_mhz": [
+          2.5474471182626255,
+          3.334756642142452
+        ],
+        "min_pm_deg": [
+          52.373954128309265,
+          75.0
+        ],
+        "max_power_uw": [
+          87.25556293340726,
+          133.20928853096726
+        ],
+        "max_area_um2": [
+          2329.4924018181814,
+          2788.6788563636355
+        ]
+      }
+    },
+    "0.20": {
+      "requests_feasible": 6,
+      "requests_total": 6,
+      "gain_tightening_db": 1.5836249209524964,
+      "median_share_meeting_hardest_single_spec": 0.002849002849002849,
+      "median_share_meeting_each_spec": {
+        "gain": 0.071433534848169,
+        "ugbw": 0.03905218539364881,
+        "pm": 0.43294420123688415,
+        "power": 0.34740462789243276,
+        "area": 0.005176846640261274
+      },
+      "median_best_all_but_one": 2.0,
+      "requests_met_by_a_stored_variant": 0,
+      "spec_ranges": {
+        "min_gain_db": [
+          129.18435958341925,
+          133.97934164660083
+        ],
+        "min_ugbw_mhz": [
+          1.5664959381265047,
+          3.637916336882675
+        ],
+        "min_pm_deg": [
+          52.373954128309265,
+          75.0
+        ],
+        "max_power_uw": [
+          56.0,
+          122.10851448672
+        ],
+        "max_area_um2": [
+          2135.368035,
+          3183.6571675
+        ]
+      }
+    },
+    "0.30": {
+      "requests_feasible": 4,
+      "requests_total": 5,
+      "gain_tightening_db": 2.2788670461367357,
+      "median_share_meeting_hardest_single_spec": 0.0004169272461955389,
+      "median_share_meeting_each_spec": {
+        "gain": 0.04325620179278716,
+        "ugbw": 0.01789312764922521,
+        "pm": 0.4607740949204364,
+        "power": 0.4146688902786464,
+        "area": 0.0004169272461955389
+      },
+      "median_best_all_but_one": 0.0,
+      "requests_met_by_a_stored_variant": 0,
+      "spec_ranges": {
+        "min_gain_db": [
+          129.87960170860347,
+          135.20755712251395
+        ],
+        "min_ugbw_mhz": [
+          1.986514757007741,
+          3.941076031622898
+        ],
+        "min_pm_deg": [
+          67.63834052119758,
+          75.0
+        ],
+        "max_power_uw": [
+          56.0,
+          112.71555183389538
+        ],
+        "max_area_um2": [
+          2109.0830761538464,
+          2359.6513399999994
+        ]
+      }
+    },
+    "0.40": {
+      "requests_feasible": 5,
+      "requests_total": 8,
+      "gain_tightening_db": 2.92256071356476,
+      "median_share_meeting_hardest_single_spec": 0.0,
+      "median_share_meeting_each_spec": {
+        "gain": 0.034952400806059346,
+        "ugbw": 0.014245014245014245,
+        "pm": 0.4260301577374748,
+        "power": 0.3470224445834202,
+        "area": 0.0
+      },
+      "median_best_all_but_one": 0,
+      "requests_met_by_a_stored_variant": 0,
+      "spec_ranges": {
+        "min_gain_db": [
+          130.5232953760315,
+          135.3182774392131
+        ],
+        "min_ugbw_mhz": [
+          2.3363659732474606,
+          4.2442357263631205
+        ],
+        "min_pm_deg": [
+          72.1662757849134,
+          75.0
+        ],
+        "max_power_uw": [
+          56.0,
+          104.66444098861713
+        ],
+        "max_area_um2": [
+          2076.20867,
+          2208.8597580596647
+        ]
+      }
+    }
+  },
+  "stored_percentiles": {
+    "gain_db": {
+      "50": 123.38519417206246,
+      "99": 135.9832231813432
+    },
+    "ugbw_hz": {
+      "50": 1131095.9897994085,
+      "99": 4379665.86847758
+    },
+    "power_w": {
+      "50": 0.000114703210670688,
+      "99": 0.00021807210463137004
+    },
+    "area_um2": {
+      "50": 4417.1921999999995,
+      "99": 7692.9855655
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# PyTorch training system (code/circuit_torch). Verified with Python 3.13.14 on CPU.
+torch==2.15.0          # CPU build: pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy==2.3.5
+tensorboard==2.21.0    # dashboard (torch.utils.tensorboard writes, tensorboard serves)
+matplotlib==3.11.2     # optional: the `plot` command

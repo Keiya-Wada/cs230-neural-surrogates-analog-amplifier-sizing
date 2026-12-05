@@ -1,0 +1,294 @@
+{
+  "sample_id": "SAMPLE_ID",
+  "inputs": {
+    "W1_um": null,
+    "L1_um": null,
+    "W2_um": null,
+    "L2_um": null,
+    "W3_um": null,
+    "L3_um": null,
+    "Ibias_uA": null
+  },
+  "simulation": {
+    "dc": {
+      "returncode": null,
+      "converged": null,
+      "solution_present": null
+    },
+    "ac": {
+      "returncode": null,
+      "completed": null
+    }
+  },
+  "operating_point": {
+    "instance": "xop5",
+    "temperature_c": null,
+    "devices": {
+      "xm0": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm1": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm2": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm3": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm4": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm5": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm6": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm7": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm8": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm9": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm10": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm11": {
+        "type": "pmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm12": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm13": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm14": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm15": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm16": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm17": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm18": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm19": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm20": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm21": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm22": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      },
+      "xm23": {
+        "type": "nmos",
+        "vd_v": null,
+        "vg_v": null,
+        "vs_v": null,
+        "vb_v": null,
+        "vth_v": null,
+        "vdsat_v": null,
+        "id_a": null
+      }
+    }
+  },
+  "ac": {
+    "trace_kind": "open_loop_gain",
+    "feedback_sign_calibrated": false,
+    "frequency_hz": [],
+    "gain_real": [],
+    "gain_imag": []
+  },
+  "power": {
+    "source": "VVDDdc",
+    "instance": "xop5",
+    "temperature_c": null,
+    "supply_voltage_v": null,
+    "supply_current_a": null
+  },
+  "provenance": {
+    "data_origin": "TEMPLATE_NOT_A_REAL_SIMULATION",
+    "ngspice_version": null,
+    "pdk_corner": null,
+    "analoggym_commit": null,
+    "netlist_sha256": null,
+    "testbench_sha256": null,
+    "run_id": null,
+    "dataset_mode": "from_scratch",
+    "source_kind": "NEW_NGSPICE_RUN_REQUIRED"
+  }
+}

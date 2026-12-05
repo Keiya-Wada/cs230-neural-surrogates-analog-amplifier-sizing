@@ -1,0 +1,77 @@
+{
+  "name": "design_test_v1",
+  "description": "Inverse design on the 30 development requests with OP classifier -> AC classifier rev1 -> regressor model B (the circuit_design_workflow release v1-cs230-20261130), verified in ngspice. Paths are relative to the cs230 repository root.",
+  "models": {
+    "op_classifier": {
+      "path": "models/track-a-final/op_classifier.pt",
+      "sha256": "dc32a6fad924b6be7160c04a038bf2cb2645fb5220712755182f36074af2f046",
+      "threshold": 0.5,
+      "note": "pooled v2 + v3 classifier (experiments/2026-11-20-classifier-pooled-10000). Byte copy of the original runs/nmcnr-v2v3-10000-torch/final/classifier_ensemble.pt (same SHA-256). Threshold chosen 2026-11-08."
+    },
+    "ac_classifier": {
+      "path": "experiments/2026-11-29-ac-classifier-rev1-final/classifier_ensemble.pt",
+      "sha256": "d9948bf84afc19e514a6cf62424d971ddc28c91a1839d559aaa60e771d9a417d",
+      "threshold": 0.5,
+      "note": "AC classifier rev1 (label ac_acceptable), frozen 2026-11-30. Threshold 0.5 = the recipe's stored value, provisional."
+    },
+    "regressor": {
+      "path": "experiments/2026-11-27-regressor-b-final/regressor_ensemble.pt",
+      "sha256": "bbf4461bb7195a866d533938e599ea3b9fb0f7052ccf8728681a28dd2564953f",
+      "note": "model B (chosen 2026-11-30 as the regressor)."
+    }
+  },
+  "data": {
+    "ac_table": "data/generated/acq_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm12_rev1_trainval/ml/classifier.jsonl",
+    "regressor_table": "data/generated/pooled_nmcnr_v2_v3_v4edges_v5a_12800_trainval/ml/regressor.jsonl",
+    "note": "TRAIN anchors for the optimizer's starts and trust penalty = TRAIN variants of the AC table (in its order) that are regression-eligible rows of the regressor table. Train/val copies only; test is never read."
+  },
+  "design_space": {
+    "log_space": true,
+    "note": "Effective box = training box (generator sampling box; C0/C1 0.5-2x the AnalogGym defaults; R0 train range 234-46,711 ohm) intersected with the project's engineering limits and the SKY130 tt model bins (circuit_design_workflow configs/specs/design_constraints.json). Only R0 >= 1 kohm binds. Grids = the generator's (5 nm, 1 nA, 1 fF, 1 ohm).",
+    "bounds": {
+      "W1_um": {"low": 0.42, "high": 8.0, "grid": 0.005},
+      "L1_um": {"low": 0.18, "high": 8.0, "grid": 0.005},
+      "W2_um": {"low": 0.42, "high": 8.0, "grid": 0.005},
+      "L2_um": {"low": 0.18, "high": 8.0, "grid": 0.005},
+      "W3_um": {"low": 0.42, "high": 8.0, "grid": 0.005},
+      "L3_um": {"low": 0.18, "high": 8.0, "grid": 0.005},
+      "Ibias_uA": {"low": 1.5, "high": 6.0, "grid": 0.001},
+      "C0_pF": {"low": 2.5, "high": 10.0, "grid": 0.001},
+      "C1_pF": {"low": 1.5, "high": 6.0, "grid": 0.001},
+      "R0_ohm": {"low": 1000.0, "high": 46711.0, "grid": 1.0}
+    }
+  },
+  "optimizer": {
+    "n_starts": 64,
+    "warmup_steps": 70,
+    "steps": 350,
+    "lr": 0.025,
+    "objective": "min_power",
+    "trust_radius": 0.4,
+    "min_op_probability": 0.9,
+    "min_ac_probability": 0.9,
+    "torch_threads": 1,
+    "candidates_per_request": 10,
+    "seed": 7,
+    "note": "Development defaults of circuit_design_workflow. Request i uses seed + i. The probability targets apply to the optimizer only; the gates keep their thresholds."
+  },
+  "margins": {
+    "gain_db": 0.46886207482528136,
+    "ugbw_rel": 0.015559274742600517,
+    "phase_margin_deg": 0.7131981866719858,
+    "power_rel": 0.001040204387215368,
+    "source": "calibrated by circuit_design_workflow Experiment 1 on the validation split for release v1 (2026-11-30): regressor residuals of validation variants both gates accept that are physically acceptable, 5% joint exceedance. Optimizer targets only; acceptance uses the original specifications."
+  },
+  "requests": {
+    "path": "code/inverse_design/specs/development.json",
+    "sha256": "5de41839bcbe63ba5d2a60c8f3b2b64271cfa0c51c9002eddb5aa12f500073c7",
+    "note": "the 30 development requests of circuit_design_workflow (configs/specs/development.json, byte copy): each relaxes one VALIDATION design's measured performance (seed 202), so at least one real circuit meets it."
+  },
+  "simulator": {
+    "generator_config": "data/generator/config/nmcnr_v3_5000.yaml",
+    "ac_label_policy": "data/generator/validator/config/validator_v2_4.yaml",
+    "workers": 8,
+    "note": "the conditions of every pooled run (tt, 25 C, 1.8 V, VCM 0.30 V, CL 10 pF, 0.1 Hz-1 GHz at 40/dec, validator 2.3.0); only the run-specific sections are unused."
+  },
+  "outputs": "runs/inverse-design"
+}

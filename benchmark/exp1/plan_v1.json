@@ -1,0 +1,15 @@
+{
+ "name": "exp1_v1",
+ "description": "Experiment I (PROTOCOL section 3): the inverse-design system against dataset-initialized and cold-start Bayesian Optimization on the frozen hard request set. Pre-registered in benchmark/exp1/README.md.",
+ "requests": {
+  "path": "benchmark/requests/hard_v1.json",
+  "sha256": "2005796cbcc3603ff3058de138e48432087472c97c395759ca34bbf9df530559"
+ },
+ "out": "runs/benchmark/exp1_v1",
+ "jobs": [
+  {"task": "T1", "methods": ["system", "bo_init", "bo_cold"], "repeats": 3, "budget": 300},
+  {"task": "T3", "methods": ["system", "bo_init", "bo_cold"], "repeats": 1, "budget": 100},
+  {"task": "T2", "methods": ["system", "bo_init", "bo_cold"], "repeats": 1, "budget": 100},
+  {"task": "T5", "methods": ["system", "bo_init", "bo_cold"], "repeats": 1, "budget": 100}
+ ]
+}

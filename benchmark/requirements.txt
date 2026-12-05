@@ -1,0 +1,5 @@
+# Bayesian Optimization baseline (benchmark/exp1/bo_runner.py), installed into the repository .venv on 2026-12-02.
+# `pip install --dry-run` showed that it adds packages only: torch 2.15.0+cpu, numpy 2.3.5 and scipy 1.17.0 stay.
+botorch==0.18.1
+gpytorch==1.15.2
+linear_operator==0.6.1

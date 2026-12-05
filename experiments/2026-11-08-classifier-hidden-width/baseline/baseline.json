@@ -1,0 +1,87 @@
+{
+  "name": "classifier baseline (hidden 128x128, seed 17)",
+  "source_run": "runs/nmcnr-v1-1000-torch/classifier/compare-fe578cbb-s17-20261030T175109Z-7325",
+  "run_id": "compare-fe578cbb-s17-20261030T175109Z-7325",
+  "config_name": "fe578cbb",
+  "training_fingerprint": "99c928866fb8ecf2529562126d7cffcf9fc0d4c049555894f92d755c0977ecbb",
+  "model": {
+    "hidden": [
+      128,
+      128
+    ],
+    "activation": "relu",
+    "alpha": 0.01,
+    "dtype": "float64",
+    "device": "cpu",
+    "adam": {
+      "epochs": 500,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08
+    },
+    "lbfgs": null
+  },
+  "architecture": {
+    "layers": [
+      7,
+      128,
+      128,
+      1
+    ],
+    "activation": "relu",
+    "output": "logit -> sigmoid",
+    "library": "PyTorch 2.15.0+cpu",
+    "dtype": "float64",
+    "init": "Glorot uniform (scikit-learn convention)"
+  },
+  "seed": 17,
+  "dataset_hashes": {
+    "classifier.jsonl": "fd9c0191c5678735bc59d2415b9078a3631ad6d1f2ff41f801b8f1dd191d2643",
+    "regressor.jsonl": "c07ed20bfcf28f5404a6a02e514370b825ed99eb9d9a1c4668fd5810a291e3c0"
+  },
+  "split_hash": "eb99063518b2ae892468ce53a855b78d28e4fe4c9f5bff3aa718141a1a7a9f1c",
+  "split_counts": {
+    "train": {
+      "rows": 700,
+      "designs": 700
+    },
+    "val": {
+      "rows": 150,
+      "designs": 150
+    },
+    "test": {
+      "rows": 150,
+      "designs": 150
+    }
+  },
+  "splits_loaded": [
+    "train",
+    "val"
+  ],
+  "validation_at_end": {
+    "bce": 0.10004935815027743,
+    "train_bce": 0.0010877354876050564,
+    "accuracy": 0.9466666666666667,
+    "invalid_accepted_fp": 2,
+    "valid_rejected_fn": 6,
+    "n_invalid": 60,
+    "n_valid": 90,
+    "precision": 0.9767441860465116
+  },
+  "best_val_bce_observed": 0.08651210499809207,
+  "best_val_step_observed": 40,
+  "note": "Validation only; test not loaded. The model is the end-of-recipe final.pt, not best.pt.",
+  "sha256": {
+    "config.json": "da00559a65091fe1a621e8df1003e94d0126a956076384834d33bec14ef65378",
+    "status.json": "cbb3c447e79823bb8ba5907b5efc793395a73d1890e4a630be2ca0be29f550b4",
+    "metrics.jsonl": "11ac579baac2b4fb71f4356093c9997853991186c77acc1da6302cd1ba753a58",
+    "events.jsonl": "3c4d328b345b71fdfc6f8b6d976a4493bd8e43fa4f3f292aa5cb344256d4d313",
+    "predictions_val.csv": "e77573d8ec4055bb8e2203e7ba57ab5681243dc850dab4c33408abf64384b9a1",
+    "misclassified_val.csv": "2b7f8558edd8fd0ff58c01ab51f9c7278e4baaed792d65c3abb1b1ec1f50c1ab",
+    "final.pt": "ddbf8e768227d96daf44bef9de9b03b10c9ac780b1998676b0994df4f8bf9b77"
+  }
+}

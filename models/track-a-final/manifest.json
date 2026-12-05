@@ -1,0 +1,314 @@
+{
+  "name": "track-a-final",
+  "description": "The three frozen Track A models of the CS230 final report, applied in order: OP classifier -> AC classifier rev1 -> regressor model B. Byte copies of the frozen files (same SHA-256).",
+  "packaged_utc": "2026-12-04",
+  "input_units": {
+    "W1_um": "um",
+    "L1_um": "um",
+    "W2_um": "um",
+    "L2_um": "um",
+    "W3_um": "um",
+    "L3_um": "um",
+    "Ibias_uA": "uA",
+    "C0_pF": "pF",
+    "C1_pF": "pF",
+    "R0_ohm": "ohm"
+  },
+  "fixed_conditions": "Leung NMCNR amplifier (AnalogGym), SKY130 tt corner, 25 C, 1.8 V, VCM 0.30 V, CL 10 pF (code/inverse_design/configs/design_test_v1.json, simulator note)",
+  "file_format": "torch.save dict, loadable with torch.load(weights_only=True): task, features, targets, threshold, model, preprocessing, member_state_dicts, member_run_ids, selection, environment",
+  "models": [
+    {
+      "key": "op_classifier",
+      "stage": 1,
+      "file": "op_classifier.pt",
+      "sha256": "dc32a6fad924b6be7160c04a038bf2cb2645fb5220712755182f36074af2f046",
+      "bytes": 42701,
+      "role": "P(operating point valid): DC operating-point validity of the sizing (7 inputs)",
+      "task": "classifier",
+      "label": "op_label (1 = valid operating point)",
+      "inputs": [
+        "W1_um",
+        "L1_um",
+        "W2_um",
+        "L2_um",
+        "W3_um",
+        "L3_um",
+        "Ibias_uA"
+      ],
+      "outputs": [
+        {
+          "name": "probability",
+          "unit": "1"
+        }
+      ],
+      "network": {
+        "layers": [
+          7,
+          32,
+          32,
+          1
+        ],
+        "activation": "relu",
+        "output": "logit -> sigmoid",
+        "l2_alpha": 0.1,
+        "dtype": "float64",
+        "members": 3,
+        "ensemble_rule": "mean of member probabilities",
+        "input_transform": "log10(x), then (x - train mean) / train std"
+      },
+      "member_run_ids": [
+        "final-6bab87fd-s17-20261120T163440Z-e87b",
+        "final-6bab87fd-s29-20261120T163616Z-5843",
+        "final-6bab87fd-s43-20261120T163737Z-daf6"
+      ],
+      "stored_threshold": 0.5,
+      "trained_or_frozen": "2026-11-20 (16:34-16:39 UTC)",
+      "canonical_original": "runs/nmcnr-v2v3-10000-torch/final/classifier_ensemble.pt (gitignored, not distributed)",
+      "tracked_source": null,
+      "experiment": "experiments/2026-11-20-classifier-pooled-10000/README.md",
+      "test_metrics": "experiments/2026-11-20-classifier-pooled-10000/test_metrics.json",
+      "train_rows": 7000,
+      "train_input_range": {
+        "W1_um": [
+          0.42,
+          8.0
+        ],
+        "L1_um": [
+          0.18,
+          8.0
+        ],
+        "W2_um": [
+          0.42,
+          8.0
+        ],
+        "L2_um": [
+          0.18,
+          8.0
+        ],
+        "W3_um": [
+          0.42,
+          8.0
+        ],
+        "L3_um": [
+          0.18,
+          8.0
+        ],
+        "Ibias_uA": [
+          1.501,
+          5.999
+        ]
+      }
+    },
+    {
+      "key": "ac_classifier",
+      "stage": 2,
+      "file": "ac_classifier.pt",
+      "sha256": "d9948bf84afc19e514a6cf62424d971ddc28c91a1839d559aaa60e771d9a417d",
+      "bytes": 44749,
+      "role": "P(AC acceptable): frequency response passes the AC rules rev1 (10 inputs)",
+      "task": "classifier",
+      "label": "ac_acceptable (1 = acceptable; rejects: PM < 0, GM < 12 dB, (near) multiple unity-gain crossings, suspect phase response, gain peaking before the first crossing)",
+      "inputs": [
+        "W1_um",
+        "L1_um",
+        "W2_um",
+        "L2_um",
+        "W3_um",
+        "L3_um",
+        "Ibias_uA",
+        "C0_pF",
+        "C1_pF",
+        "R0_ohm"
+      ],
+      "outputs": [
+        {
+          "name": "probability",
+          "unit": "1"
+        }
+      ],
+      "network": {
+        "layers": [
+          10,
+          32,
+          32,
+          1
+        ],
+        "activation": "relu",
+        "output": "logit -> sigmoid",
+        "l2_alpha": 0.01,
+        "dtype": "float64",
+        "members": 3,
+        "ensemble_rule": "mean of member probabilities",
+        "input_transform": "log10(x), then (x - train mean) / train std"
+      },
+      "member_run_ids": [
+        "acq-rev1-h32-a0.01-07616aee-s17-20261129T144247Z-b1c3",
+        "acq-rev1-h32-a0.01-07616aee-s29-20261129T144248Z-54fe",
+        "acq-rev1-h32-a0.01-07616aee-s43-20261129T144248Z-2c57"
+      ],
+      "stored_threshold": 0.5,
+      "trained_or_frozen": "frozen 2026-11-30T04:16:23Z",
+      "canonical_original": "runs/acq-v2v3v4e5a-12800-nmc0p5-gm12-rev1-trainval-torch/final/classifier_ensemble.pt (gitignored, not distributed)",
+      "tracked_source": "experiments/2026-11-29-ac-classifier-rev1-final/classifier_ensemble.pt",
+      "experiment": "experiments/2026-11-29-ac-classifier-rev1-final/README.md",
+      "test_metrics": "experiments/2026-11-29-ac-classifier-rev1-final/test_metrics.json",
+      "train_rows": 24198,
+      "train_input_range": {
+        "W1_um": [
+          0.425,
+          7.995
+        ],
+        "L1_um": [
+          0.18,
+          8.0
+        ],
+        "W2_um": [
+          0.42,
+          8.0
+        ],
+        "L2_um": [
+          0.18,
+          7.995
+        ],
+        "W3_um": [
+          0.425,
+          8.0
+        ],
+        "L3_um": [
+          0.18,
+          8.0
+        ],
+        "Ibias_uA": [
+          1.501,
+          5.997
+        ],
+        "C0_pF": [
+          2.501,
+          10.0
+        ],
+        "C1_pF": [
+          1.5,
+          5.999
+        ],
+        "R0_ohm": [
+          234.0,
+          55707.0
+        ]
+      }
+    },
+    {
+      "key": "regressor",
+      "stage": 3,
+      "file": "regressor.pt",
+      "sha256": "bbf4461bb7195a866d533938e599ea3b9fb0f7052ccf8728681a28dd2564953f",
+      "bytes": 235557,
+      "role": "gain (dB), UGBW (Hz), phase margin (deg), power (uW) (10 inputs); model B",
+      "task": "regressor",
+      "label": null,
+      "inputs": [
+        "W1_um",
+        "L1_um",
+        "W2_um",
+        "L2_um",
+        "W3_um",
+        "L3_um",
+        "Ibias_uA",
+        "C0_pF",
+        "C1_pF",
+        "R0_ohm"
+      ],
+      "outputs": [
+        {
+          "name": "gain_db",
+          "unit": "dB",
+          "trained_in_log10": false
+        },
+        {
+          "name": "ugbw_hz",
+          "unit": "Hz",
+          "trained_in_log10": true
+        },
+        {
+          "name": "phase_margin_deg",
+          "unit": "deg",
+          "trained_in_log10": false
+        },
+        {
+          "name": "power_uw",
+          "unit": "uW",
+          "trained_in_log10": true
+        }
+      ],
+      "network": {
+        "layers": [
+          10,
+          64,
+          64,
+          64,
+          4
+        ],
+        "activation": "tanh",
+        "output": "identity (standardized)",
+        "l2_alpha": 0.0001,
+        "dtype": "float64",
+        "members": 3,
+        "ensemble_rule": "mean of member standardized outputs, then inverse target transform",
+        "input_transform": "log10(x), then (x - train mean) / train std"
+      },
+      "member_run_ids": [
+        "ha-C12k-86db3fda-s17-20261125T183318Z-bda5",
+        "ha-C12k-86db3fda-s29-20261125T201940Z-f3d2",
+        "ha-C12k-86db3fda-s43-20261125T215941Z-9d78"
+      ],
+      "stored_threshold": null,
+      "trained_or_frozen": "frozen 2026-11-27T17:08:10Z",
+      "canonical_original": "runs/nmcnr-v2v3v4e5a-12800-trainval-torch/final/regressor_ensemble.pt (gitignored, not distributed)",
+      "tracked_source": "experiments/2026-11-27-regressor-b-final/regressor_ensemble.pt",
+      "experiment": "experiments/2026-11-27-regressor-b-final/README.md",
+      "test_metrics": "experiments/2026-11-27-regressor-b-final/test_metrics.json",
+      "train_rows": 23703,
+      "train_input_range": {
+        "W1_um": [
+          0.425,
+          7.995
+        ],
+        "L1_um": [
+          0.18,
+          8.0
+        ],
+        "W2_um": [
+          0.42,
+          8.0
+        ],
+        "L2_um": [
+          0.18,
+          7.995
+        ],
+        "W3_um": [
+          0.425,
+          8.0
+        ],
+        "L3_um": [
+          0.18,
+          8.0
+        ],
+        "Ibias_uA": [
+          1.501,
+          5.997
+        ],
+        "C0_pF": [
+          2.501,
+          10.0
+        ],
+        "C1_pF": [
+          1.5,
+          5.999
+        ],
+        "R0_ohm": [
+          234.0,
+          46711.0
+        ]
+      }
+    }
+  ]
+}

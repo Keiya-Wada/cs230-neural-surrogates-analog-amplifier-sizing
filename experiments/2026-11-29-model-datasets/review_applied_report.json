@@ -1,0 +1,104 @@
+{
+  "created_utc": "2026-11-29T14:28:11+00:00",
+  "review": {
+    "decided": 387,
+    "by_group_and_decision": {
+      "suspect phase response (AC reject) / reject": 172,
+      "regressor row only (8 < GM < 12 dB), rejected in the peaking review / reject": 92,
+      "AC accept, |A| rises before the crossing, rejected in the peaking review / reject": 32,
+      "AC accept, |A| rises before the crossing, rejected in the peaking review / reject_keep_regressor": 9,
+      "regressor row only (8 < GM < 12 dB), rejected in the peaking review / reject_keep_regressor": 23,
+      "AC accept, |A| rises before the crossing / reject_keep_regressor": 52,
+      "AC accept, |A| rises before the crossing / reject": 7
+    }
+  },
+  "ac_classifier": {
+    "dir": "acq_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm12_rev1",
+    "changes": {
+      "train / AC accept -> reject (owner review)": 79,
+      "val / AC accept -> reject (owner review)": 21,
+      "test / AC accept -> reject (rule: rise before the crossing)": 16
+    },
+    "counts": {
+      "train": {
+        "rows": 24198,
+        "designs": 5424,
+        "accept": 12178,
+        "reject": 12020,
+        "reject_by_reason": {
+          "gm_below_12db": 11690,
+          "pm_below_0deg": 2499,
+          "owner_review_reject": 79,
+          "near_multiple_crossing": 223,
+          "multiple_crossing": 357,
+          "suspect_phase_response": 138
+        },
+        "label_source": {
+          "rule": 23886,
+          "owner review": 312
+        }
+      },
+      "val": {
+        "rows": 5228,
+        "designs": 1172,
+        "accept": 2571,
+        "reject": 2657,
+        "reject_by_reason": {
+          "gm_below_12db": 2576,
+          "pm_below_0deg": 598,
+          "multiple_crossing": 81,
+          "near_multiple_crossing": 48,
+          "owner_review_reject": 21,
+          "suspect_phase_response": 34
+        },
+        "label_source": {
+          "rule": 5153,
+          "owner review": 75
+        }
+      },
+      "test": {
+        "rows": 5160,
+        "designs": 1149,
+        "accept": 2578,
+        "reject": 2582,
+        "reject_by_reason": {
+          "gm_below_12db": 2526,
+          "pm_below_0deg": 532,
+          "suspect_phase_response": 19,
+          "multiple_crossing": 84,
+          "near_multiple_crossing": 33,
+          "gain_peaking_before_crossing": 16
+        },
+        "label_source": {
+          "rule": 5125,
+          "rule from the owner review": 35
+        }
+      }
+    }
+  },
+  "regressor": {
+    "dir": "pooled_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm8_rev1",
+    "removed": {
+      "train / owner review: reject": 108,
+      "val / owner review: reject": 23
+    },
+    "kept_by_owner_reject_keep_regressor": {
+      "train / reject_keep_regressor": 66,
+      "val / reject_keep_regressor": 18
+    },
+    "rows": {
+      "train": 14916,
+      "val": 3159,
+      "test": 3166
+    },
+    "rows_by_ac_label": {
+      "train / AC accept": 12178,
+      "val / AC accept": 2571,
+      "test / AC reject": 588,
+      "test / AC accept": 2578,
+      "train / AC reject": 2738,
+      "val / AC reject": 588
+    }
+  },
+  "test_note": "test: aggregate counts only; no test variant is listed"
+}

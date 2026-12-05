@@ -1,0 +1,445 @@
+{
+ "plan": "benchmark/exp1/plan_v1_retry.json",
+ "plan_sha256": "339c93a0ddc7855a9c41aa1d795f235eb50beeb9b49737c8d6726d658fdf2f71",
+ "v1_plan": "benchmark/exp1/plan_v1.json",
+ "v1_plan_sha256": "632c43183fc130afb782afab2633eaf249ca03f7b585f9df27c3eaebbdebf8b1",
+ "task": "T1",
+ "totals": {
+  "jobs": 6,
+  "solved": 0,
+  "runs_total": 0,
+  "all_v1_rounds_reproduced": true,
+  "all_metric_inputs_equal_v1": true,
+  "new_rounds": 18,
+  "new_rounds_with_a_predicted_feasible_design": 0,
+  "new_rounds_with_new_candidates": 0
+ },
+ "jobs": [
+  {
+   "method": "system",
+   "task": "T1",
+   "request_id": "hard-t40-05",
+   "repeat": 0,
+   "stop": "no_new_candidates",
+   "solved": false,
+   "first_success_runs": null,
+   "runs_total": 0,
+   "runs": {
+    "dc": 0,
+    "ac": 0
+   },
+   "designs_evaluated": 0,
+   "metric_inputs_equal_v1": true,
+   "v1_rounds": 3,
+   "v1_rounds_reproduced": true,
+   "rounds": [
+    {
+     "round": 0,
+     "seed": 26,
+     "optimizer_s": 17.737,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 1,
+     "seed": 127,
+     "optimizer_s": 7.419,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 2,
+     "seed": 228,
+     "optimizer_s": 7.637,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 3,
+     "seed": 329,
+     "optimizer_s": 7.849,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 4,
+     "seed": 430,
+     "optimizer_s": 8.072,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 5,
+     "seed": 531,
+     "optimizer_s": 8.184,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    }
+   ],
+   "git_commit": "c9239b5bcd9429556b45ae762e9eb454a4898915",
+   "requests_sha256": "2005796cbcc3603ff3058de138e48432087472c97c395759ca34bbf9df530559",
+   "config_sha256": "b59b8cbbbe8a3808f4f0c659db645141fd227540f37801f6d389fd5b3164c7d3"
+  },
+  {
+   "method": "system",
+   "task": "T1",
+   "request_id": "hard-t40-07",
+   "repeat": 0,
+   "stop": "no_new_candidates",
+   "solved": false,
+   "first_success_runs": null,
+   "runs_total": 0,
+   "runs": {
+    "dc": 0,
+    "ac": 0
+   },
+   "designs_evaluated": 0,
+   "metric_inputs_equal_v1": true,
+   "v1_rounds": 3,
+   "v1_rounds_reproduced": true,
+   "rounds": [
+    {
+     "round": 0,
+     "seed": 28,
+     "optimizer_s": 17.652,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 1,
+     "seed": 129,
+     "optimizer_s": 7.56,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 2,
+     "seed": 230,
+     "optimizer_s": 7.678,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 3,
+     "seed": 331,
+     "optimizer_s": 8.026,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 4,
+     "seed": 432,
+     "optimizer_s": 8.303,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 5,
+     "seed": 533,
+     "optimizer_s": 8.207,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    }
+   ],
+   "git_commit": "c9239b5bcd9429556b45ae762e9eb454a4898915",
+   "requests_sha256": "2005796cbcc3603ff3058de138e48432087472c97c395759ca34bbf9df530559",
+   "config_sha256": "b59b8cbbbe8a3808f4f0c659db645141fd227540f37801f6d389fd5b3164c7d3"
+  },
+  {
+   "method": "system",
+   "task": "T1",
+   "request_id": "hard-t40-05",
+   "repeat": 1,
+   "stop": "no_new_candidates",
+   "solved": false,
+   "first_success_runs": null,
+   "runs_total": 0,
+   "runs": {
+    "dc": 0,
+    "ac": 0
+   },
+   "designs_evaluated": 0,
+   "metric_inputs_equal_v1": true,
+   "v1_rounds": 3,
+   "v1_rounds_reproduced": true,
+   "rounds": [
+    {
+     "round": 0,
+     "seed": 10033,
+     "optimizer_s": 17.514,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 1,
+     "seed": 10134,
+     "optimizer_s": 7.437,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 2,
+     "seed": 10235,
+     "optimizer_s": 7.454,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 3,
+     "seed": 10336,
+     "optimizer_s": 7.939,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 4,
+     "seed": 10437,
+     "optimizer_s": 8.191,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 5,
+     "seed": 10538,
+     "optimizer_s": 8.097,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    }
+   ],
+   "git_commit": "c9239b5bcd9429556b45ae762e9eb454a4898915",
+   "requests_sha256": "2005796cbcc3603ff3058de138e48432087472c97c395759ca34bbf9df530559",
+   "config_sha256": "b59b8cbbbe8a3808f4f0c659db645141fd227540f37801f6d389fd5b3164c7d3"
+  },
+  {
+   "method": "system",
+   "task": "T1",
+   "request_id": "hard-t40-07",
+   "repeat": 1,
+   "stop": "no_new_candidates",
+   "solved": false,
+   "first_success_runs": null,
+   "runs_total": 0,
+   "runs": {
+    "dc": 0,
+    "ac": 0
+   },
+   "designs_evaluated": 0,
+   "metric_inputs_equal_v1": true,
+   "v1_rounds": 3,
+   "v1_rounds_reproduced": true,
+   "rounds": [
+    {
+     "round": 0,
+     "seed": 10035,
+     "optimizer_s": 9.144,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 1,
+     "seed": 10136,
+     "optimizer_s": 8.406,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 2,
+     "seed": 10237,
+     "optimizer_s": 8.003,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 3,
+     "seed": 10338,
+     "optimizer_s": 8.438,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 4,
+     "seed": 10439,
+     "optimizer_s": 8.422,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 5,
+     "seed": 10540,
+     "optimizer_s": 8.226,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    }
+   ],
+   "git_commit": "c9239b5bcd9429556b45ae762e9eb454a4898915",
+   "requests_sha256": "2005796cbcc3603ff3058de138e48432087472c97c395759ca34bbf9df530559",
+   "config_sha256": "b59b8cbbbe8a3808f4f0c659db645141fd227540f37801f6d389fd5b3164c7d3"
+  },
+  {
+   "method": "system",
+   "task": "T1",
+   "request_id": "hard-t40-05",
+   "repeat": 2,
+   "stop": "no_new_candidates",
+   "solved": false,
+   "first_success_runs": null,
+   "runs_total": 0,
+   "runs": {
+    "dc": 0,
+    "ac": 0
+   },
+   "designs_evaluated": 0,
+   "metric_inputs_equal_v1": true,
+   "v1_rounds": 3,
+   "v1_rounds_reproduced": true,
+   "rounds": [
+    {
+     "round": 0,
+     "seed": 20040,
+     "optimizer_s": 9.147,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 1,
+     "seed": 20141,
+     "optimizer_s": 8.339,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 2,
+     "seed": 20242,
+     "optimizer_s": 8.025,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 3,
+     "seed": 20343,
+     "optimizer_s": 8.31,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 4,
+     "seed": 20444,
+     "optimizer_s": 8.43,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 5,
+     "seed": 20545,
+     "optimizer_s": 8.182,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    }
+   ],
+   "git_commit": "c9239b5bcd9429556b45ae762e9eb454a4898915",
+   "requests_sha256": "2005796cbcc3603ff3058de138e48432087472c97c395759ca34bbf9df530559",
+   "config_sha256": "b59b8cbbbe8a3808f4f0c659db645141fd227540f37801f6d389fd5b3164c7d3"
+  },
+  {
+   "method": "system",
+   "task": "T1",
+   "request_id": "hard-t40-07",
+   "repeat": 2,
+   "stop": "no_new_candidates",
+   "solved": false,
+   "first_success_runs": null,
+   "runs_total": 0,
+   "runs": {
+    "dc": 0,
+    "ac": 0
+   },
+   "designs_evaluated": 0,
+   "metric_inputs_equal_v1": true,
+   "v1_rounds": 3,
+   "v1_rounds_reproduced": true,
+   "rounds": [
+    {
+     "round": 0,
+     "seed": 20042,
+     "optimizer_s": 9.121,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 1,
+     "seed": 20143,
+     "optimizer_s": 8.497,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 2,
+     "seed": 20244,
+     "optimizer_s": 8.108,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 3,
+     "seed": 20345,
+     "optimizer_s": 8.486,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 4,
+     "seed": 20446,
+     "optimizer_s": 8.302,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    },
+    {
+     "round": 5,
+     "seed": 20547,
+     "optimizer_s": 8.08,
+     "predicted_feasible": 0,
+     "unique_recommendable": 0,
+     "new_candidates": 0
+    }
+   ],
+   "git_commit": "c9239b5bcd9429556b45ae762e9eb454a4898915",
+   "requests_sha256": "2005796cbcc3603ff3058de138e48432087472c97c395759ca34bbf9df530559",
+   "config_sha256": "b59b8cbbbe8a3808f4f0c659db645141fd227540f37801f6d389fd5b3164c7d3"
+  }
+ ]
+}

@@ -1,0 +1,487 @@
+{
+  "task": "classifier (OP validity, 7 inputs)",
+  "split": "test",
+  "evaluated_utc": "2026-12-03T18:00:05+00:00",
+  "thresholds": [
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "stored_threshold": 0.5,
+  "note": "first and only evaluation of this ensemble on test (supersedes the unrun evaluate_test.py). Thresholds fixed before loading test; nothing is selected on these numbers.",
+  "ensemble": "runs/nmcnr-v2v3-10000-torch/final/classifier_ensemble.pt",
+  "ensemble_sha256": "dc32a6fad924b6be7160c04a038bf2cb2645fb5220712755182f36074af2f046",
+  "member_run_ids": [
+    "final-6bab87fd-s17-20261120T163440Z-e87b",
+    "final-6bab87fd-s29-20261120T163616Z-5843",
+    "final-6bab87fd-s43-20261120T163737Z-daf6"
+  ],
+  "model": {
+    "hidden": [
+      32,
+      32
+    ],
+    "activation": "relu",
+    "alpha": 0.1,
+    "dtype": "float64",
+    "device": "cpu",
+    "adam": {
+      "epochs": 500,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08
+    },
+    "lbfgs": null
+  },
+  "test_source_files_sha256": {
+    "ml/classifier.jsonl": "3128800689e6ecf73bdf59e03887368e4304959d86bc4a903d0fa9f317427697",
+    "ml/regressor.jsonl": "0ef9efed53864442a7a9559a0d480fc3345f9eb91cd15d08a1f32fdab751f593",
+    "validated/samples.jsonl": "c93de4f5e13ce396597c3e341dd6f40c969ee0cbcef943d4fa3c8a25246a01d2"
+  },
+  "subset_status": {
+    "all": "all 1,500 test designs",
+    "v3_test_clean": "never loaded for any OP classifier; model B's 2026-11-27 test read the regressor rows of its OP-valid designs; no OP-classifier choice since this model was frozen on 2026-11-20",
+    "v2_test_previously_used": "evaluated once on 2026-11-08 for the earlier 5k classifier; not a fresh holdout"
+  },
+  "metrics": {
+    "all": {
+      "n": 1500,
+      "n_valid": 887,
+      "n_invalid": 613,
+      "bce": 0.03094744519154232,
+      "by_threshold": {
+        "0.3": {
+          "accepted": 902,
+          "tp": 886,
+          "tn": 597,
+          "false_accepts": 16,
+          "false_rejects": 1,
+          "errors": 17,
+          "accuracy": 0.9886666666666667,
+          "precision": 0.9822616407982262,
+          "false_accept_rate_of_invalid": 0.026101141924959218,
+          "valid_kept": 0.9988726042841037,
+          "error_rate_wilson95": [
+            0.007087940474416899,
+            0.018075256482773812
+          ]
+        },
+        "0.5": {
+          "accepted": 888,
+          "tp": 884,
+          "tn": 609,
+          "false_accepts": 4,
+          "false_rejects": 3,
+          "errors": 7,
+          "accuracy": 0.9953333333333333,
+          "precision": 0.9954954954954955,
+          "false_accept_rate_of_invalid": 0.0065252854812398045,
+          "valid_kept": 0.9966178128523112,
+          "error_rate_wilson95": [
+            0.0022623540815072275,
+            0.009601568618619234
+          ]
+        },
+        "0.7": {
+          "accepted": 864,
+          "tp": 864,
+          "tn": 613,
+          "false_accepts": 0,
+          "false_rejects": 23,
+          "errors": 23,
+          "accuracy": 0.9846666666666667,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.9740698985343855,
+          "error_rate_wilson95": [
+            0.0102389148786146,
+            0.022903846632814653
+          ]
+        },
+        "0.9": {
+          "accepted": 822,
+          "tp": 822,
+          "tn": 613,
+          "false_accepts": 0,
+          "false_rejects": 65,
+          "errors": 65,
+          "accuracy": 0.9566666666666667,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.9267192784667418,
+          "error_rate_wilson95": [
+            0.03414340356776986,
+            0.054856309823329244
+          ]
+        }
+      }
+    },
+    "v3_test_clean": {
+      "n": 750,
+      "n_valid": 447,
+      "n_invalid": 303,
+      "bce": 0.03263251976868388,
+      "by_threshold": {
+        "0.3": {
+          "accepted": 453,
+          "tp": 446,
+          "tn": 296,
+          "false_accepts": 7,
+          "false_rejects": 1,
+          "errors": 8,
+          "accuracy": 0.9893333333333333,
+          "precision": 0.9845474613686535,
+          "false_accept_rate_of_invalid": 0.0231023102310231,
+          "valid_kept": 0.9977628635346756,
+          "error_rate_wilson95": [
+            0.005414669683046013,
+            0.020905796760566687
+          ]
+        },
+        "0.5": {
+          "accepted": 448,
+          "tp": 446,
+          "tn": 301,
+          "false_accepts": 2,
+          "false_rejects": 1,
+          "errors": 3,
+          "accuracy": 0.996,
+          "precision": 0.9955357142857143,
+          "false_accept_rate_of_invalid": 0.006600660066006601,
+          "valid_kept": 0.9977628635346756,
+          "error_rate_wilson95": [
+            0.0013612735689901385,
+            0.011693804134072325
+          ]
+        },
+        "0.7": {
+          "accepted": 434,
+          "tp": 434,
+          "tn": 303,
+          "false_accepts": 0,
+          "false_rejects": 13,
+          "errors": 13,
+          "accuracy": 0.9826666666666667,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.970917225950783,
+          "error_rate_wilson95": [
+            0.010157235796558192,
+            0.029428619387604747
+          ]
+        },
+        "0.9": {
+          "accepted": 413,
+          "tp": 413,
+          "tn": 303,
+          "false_accepts": 0,
+          "false_rejects": 34,
+          "errors": 34,
+          "accuracy": 0.9546666666666667,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.9239373601789709,
+          "error_rate_wilson95": [
+            0.03262003557583651,
+            0.06268045231863743
+          ]
+        }
+      }
+    },
+    "v2_test_previously_used": {
+      "n": 750,
+      "n_valid": 440,
+      "n_invalid": 310,
+      "bce": 0.029262370614400766,
+      "by_threshold": {
+        "0.3": {
+          "accepted": 449,
+          "tp": 440,
+          "tn": 301,
+          "false_accepts": 9,
+          "false_rejects": 0,
+          "errors": 9,
+          "accuracy": 0.988,
+          "precision": 0.9799554565701559,
+          "false_accept_rate_of_invalid": 0.02903225806451613,
+          "valid_kept": 1.0,
+          "error_rate_wilson95": [
+            0.00632586728331239,
+            0.02264767690841036
+          ]
+        },
+        "0.5": {
+          "accepted": 440,
+          "tp": 438,
+          "tn": 308,
+          "false_accepts": 2,
+          "false_rejects": 2,
+          "errors": 4,
+          "accuracy": 0.9946666666666667,
+          "precision": 0.9954545454545455,
+          "false_accept_rate_of_invalid": 0.0064516129032258064,
+          "valid_kept": 0.9954545454545455,
+          "error_rate_wilson95": [
+            0.0020759256905745725,
+            0.013632229760597941
+          ]
+        },
+        "0.7": {
+          "accepted": 430,
+          "tp": 430,
+          "tn": 310,
+          "false_accepts": 0,
+          "false_rejects": 10,
+          "errors": 10,
+          "accuracy": 0.9866666666666667,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.9772727272727273,
+          "error_rate_wilson95": [
+            0.007258256676852261,
+            0.024368365262980543
+          ]
+        },
+        "0.9": {
+          "accepted": 409,
+          "tp": 409,
+          "tn": 310,
+          "false_accepts": 0,
+          "false_rejects": 31,
+          "errors": 31,
+          "accuracy": 0.9586666666666667,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.9295454545454546,
+          "error_rate_wilson95": [
+            0.02926975187681717,
+            0.05807150277332662
+          ]
+        }
+      }
+    }
+  },
+  "members_all": {
+    "seed_0": {
+      "n": 1500,
+      "n_valid": 887,
+      "n_invalid": 613,
+      "bce": 0.03297880359615876,
+      "by_threshold": {
+        "0.3": {
+          "accepted": 895,
+          "tp": 885,
+          "tn": 603,
+          "false_accepts": 10,
+          "false_rejects": 2,
+          "errors": 12,
+          "accuracy": 0.992,
+          "precision": 0.9888268156424581,
+          "false_accept_rate_of_invalid": 0.01631321370309951,
+          "valid_kept": 0.9977452085682075,
+          "error_rate_wilson95": [
+            0.0045822256095402435,
+            0.013931334219118342
+          ]
+        },
+        "0.5": {
+          "accepted": 877,
+          "tp": 874,
+          "tn": 610,
+          "false_accepts": 3,
+          "false_rejects": 13,
+          "errors": 16,
+          "accuracy": 0.9893333333333333,
+          "precision": 0.9965792474344356,
+          "false_accept_rate_of_invalid": 0.004893964110929853,
+          "valid_kept": 0.9853438556933484,
+          "error_rate_wilson95": [
+            0.006576312321062792,
+            0.01725695721042149
+          ]
+        },
+        "0.7": {
+          "accepted": 858,
+          "tp": 858,
+          "tn": 613,
+          "false_accepts": 0,
+          "false_rejects": 29,
+          "errors": 29,
+          "accuracy": 0.9806666666666667,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.9673055242390078,
+          "error_rate_wilson95": [
+            0.013494449728682224,
+            0.027627876336985588
+          ]
+        },
+        "0.9": {
+          "accepted": 814,
+          "tp": 814,
+          "tn": 613,
+          "false_accepts": 0,
+          "false_rejects": 73,
+          "errors": 73,
+          "accuracy": 0.9513333333333334,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.9177001127395716,
+          "error_rate_wilson95": [
+            0.03888362661591451,
+            0.06075550618083598
+          ]
+        }
+      }
+    },
+    "seed_1": {
+      "n": 1500,
+      "n_valid": 887,
+      "n_invalid": 613,
+      "bce": 0.0308753287339792,
+      "by_threshold": {
+        "0.3": {
+          "accepted": 908,
+          "tp": 886,
+          "tn": 591,
+          "false_accepts": 22,
+          "false_rejects": 1,
+          "errors": 23,
+          "accuracy": 0.9846666666666667,
+          "precision": 0.9757709251101322,
+          "false_accept_rate_of_invalid": 0.03588907014681892,
+          "valid_kept": 0.9988726042841037,
+          "error_rate_wilson95": [
+            0.0102389148786146,
+            0.022903846632814653
+          ]
+        },
+        "0.5": {
+          "accepted": 892,
+          "tp": 884,
+          "tn": 605,
+          "false_accepts": 8,
+          "false_rejects": 3,
+          "errors": 11,
+          "accuracy": 0.9926666666666667,
+          "precision": 0.9910313901345291,
+          "false_accept_rate_of_invalid": 0.013050570962479609,
+          "valid_kept": 0.9966178128523112,
+          "error_rate_wilson95": [
+            0.004099723207137282,
+            0.01308390919581488
+          ]
+        },
+        "0.7": {
+          "accepted": 872,
+          "tp": 871,
+          "tn": 612,
+          "false_accepts": 1,
+          "false_rejects": 16,
+          "errors": 17,
+          "accuracy": 0.9886666666666667,
+          "precision": 0.9988532110091743,
+          "false_accept_rate_of_invalid": 0.0016313213703099511,
+          "valid_kept": 0.9819616685456595,
+          "error_rate_wilson95": [
+            0.007087940474416899,
+            0.018075256482773812
+          ]
+        },
+        "0.9": {
+          "accepted": 830,
+          "tp": 830,
+          "tn": 613,
+          "false_accepts": 0,
+          "false_rejects": 57,
+          "errors": 57,
+          "accuracy": 0.962,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.9357384441939121,
+          "error_rate_wilson95": [
+            0.029445029308207155,
+            0.04891526467724054
+          ]
+        }
+      }
+    },
+    "seed_2": {
+      "n": 1500,
+      "n_valid": 887,
+      "n_invalid": 613,
+      "bce": 0.030430890172034993,
+      "by_threshold": {
+        "0.3": {
+          "accepted": 903,
+          "tp": 886,
+          "tn": 596,
+          "false_accepts": 17,
+          "false_rejects": 1,
+          "errors": 18,
+          "accuracy": 0.988,
+          "precision": 0.9811738648947951,
+          "false_accept_rate_of_invalid": 0.02773246329526917,
+          "valid_kept": 0.9988726042841037,
+          "error_rate_wilson95": [
+            0.0076039344422858795,
+            0.018889189940611256
+          ]
+        },
+        "0.5": {
+          "accepted": 886,
+          "tp": 881,
+          "tn": 608,
+          "false_accepts": 5,
+          "false_rejects": 6,
+          "errors": 11,
+          "accuracy": 0.9926666666666667,
+          "precision": 0.9943566591422122,
+          "false_accept_rate_of_invalid": 0.008156606851549755,
+          "valid_kept": 0.9932356257046223,
+          "error_rate_wilson95": [
+            0.004099723207137282,
+            0.01308390919581488
+          ]
+        },
+        "0.7": {
+          "accepted": 867,
+          "tp": 867,
+          "tn": 613,
+          "false_accepts": 0,
+          "false_rejects": 20,
+          "errors": 20,
+          "accuracy": 0.9866666666666667,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.9774520856820744,
+          "error_rate_wilson95": [
+            0.008647712947540034,
+            0.02050526628676995
+          ]
+        },
+        "0.9": {
+          "accepted": 825,
+          "tp": 825,
+          "tn": 613,
+          "false_accepts": 0,
+          "false_rejects": 62,
+          "errors": 62,
+          "accuracy": 0.9586666666666667,
+          "precision": 1.0,
+          "false_accept_rate_of_invalid": 0.0,
+          "valid_kept": 0.9301014656144306,
+          "error_rate_wilson95": [
+            0.032376206722410705,
+            0.05263372439156912
+          ]
+        }
+      }
+    }
+  }
+}

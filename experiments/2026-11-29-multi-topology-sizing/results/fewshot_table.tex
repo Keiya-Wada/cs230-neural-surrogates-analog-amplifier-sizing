@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\caption{\textbf{Post hoc} few-shot check (not pre-registered). $k$ random sizings of the held-out topology (all three loads) are added to training; the test set is that topology's sizings 49--64 for every $k$. Cells: macro MAE of the pooled MLP (M3 architecture and the fold's selected hyperparameters), then the mean paired difference against a ridge fit only on the $k$ new sizings, with Wilcoxon $p$ over 16 topologies. $p$ values are uncorrected. Of the 12 tests shown, 0 fall below the Bonferroni threshold 0.0042.}
+\label{tab:mt-fewshot}
+\begin{tabular}{rcccc}
+\toprule
+$k$ & Gain (dB) & UGBW ($\log_{10}$ Hz) & PM ($^\circ$) & Power ($\log_{10}\,\mu$W) \\
+\midrule
+0 & 19.8 & 0.333 & 32.9 & 0.242 \\
+1 & 15.1 & 0.233 & 28.4 & 0.167 \\
+2 & 13.9 & 0.221 & 27.1 & 0.169 \\
+4 & 10.3 \scriptsize($-1.7$, $p$=0.298) & 0.190 \scriptsize($-0.052$, $p$=0.009) & 25.5 \scriptsize($-0.3$, $p$=0.744) & 0.133 \scriptsize($-0.023$, $p$=0.193) \\
+8 & 9.8 \scriptsize($-1.2$, $p$=0.252) & 0.182 \scriptsize($-0.041$, $p$=0.008) & 24.2 \scriptsize($+0.8$, $p$=0.404) & 0.120 \scriptsize($-0.028$, $p$=0.083) \\
+16 & 8.9 \scriptsize($-1.9$, $p$=0.021) & 0.154 \scriptsize($-0.036$, $p$=0.008) & 20.7 \scriptsize($-0.5$, $p$=0.980) & 0.112 \scriptsize($-0.004$, $p$=0.348) \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,59 @@
+\begin{table}[t]
+\centering\small
+\caption{Held-out-topology error (nested leave-one-topology-out, 16 folds). Mean absolute error per topology, averaged over topologies; brackets give 95\% bootstrap intervals over topologies. 2949 functional points of 3120 simulated.}
+\label{tab:mt-unseen}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Model & Gain (dB) & UGBW ($\log_{10}$ Hz) & PM ($^\circ$) & Power ($\log_{10}\,\mu$W) \\
+\midrule
+M0 Train median & 22.5 \scriptsize[16.6, 29.0] & 0.382 \scriptsize[0.269, 0.516] & \textbf{23.9} \scriptsize[15.5, 34.0] & 0.383 \scriptsize[0.253, 0.530] \\
+M1 Ridge: conditions & 21.1 \scriptsize[15.4, 27.0] & 0.368 \scriptsize[0.265, 0.490] & 26.1 \scriptsize[18.9, 34.6] & 0.240 \scriptsize[0.162, 0.326] \\
+M2 Ridge: + topology counts & 23.3 \scriptsize[17.1, 30.3] & 0.499 \scriptsize[0.355, 0.664] & 27.1 \scriptsize[20.4, 35.2] & 0.341 \scriptsize[0.248, 0.437] \\
+M3 MLP: + counts + sizing & 19.7 \scriptsize[14.9, 25.0] & 0.332 \scriptsize[0.244, 0.443] & 31.9 \scriptsize[24.4, 40.4] & \textbf{0.239} \scriptsize[0.179, 0.306] \\
+M4 GNN: netlist graph + sizing & \textbf{14.0} \scriptsize[10.2, 18.5] & \textbf{0.297} \scriptsize[0.208, 0.390] & 28.1 \scriptsize[20.4, 37.0] & 0.329 \scriptsize[0.258, 0.409] \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\caption{Paired per-topology comparison against the train-median (M0) and conditions-only ridge (M1) baselines on held-out topologies. $\Delta$: mean MAE difference (negative is better); $p$: Wilcoxon signed-rank over 16 topologies; W: topologies where the model is better. Pre-registered success requires $\Delta<0$, a 95\% bootstrap interval excluding 0, and $p<0.05$ against both baselines.}
+\label{tab:mt-paired}
+\begin{tabular}{llrrrrrrc}
+\toprule
+Target & Model & \multicolumn{3}{c}{vs M0} & \multicolumn{3}{c}{vs M1} & Pass \\
+ & & $\Delta$ & $p$ & W & $\Delta$ & $p$ & W & \\
+\midrule
+Gain (dB) & M2 & +0.8 & 0.86 & 9 & +2.3 & 0.71 & 9 & no \\
+Gain (dB) & M3 & -2.8 & 0.35 & 9 & -1.4 & 1.00 & 8 & no \\
+Gain (dB) & M4 & -8.5 & 0.01 & 13 & -7.1 & 0.09 & 10 & no \\
+UGBW ($\log_{10}$ Hz) & M2 & +0.117 & 0.21 & 7 & +0.131 & 0.04 & 6 & no \\
+UGBW ($\log_{10}$ Hz) & M3 & -0.050 & 0.56 & 8 & -0.036 & 0.50 & 9 & no \\
+UGBW ($\log_{10}$ Hz) & M4 & -0.085 & 0.38 & 10 & -0.071 & 0.46 & 10 & no \\
+PM ($^\circ$) & M2 & +3.2 & 0.50 & 8 & +1.0 & 0.74 & 10 & no \\
+PM ($^\circ$) & M3 & +8.1 & 0.06 & 6 & +5.8 & 0.07 & 5 & no \\
+PM ($^\circ$) & M4 & +4.3 & 0.46 & 7 & +2.0 & 0.86 & 10 & no \\
+Power ($\log_{10}\,\mu$W) & M2 & -0.042 & 0.50 & 10 & +0.101 & 0.35 & 7 & no \\
+Power ($\log_{10}\,\mu$W) & M3 & -0.144 & 0.02 & 12 & -0.001 & 0.63 & 7 & no \\
+Power ($\log_{10}\,\mu$W) & M4 & -0.054 & 0.46 & 10 & +0.089 & 0.03 & 4 & no \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\caption{Context: new sizings of topologies seen in training (sizings 49--64 held out for every topology). Same metric as Table~\ref{tab:mt-unseen}.}
+\label{tab:mt-seen}
+\begin{tabular}{lcccc}
+\toprule
+Model & Gain (dB) & UGBW ($\log_{10}$ Hz) & PM ($^\circ$) & Power ($\log_{10}\,\mu$W) \\
+\midrule
+M0 & 20.9 & 0.359 & 22.6 & 0.368 \\
+M1 & 18.9 & 0.346 & 25.5 & 0.223 \\
+M2 & 14.4 & 0.267 & 23.1 & 0.164 \\
+M3 & 8.4 & 0.144 & 18.9 & 0.102 \\
+M4 & 6.8 & 0.092 & 13.7 & 0.067 \\
+\bottomrule
+\end{tabular}
+\end{table}

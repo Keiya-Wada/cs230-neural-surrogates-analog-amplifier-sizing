@@ -1,0 +1,18 @@
+{
+ "name": "exp2_v1",
+ "description": "Experiment II (PROTOCOL section 4), the UGBW-Power frontier only (owner, 2026-12-02). Pre-registered in benchmark/exp2/README.md.",
+ "out": "runs/benchmark/exp2_v1",
+ "context": {
+  "min_gain_db": 123.4,
+  "min_phase_margin_deg": 60.0,
+  "max_area_um2": 4417.0,
+  "min_ugbw_hz": 100000.0,
+  "note": "gain and area: the medians of the 14,391 acceptable train + val variants (123.385 dB, 4,417.2 um2), rounded; PM 60 deg; the UGBW floor of 0.1 MHz does not bind"
+ },
+ "power_caps_uw": [60, 70, 85, 100, 120, 145, 175, 210],
+ "system": {"objective": "max_ugbw", "candidates_per_cap": 10, "repeats": 3, "sim_workers": 8},
+ "hypervolume": {
+  "axes": "log10 UGBW (Hz, maximized) and log10 power (W, minimized)",
+  "reference_point": {"ugbw_hz": 100000.0, "power_w": 0.00023}
+ }
+}

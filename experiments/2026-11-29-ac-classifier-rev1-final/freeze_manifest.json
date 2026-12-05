@@ -1,0 +1,99 @@
+{
+  "frozen_utc": "2026-11-30T04:16:23+00:00",
+  "model": "AC classifier rev1 = acq-rev1-h32-a0.01 seeds 17/29/43, 3-member ensemble",
+  "note": "frozen on validation evidence only; the test split has not been loaded for this model",
+  "ensemble": "runs/acq-v2v3v4e5a-12800-nmc0p5-gm12-rev1-trainval-torch/final/classifier_ensemble.pt",
+  "ensemble_sha256": "d9948bf84afc19e514a6cf62424d971ddc28c91a1839d559aaa60e771d9a417d",
+  "ensemble_bytes": 44749,
+  "selection": "runs/acq-v2v3v4e5a-12800-nmc0p5-gm12-rev1-trainval-torch/final/classifier_selection.json",
+  "selection_sha256": "4f466c3bc2cdd280dab6e7477cd508c15e8b19c8d0aaf71a8406e04dd0c3c61f",
+  "members": [
+    {
+      "seed": 17,
+      "run_id": "acq-rev1-h32-a0.01-07616aee-s17-20261129T144247Z-b1c3",
+      "final_pt": "runs/acq-v2v3v4e5a-12800-nmc0p5-gm12-rev1-trainval-torch/classifier/acq-rev1-h32-a0.01-07616aee-s17-20261129T144247Z-b1c3/checkpoints/final.pt",
+      "final_pt_sha256": "a70772e52a1afe00a904e6b9ed9b31caeb919245a48a1ad7f8b394814b81415a",
+      "final_val_bce_logged": 0.0682472406372513,
+      "val_metrics_at_0.5": {
+        "bce": 0.0682472406372513,
+        "accuracy": 0.9776205049732212,
+        "tp": 2530,
+        "tn": 2581,
+        "fp_invalid_accepted": 76,
+        "fn_valid_rejected": 41,
+        "false_acceptance_rate": 0.02860368837034249,
+        "valid_retention": 0.9840528977051731,
+        "precision": 0.9708365310821182,
+        "n_valid": 2571,
+        "n_invalid": 2657
+      }
+    },
+    {
+      "seed": 29,
+      "run_id": "acq-rev1-h32-a0.01-07616aee-s29-20261129T144248Z-54fe",
+      "final_pt": "runs/acq-v2v3v4e5a-12800-nmc0p5-gm12-rev1-trainval-torch/classifier/acq-rev1-h32-a0.01-07616aee-s29-20261129T144248Z-54fe/checkpoints/final.pt",
+      "final_pt_sha256": "b0d4a9798f23cc94d3482d97b4b8c917584a4fda30cd50038f2c9c2922ef8a3e",
+      "final_val_bce_logged": 0.059147574050494624,
+      "val_metrics_at_0.5": {
+        "bce": 0.059147574050494624,
+        "accuracy": 0.9762815608263198,
+        "tp": 2506,
+        "tn": 2598,
+        "fp_invalid_accepted": 59,
+        "fn_valid_rejected": 65,
+        "false_acceptance_rate": 0.02220549491908167,
+        "valid_retention": 0.9747180085569818,
+        "precision": 0.9769980506822612,
+        "n_valid": 2571,
+        "n_invalid": 2657
+      }
+    },
+    {
+      "seed": 43,
+      "run_id": "acq-rev1-h32-a0.01-07616aee-s43-20261129T144248Z-2c57",
+      "final_pt": "runs/acq-v2v3v4e5a-12800-nmc0p5-gm12-rev1-trainval-torch/classifier/acq-rev1-h32-a0.01-07616aee-s43-20261129T144248Z-2c57/checkpoints/final.pt",
+      "final_pt_sha256": "1d91491bc4cafce42226374250c350637cec5670476a772231c9e8e575813b58",
+      "final_val_bce_logged": 0.062155832912267554,
+      "val_metrics_at_0.5": {
+        "bce": 0.062155832912267554,
+        "accuracy": 0.9764728385615914,
+        "tp": 2499,
+        "tn": 2606,
+        "fp_invalid_accepted": 51,
+        "fn_valid_rejected": 72,
+        "false_acceptance_rate": 0.01919458035378246,
+        "valid_retention": 0.9719953325554259,
+        "precision": 0.98,
+        "n_valid": 2571,
+        "n_invalid": 2657
+      }
+    }
+  ],
+  "checks": {
+    "members_reproduce_logged_val_bce_and_predictions_csv": true,
+    "ensemble_equals_member_mean_atol": 1e-12,
+    "val_metrics_equal_tuning_final_comparison_rev1": "experiments/2026-11-29-ac-classifier-tuning/final_comparison.json"
+  },
+  "val_metrics": "runs/acq-v2v3v4e5a-12800-nmc0p5-gm12-rev1-trainval-torch/final/classifier_val_metrics.json",
+  "val_at_0.5": {
+    "bce": 0.048488700573262024,
+    "accuracy": 0.9802983932670237,
+    "tp": 2517,
+    "tn": 2608,
+    "fp_invalid_accepted": 49,
+    "fn_valid_rejected": 54,
+    "false_acceptance_rate": 0.018441851712457658,
+    "valid_retention": 0.9789964994165694,
+    "precision": 0.9809041309431021,
+    "n_valid": 2571,
+    "n_invalid": 2657
+  },
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.3.5",
+    "torch": "2.15.0+cpu",
+    "torch_threads": 1,
+    "cuda_available": false
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "name": "regressor baseline on nmcnr-v2-5000 (config default, L-BFGS off, seed 17)",
+  "source_run": "runs/nmcnr-v2-5000-torch/regressor/baseline-nolbfgs-d50a664a-s17-20261108T162527Z-7703",
+  "run_id": "baseline-nolbfgs-d50a664a-s17-20261108T162527Z-7703",
+  "training_fingerprint": "8d58ad4b84f938a764a3b1e5d95c727c816001667833abf7d4a50370132b1eda",
+  "model": {
+    "hidden": [
+      64,
+      64
+    ],
+    "activation": "tanh",
+    "alpha": 0.0001,
+    "dtype": "float64",
+    "device": "cpu",
+    "adam": {
+      "epochs": 4000,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08
+    },
+    "lbfgs": null
+  },
+  "architecture": {
+    "layers": [
+      10,
+      64,
+      64,
+      4
+    ],
+    "activation": "tanh",
+    "output": "identity",
+    "library": "PyTorch 2.15.0+cpu",
+    "dtype": "float64",
+    "init": "Glorot uniform (scikit-learn convention)"
+  },
+  "seed": 17,
+  "dataset_hashes": {
+    "classifier.jsonl": "d944ec65a74f54db06e9a5d116c722a4c39e404a9dbc21e7fe12d5d795c8ff8a",
+    "regressor.jsonl": "28d6fdf98c4c67bc256dd559ffc17f281f327e8e99d40886dcf50a54b34eac13"
+  },
+  "split_hash": "d83c6b4b1a73f4861d8db26789affaa4bb56eaae08ee7760392dfc6c4534e900",
+  "split_counts": {
+    "train": {
+      "rows": 8240,
+      "designs": 2092
+    },
+    "val": {
+      "rows": 1824,
+      "designs": 464
+    },
+    "test": {
+      "rows": 1734,
+      "designs": 440
+    }
+  },
+  "splits_loaded": [
+    "train",
+    "val"
+  ],
+  "validation_at_end": {
+    "train_prediction": 0.0006042049674501682,
+    "val_prediction": 0.0035350362850998596,
+    "val_mse_std_total": 0.0035350362850998596,
+    "val_mse_std_gain_db": 0.00768255948412608,
+    "val_gain_db_mae": 0.2976855718625432,
+    "val_gain_db_p95_abs": 0.8504676269485881,
+    "val_gain_db_max_abs": 15.177347478426327,
+    "val_gain_db_design_mean_abs": 0.29793449007676914,
+    "val_gain_db_design_worst_variant_mean_abs": 0.42025143465913856,
+    "val_mse_std_ugbw_hz": 0.002096425671178913,
+    "val_ugbw_hz_mae": 35911.729903359636,
+    "val_ugbw_hz_median_rel_pct": 0.8370675732842503,
+    "val_ugbw_hz_p95_rel_pct": 4.200082965322142,
+    "val_ugbw_hz_max_rel_pct": 45.45399038069915,
+    "val_ugbw_hz_design_mean_pct": 1.46662341119509,
+    "val_ugbw_hz_design_worst_variant_mean_pct": 3.177497813348702,
+    "val_mse_std_pm_deg": 0.0042444759513539515,
+    "val_pm_deg_mae": 1.12264625125721,
+    "val_pm_deg_p95_abs": 3.810033563926856,
+    "val_pm_deg_max_abs": 29.768540832640326,
+    "val_pm_deg_design_mean_abs": 1.1207473190598796,
+    "val_pm_deg_design_worst_variant_mean_abs": 2.4972145842073985,
+    "val_mse_std_power_uw": 0.00011668403374049179,
+    "val_power_uw_mae": 0.3738867792675777,
+    "val_power_uw_median_rel_pct": 0.28287840386567176,
+    "val_power_uw_p95_rel_pct": 0.7961546610054708,
+    "val_power_uw_max_rel_pct": 2.1783214279156304,
+    "val_power_uw_design_mean_pct": 0.32516048885568904,
+    "val_power_uw_design_worst_variant_mean_pct": 0.5122095437051608
+  },
+  "best_val_mse_observed": 0.0035350362850998596,
+  "best_val_step_observed": 4000,
+  "note": "Validation only; test not loaded. The model is the end-of-recipe final.pt, not best.pt.",
+  "sha256": {
+    "config.json": "5250de6b02b591a3727cdd53cab7af2dae942d72dd8c90840a020b921db8c599",
+    "status.json": "f55e23a33dd1a1da1b443f078fabbfced3a2e32a53978e8fe6f9f6397596bc54",
+    "metrics.jsonl": "09e9bf9e506a9817f425163b7b3f75959f55959dce280dc4752ed2d7625eb980",
+    "events.jsonl": "25953d2abda14368c30588837208ce2c8c5404fc94f802b4a3e2145fcc508435",
+    "worst_val_predictions.csv": "6c7cecfd8cd38b87036b0972612f54c6df04b01eeea53b1a78b4b70541a402a7",
+    "final.pt": "e7bb7b0ede1acfe89cf9933841676de6c037ea6d1278148759bc288a4316591d"
+  }
+}

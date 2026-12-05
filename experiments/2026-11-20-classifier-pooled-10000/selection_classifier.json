@@ -1,0 +1,152 @@
+{
+  "task": "classifier",
+  "seed": [
+    17,
+    29,
+    43
+  ],
+  "stage": "owner instruction 2026-11-20: retrain the frozen 2026-11-08 selection unchanged on the pooled v2 + v3 dataset (no re-selection; train + val only, test not loaded)",
+  "metric": "mean end-of-recipe validation BCE over seeds 17/29/43, plus seed stability",
+  "candidates": [
+    {
+      "overrides": {
+        "hidden": [
+          32,
+          32
+        ],
+        "alpha": 0.0
+      },
+      "mean_final_val_bce_3_seeds": 0.08243271986592608,
+      "mean_val_errors_3_seeds": 11.333333333333334
+    },
+    {
+      "overrides": {
+        "hidden": [
+          32,
+          32
+        ],
+        "alpha": 0.0001
+      },
+      "mean_final_val_bce_3_seeds": 0.0887481520032699,
+      "mean_val_errors_3_seeds": 11.666666666666666
+    },
+    {
+      "overrides": {
+        "hidden": [
+          32,
+          32
+        ],
+        "alpha": 0.001
+      },
+      "mean_final_val_bce_3_seeds": 0.0960266743894161,
+      "mean_val_errors_3_seeds": 14.666666666666666
+    },
+    {
+      "overrides": {
+        "hidden": [
+          32,
+          32
+        ],
+        "alpha": 0.01
+      },
+      "mean_final_val_bce_3_seeds": 0.05620787751822369,
+      "mean_val_errors_3_seeds": 13.666666666666666
+    },
+    {
+      "overrides": {
+        "hidden": [
+          32,
+          32
+        ],
+        "alpha": 0.1
+      },
+      "mean_final_val_bce_3_seeds": 0.045135339620825436,
+      "mean_val_errors_3_seeds": 13.333333333333334
+    },
+    {
+      "overrides": {
+        "hidden": [
+          32,
+          32
+        ],
+        "alpha": 1.0
+      },
+      "mean_final_val_bce_3_seeds": 0.11910339264640267,
+      "mean_val_errors_3_seeds": 21.0
+    },
+    {
+      "overrides": {
+        "hidden": [
+          32,
+          32
+        ],
+        "alpha": 10.0
+      },
+      "mean_final_val_bce_3_seeds": 0.4508828125423382,
+      "mean_val_errors_3_seeds": 116.33333333333333
+    }
+  ],
+  "selected_overrides": {
+    "hidden": [
+      32,
+      32
+    ],
+    "alpha": 0.1
+  },
+  "selected_model": {
+    "hidden": [
+      32,
+      32
+    ],
+    "activation": "relu",
+    "alpha": 0.1,
+    "dtype": "float64",
+    "device": "cpu",
+    "adam": {
+      "epochs": 500,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08
+    },
+    "lbfgs": null
+  },
+  "carried_from": {
+    "selection": "experiments/2026-11-08-classifier-final-h32-a0.1/selection_classifier.json",
+    "dataset_hashes": {
+      "classifier.jsonl": "d944ec65a74f54db06e9a5d116c722a4c39e404a9dbc21e7fe12d5d795c8ff8a",
+      "regressor.jsonl": "28d6fdf98c4c67bc256dd559ffc17f281f327e8e99d40886dcf50a54b34eac13"
+    },
+    "split_hash": "d83c6b4b1a73f4861d8db26789affaa4bb56eaae08ee7760392dfc6c4534e900"
+  },
+  "dataset_hashes": {
+    "classifier.jsonl": "3128800689e6ecf73bdf59e03887368e4304959d86bc4a903d0fa9f317427697",
+    "regressor.jsonl": "0ef9efed53864442a7a9559a0d480fc3345f9eb91cd15d08a1f32fdab751f593"
+  },
+  "split_hash": "12c319a458b21c97c61799c166cf2f029da3e292010831f36022be3fdc180465",
+  "split_counts": {
+    "train": {
+      "rows": 7000,
+      "designs": 7000
+    },
+    "val": {
+      "rows": 1500,
+      "designs": 1500
+    },
+    "test": {
+      "rows": 1500,
+      "designs": 1500
+    }
+  },
+  "evidence": [
+    "experiments/2026-11-08-classifier-width-v2-5000",
+    "experiments/2026-11-08-classifier-alpha-h32-v2-5000",
+    "experiments/2026-11-08-classifier-alpha-refine-h32-300ep",
+    "experiments/2026-11-08-classifier-final-h32-a0.1"
+  ],
+  "threshold": 0.5,
+  "threshold_note": "threshold 0.5 kept from the 2026-11-08 owner decision; not re-tuned"
+}

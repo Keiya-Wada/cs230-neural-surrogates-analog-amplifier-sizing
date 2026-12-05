@@ -1,0 +1,28 @@
+{
+  "sample_id": "SYNTHETIC_ONLY_000",
+  "split": "train",
+  "inputs": {
+    "W1_um": 1.1,
+    "L1_um": 0.5,
+    "W2_um": 1.2,
+    "L2_um": 0.8,
+    "W3_um": 2.0,
+    "L3_um": 1.0,
+    "Ibias_uA": 3.0
+  },
+  "targets": {
+    "gain_db": 80.0,
+    "ugbw_hz": 10000000.0,
+    "phase_margin_deg": 90.0,
+    "power_w": 0.00012
+  },
+  "annotations": {
+    "gain_peaking": false,
+    "max_gain_above_dc_db": 0.0,
+    "secondary_crossing_margin_db": null
+  },
+  "policy_version": "2.1.0",
+  "source": "SYNTHETIC_EXAMPLE_ONLY",
+  "run_id": "<RUN_ID>",
+  "dataset_mode": "from_scratch"
+}

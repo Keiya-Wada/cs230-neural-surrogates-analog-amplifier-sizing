@@ -1,0 +1,111 @@
+{
+  "sample_id": "SAMPLE_ID",
+  "inputs": {
+    "W1_um": 1.1,
+    "L1_um": 0.5,
+    "W2_um": 1.2,
+    "L2_um": 0.8,
+    "W3_um": 2.0,
+    "L3_um": 1.0,
+    "Ibias_uA": 3.0
+  },
+  "policy_version": "2.1.0",
+  "policy_sha256": "REPLACE_WITH_ACTUAL_VALIDATOR_HASH",
+  "circuit": "Leung_NMCNR_Pin_3",
+  "inputs_check": {
+    "valid": true,
+    "invalid_or_missing": []
+  },
+  "provenance": {
+    "data_origin": "TEMPLATE_NOT_A_REAL_SIMULATION",
+    "ngspice_ran": false,
+    "dataset_mode": "from_scratch",
+    "run_id": null,
+    "source_kind": "NEW_NGSPICE_RUN_REQUIRED"
+  },
+  "execution_status": "complete",
+  "dc_convergence": {
+    "status": "converged",
+    "reason": null
+  },
+  "op_valid_v2": true,
+  "op": {
+    "op_valid_v2": true,
+    "status": "pass",
+    "failed_transistors": [],
+    "unknown_transistors": [],
+    "devices": "OMITTED_FROM_COMPACT_TEMPLATE_SEE_VALIDATOR_EXAMPLE",
+    "shared_net_errors": [],
+    "reasons": []
+  },
+  "stability_status": "single_crossing_phase_margin_available",
+  "unity_crossings": [
+    {
+      "frequency_hz": 1000000.0,
+      "phase_deg": -115.0,
+      "direction": "down",
+      "at_boundary": false
+    }
+  ],
+  "gain_peaking": {
+    "peaking": false,
+    "max_gain_above_dc_db": 0.0,
+    "peak_frequency_hz": 0.1,
+    "dc_gain_db": 80.0,
+    "dc_reference_frequency_hz": 0.1,
+    "threshold_db": 0.5,
+    "points_above_threshold": 0,
+    "frequency_range_above_threshold_hz": null
+  },
+  "ac_validation": {
+    "unity_crossing_count": 1,
+    "secondary_crossing_margin_db": null,
+    "near_multiple_crossing": null,
+    "measurement_valid": true,
+    "failure_reasons": [],
+    "near_multiple_crossing_check": null
+  },
+  "metrics": {
+    "gain_db": {
+      "value": 80.0,
+      "trusted": true,
+      "reason": null
+    },
+    "ugbw_hz": {
+      "value": 1000000.0,
+      "trusted": true,
+      "reason": null
+    },
+    "phase_margin_deg": {
+      "value": 65.0,
+      "trusted": true,
+      "reason": null
+    },
+    "power_w": {
+      "value": 0.00012,
+      "trusted": true,
+      "reason": null
+    }
+  },
+  "classifier_eligible": true,
+  "measurement_valid": true,
+  "regression_eligible": true,
+  "metric_quality_mask": {
+    "gain_db": true,
+    "ugbw_hz": true,
+    "phase_margin_deg": true,
+    "power_w": true
+  },
+  "metric_training_mask": {
+    "gain_db": true,
+    "ugbw_hz": true,
+    "phase_margin_deg": true,
+    "power_w": true
+  },
+  "training_targets": {
+    "gain_db": 80.0,
+    "ugbw_hz": 1000000.0,
+    "phase_margin_deg": 65.0,
+    "power_w": 0.00012
+  }
+}

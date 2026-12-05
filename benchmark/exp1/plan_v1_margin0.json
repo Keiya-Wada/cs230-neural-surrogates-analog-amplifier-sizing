@@ -1,0 +1,13 @@
+{
+ "name": "exp1_v1_margin0",
+ "description": "Experiment I, the owner's zero-margin fallback of 2026-12-03, post hoc (benchmark/exp1/README.md, 'Amendment: zero-margin fallback'): the six T1 system jobs that still ended without a candidate under the retry amendment, run again with --margin-fallback zero. After six rounds in a row without a new candidate at the calibrated margins, the system gets up to six more rounds with zero margins. Same seeds, budget and settings as plan_v1_retry.json; rounds 0-5 must reproduce exp1_v1_retry.",
+ "requests": {
+  "path": "benchmark/requests/hard_v1.json",
+  "sha256": "2005796cbcc3603ff3058de138e48432087472c97c395759ca34bbf9df530559"
+ },
+ "out": "runs/benchmark/exp1_v1_margin0",
+ "jobs": [
+  {"task": "T1", "methods": ["system"], "repeats": 3, "budget": 300, "request_ids": ["hard-t40-05", "hard-t40-07"],
+   "margin_fallback": "zero"}
+ ]
+}

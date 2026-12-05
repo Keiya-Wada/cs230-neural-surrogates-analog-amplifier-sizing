@@ -1,0 +1,27 @@
+* AC open-loop job: {{CIRCUIT}} sample {{SAMPLE_ID}}
+* Derived from AnalogGym TB_Amplifier_ACDC.cir "ADM TB" (xop1): DC feedback through Lfb,
+* AC drive into the inverting input through Cin, so A(jw) = -v(opout) / v(signal_in).
+* Rendered by analoggym_generator.netlist_builder; do not edit by hand.
+{{INCLUDES}}
+.param supply_voltage={{VDD}}
+.param vcm_v={{VCM}}
+.param PARAM_CLOAD={{CLOAD}}
+.temp {{TEMP}}
+V1 vdd 0 'supply_voltage'
+V2 vss 0 0
+Vindc opin 0 'vcm_v'
+Vin signal_in 0 dc 'vcm_v' ac 1
+Lfb opout opout_dc 1T
+Cin opout_dc signal_in 1T
+xop1 vss vdd opout_dc opin opout {{SUBCKT}}
+Cload1 opout 0 'PARAM_CLOAD'
+
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=12
+{{PRE_AC}}
+ac dec {{AC_PPD}} {{AC_START}} {{AC_STOP}}
+wrdata ac.txt v(opout) v(signal_in)
+.endc
+.end

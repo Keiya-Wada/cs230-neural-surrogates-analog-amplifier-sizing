@@ -1,0 +1,18 @@
+This project's own code is released under the MIT License (see LICENSE).
+
+It is built on third-party work that keeps its own license:
+
+AnalogGym
+  https://github.com/CODA-Team/AnalogGym
+  Copyright (c) 2024, CODA-Team. BSD 3-Clause License (full text: licenses/AnalogGym-LICENSE).
+  We simulate AnalogGym's Leung_NMCNR_Pin_3 amplifier. The dataset generator does not bundle
+  AnalogGym; users point it at their own checkout (see data/generator/README.md).
+  The testbench templates in data/generator/templates/ (tb_ac.cir.tmpl, tb_dc_op.cir.tmpl) are adapted
+  from AnalogGym's TB_Amplifier_ACDC.cir.
+
+SkyWater SKY130 PDK
+  https://github.com/google/skywater-pdk
+  Apache License 2.0 (full text: licenses/SKY130-APACHE-LICENSE).
+  The SPICE device models are not bundled; users install the PDK separately.
+
+ngspice is used as an external simulator and is not distributed here.

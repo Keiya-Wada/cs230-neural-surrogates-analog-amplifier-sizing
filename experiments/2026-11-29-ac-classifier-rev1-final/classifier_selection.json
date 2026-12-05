@@ -1,0 +1,76 @@
+{
+  "task": "classifier (AC acceptability: 1 = AC acceptable)",
+  "label_key": "ac_acceptable",
+  "stage": "owner decision 2026-11-29 on validation evidence: rev1, the recipe kept after the width/depth/L2 tuning (train + val only, test not loaded)",
+  "decision": {
+    "date": "2026-11-29",
+    "by": "owner",
+    "quote": "OK. Freeze rev 1",
+    "context": "reply to the tuning result; the agent's recommendation was option (a), keep rev1 (32 x 32, alpha 0.01)",
+    "record": "docs/decisions.md, entry 2026-11-29 (AC classifier: width, depth and L2 after tuning)"
+  },
+  "evidence": [
+    "experiments/2026-11-29-rev1-training",
+    "experiments/2026-11-29-ac-classifier-tuning"
+  ],
+  "member_stage": "acq-rev1-h32-a0.01",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "member_run_ids": [
+    "acq-rev1-h32-a0.01-07616aee-s17-20261129T144247Z-b1c3",
+    "acq-rev1-h32-a0.01-07616aee-s29-20261129T144248Z-54fe",
+    "acq-rev1-h32-a0.01-07616aee-s43-20261129T144248Z-2c57"
+  ],
+  "weights": "end-of-recipe checkpoints/final.pt (epoch 500); not best.pt",
+  "ensemble_rule": "mean of the members' P(acceptable); predicted acceptable if the mean >= threshold",
+  "threshold": 0.5,
+  "threshold_note": "the recipe threshold, used for every reported count; no other threshold has been chosen",
+  "selected_model": {
+    "hidden": [
+      32,
+      32
+    ],
+    "activation": "relu",
+    "alpha": 0.01,
+    "dtype": "float64",
+    "device": "cpu",
+    "adam": {
+      "epochs": 500,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08
+    },
+    "lbfgs": null
+  },
+  "config": "code/circuit_torch/configs/acq_v2v3v4e5a_12800_nmc0p5_gm12_rev1_trainval.json",
+  "config_sha256": "04c3401618404309e36f82aa8f6abc7a479213ea65f4991e15f3583161f3f25f",
+  "data": {
+    "ml_dir": "data/generated/acq_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm12_rev1_trainval/ml"
+  },
+  "dataset_hashes": {
+    "classifier.jsonl": "f77750d4d4dbc4eafaf21d3463ab3b2be1d10c4e9f3e288259f6e55f18985241"
+  },
+  "split_hash": "a622dd99d0a4a122788e575d9311aad10c5d448c67da5c8304a25727e272c500",
+  "split_counts": {
+    "train": {
+      "rows": 24198,
+      "designs": 5424
+    },
+    "val": {
+      "rows": 5228,
+      "designs": 1172
+    },
+    "test": {
+      "rows": 0,
+      "designs": 0
+    }
+  },
+  "preprocessing_sha256": "2b833e13cf3bb3846f7d7dd506dd32b6c73e66c550ff89c88b0e94f944325b07"
+}

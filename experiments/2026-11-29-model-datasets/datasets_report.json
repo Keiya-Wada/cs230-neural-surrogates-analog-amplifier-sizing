@@ -1,0 +1,148 @@
+{
+  "created_utc": "2026-11-29T13:51:59+00:00",
+  "ac_classifier": {
+    "dir": "acq_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm12",
+    "counts": {
+      "train": {
+        "rows": 24198,
+        "designs": 5424,
+        "accept": 12257,
+        "reject": 11941,
+        "reject_by_reason": {
+          "gm_below_12db": 11690,
+          "pm_below_0deg": 2499,
+          "near_multiple_crossing": 223,
+          "multiple_crossing": 357,
+          "suspect_phase_response": 138
+        },
+        "reject_by_reason_combination": {
+          "gm_below_12db": 8753,
+          "pm_below_0deg + gm_below_12db": 2470,
+          "near_multiple_crossing + gm_below_12db": 136,
+          "multiple_crossing + gm_below_12db": 302,
+          "near_multiple_crossing": 58,
+          "multiple_crossing": 55,
+          "near_multiple_crossing + pm_below_0deg + gm_below_12db": 29,
+          "suspect_phase_response": 138
+        }
+      },
+      "val": {
+        "rows": 5228,
+        "designs": 1172,
+        "accept": 2592,
+        "reject": 2636,
+        "reject_by_reason": {
+          "gm_below_12db": 2576,
+          "pm_below_0deg": 598,
+          "multiple_crossing": 81,
+          "near_multiple_crossing": 48,
+          "suspect_phase_response": 34
+        },
+        "reject_by_reason_combination": {
+          "gm_below_12db": 1882,
+          "pm_below_0deg + gm_below_12db": 591,
+          "multiple_crossing + gm_below_12db": 68,
+          "multiple_crossing": 13,
+          "near_multiple_crossing": 13,
+          "near_multiple_crossing + gm_below_12db": 28,
+          "suspect_phase_response": 34,
+          "near_multiple_crossing + pm_below_0deg + gm_below_12db": 7
+        }
+      },
+      "test": {
+        "rows": 5160,
+        "designs": 1149,
+        "accept": 2594,
+        "reject": 2566,
+        "reject_by_reason": {
+          "gm_below_12db": 2526,
+          "pm_below_0deg": 532,
+          "suspect_phase_response": 19,
+          "multiple_crossing": 84,
+          "near_multiple_crossing": 33
+        },
+        "reject_by_reason_combination": {
+          "gm_below_12db": 1902,
+          "pm_below_0deg + gm_below_12db": 528,
+          "suspect_phase_response": 19,
+          "multiple_crossing": 13,
+          "near_multiple_crossing + gm_below_12db": 21,
+          "near_multiple_crossing + pm_below_0deg + gm_below_12db": 4,
+          "multiple_crossing + gm_below_12db": 71,
+          "near_multiple_crossing": 8
+        }
+      }
+    }
+  },
+  "regressor": {
+    "dir": "pooled_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm8",
+    "counts": {
+      "train": {
+        "regressor_rows": 15024,
+        "regressor_designs": 5106,
+        "rows_before_gm_limit": 23480,
+        "rows_removed_gm_at_or_below_8db": 8456,
+        "designs_that_lose_every_row": 318,
+        "op_classifier_designs": 8960
+      },
+      "val": {
+        "regressor_rows": 3182,
+        "regressor_designs": 1090,
+        "rows_before_gm_limit": 5065,
+        "rows_removed_gm_at_or_below_8db": 1883,
+        "designs_that_lose_every_row": 82,
+        "op_classifier_designs": 1920
+      },
+      "test": {
+        "regressor_rows": 3166,
+        "regressor_designs": 1075,
+        "rows_before_gm_limit": 5024,
+        "rows_removed_gm_at_or_below_8db": 1858,
+        "designs_that_lose_every_row": 74,
+        "op_classifier_designs": 1920
+      }
+    }
+  },
+  "op_classifier": "unchanged: pooled_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5/ml/classifier.jsonl (byte copies in pooled_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm8)",
+  "review_list": {
+    "file": "candidates_ac_peaking.json",
+    "n_trainval": 100,
+    "by_group": {
+      "you rejected it in round 1 (peaking)": 37,
+      "in round 3, not yet decided": 45,
+      "rejected by the steep-drop rule (round 2), not by you": 3,
+      "rejected by the phase rule (round 2), not by you": 1,
+      "not reviewed before": 14
+    },
+    "rise_db_above": {
+      "0.5": 37,
+      "0.1": 74,
+      "0.01": 95,
+      "0.001": 100
+    },
+    "rise_db_max": 2.728643936576019,
+    "test_counts_only": {
+      "<= 0.5 dB": 12,
+      "> 0.5 dB": 4
+    }
+  },
+  "trainval_peaking_review_rejects_by_new_labels": {
+    "in round 3, not yet decided / AC accept / in the regressor": 95,
+    "in round 3, not yet decided / AC reject / in the regressor": 98,
+    "in round 3, not yet decided / AC reject / not in the regressor": 1411,
+    "rejected by the phase rule (round 2), not by you / AC accept / in the regressor": 1,
+    "rejected by the phase rule (round 2), not by you / AC reject / in the regressor": 14,
+    "rejected by the phase rule (round 2), not by you / AC reject / not in the regressor": 684,
+    "rejected by the steep-drop rule (round 2), not by you / AC accept / in the regressor": 3,
+    "rejected by the steep-drop rule (round 2), not by you / AC reject / in the regressor": 10,
+    "rejected by the steep-drop rule (round 2), not by you / AC reject / not in the regressor": 326,
+    "round 1: you rejected it (peaking) / AC accept / in the regressor": 37,
+    "round 1: you rejected it (peaking) / AC reject / in the regressor": 91,
+    "round 1: you rejected it (peaking) / AC reject / not in the regressor": 1013,
+    "round 2: you rejected it / AC reject / not in the regressor": 92,
+    "round 3: you accepted it / AC reject / in the regressor": 1,
+    "round 3: you accepted it / AC reject / not in the regressor": 23,
+    "round 3: you rejected it / AC reject / not in the regressor": 15
+  },
+  "test_note": "test: aggregate counts only; no test variant is listed"
+}

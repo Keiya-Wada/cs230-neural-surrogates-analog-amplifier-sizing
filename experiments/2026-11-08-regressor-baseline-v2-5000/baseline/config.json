@@ -1,0 +1,143 @@
+{
+  "task": "regressor",
+  "stage": "baseline-nolbfgs",
+  "seed": 17,
+  "config_name": "d50a664a",
+  "model": {
+    "hidden": [
+      64,
+      64
+    ],
+    "activation": "tanh",
+    "alpha": 0.0001,
+    "dtype": "float64",
+    "device": "cpu",
+    "adam": {
+      "epochs": 4000,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08
+    },
+    "lbfgs": null
+  },
+  "architecture": {
+    "layers": [
+      10,
+      64,
+      64,
+      4
+    ],
+    "activation": "tanh",
+    "output": "identity",
+    "library": "PyTorch 2.15.0+cpu",
+    "dtype": "float64",
+    "init": "Glorot uniform (scikit-learn convention)"
+  },
+  "features": [
+    "W1_um",
+    "L1_um",
+    "W2_um",
+    "L2_um",
+    "W3_um",
+    "L3_um",
+    "Ibias_uA",
+    "C0_pF",
+    "C1_pF",
+    "R0_ohm"
+  ],
+  "targets": [
+    {
+      "key": "gain_db",
+      "name": "gain_db",
+      "log10": false,
+      "scale": 1.0,
+      "error": "abs",
+      "unit": "dB"
+    },
+    {
+      "key": "ugbw_hz",
+      "name": "ugbw_hz",
+      "log10": true,
+      "scale": 1.0,
+      "error": "rel",
+      "unit": "Hz"
+    },
+    {
+      "key": "phase_margin_deg",
+      "name": "pm_deg",
+      "log10": false,
+      "scale": 1.0,
+      "error": "abs",
+      "unit": "deg",
+      "spec_min": null
+    },
+    {
+      "key": "power_w",
+      "name": "power_uw",
+      "log10": true,
+      "scale": 1000000.0,
+      "error": "rel",
+      "unit": "uW"
+    }
+  ],
+  "threshold": null,
+  "engine_version": "torch-mlp/1",
+  "dataset_hashes": {
+    "classifier.jsonl": "d944ec65a74f54db06e9a5d116c722a4c39e404a9dbc21e7fe12d5d795c8ff8a",
+    "regressor.jsonl": "28d6fdf98c4c67bc256dd559ffc17f281f327e8e99d40886dcf50a54b34eac13"
+  },
+  "split_hash": "d83c6b4b1a73f4861d8db26789affaa4bb56eaae08ee7760392dfc6c4534e900",
+  "split_counts": {
+    "train": {
+      "rows": 8240,
+      "designs": 2092
+    },
+    "val": {
+      "rows": 1824,
+      "designs": 464
+    },
+    "test": {
+      "rows": 1734,
+      "designs": 440
+    }
+  },
+  "splits_loaded": [
+    "train",
+    "val"
+  ],
+  "preprocessing_sha256": "c761e50bf18cf2c0b1818d5602a88690eacae760be45c46589c716592e304524",
+  "instrumentation": {
+    "eval_every": 25,
+    "checkpoint_every": 50,
+    "warnings": {
+      "val_increase_frac": 0.05,
+      "patience_evals": 5,
+      "plateau_evals": 20,
+      "grad_norm": 1000.0
+    },
+    "tensorboard": true
+  },
+  "data": {
+    "ml_dir": "data/generated/20261108T132003Z_360d9d22a8/ml",
+    "validated_jsonl": "data/generated/20261108T132003Z_360d9d22a8/validated/samples.jsonl"
+  },
+  "code": {
+    "git_commit": "077f761aee0d25f5f65babe52026421c4eb180ad",
+    "circuit_torch_dirty": true
+  },
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.3.5",
+    "torch": "2.15.0+cpu",
+    "torch_threads": 16,
+    "cuda_available": false
+  },
+  "experiment_id": "nmcnr-v2-5000-torch",
+  "run_id": "baseline-nolbfgs-d50a664a-s17-20261108T162527Z-7703",
+  "training_fingerprint": "8d58ad4b84f938a764a3b1e5d95c727c816001667833abf7d4a50370132b1eda"
+}

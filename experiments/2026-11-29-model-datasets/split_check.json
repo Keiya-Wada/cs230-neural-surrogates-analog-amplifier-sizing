@@ -1,0 +1,150 @@
+{
+  "source_run_designs": {
+    "test": 1920,
+    "val": 1920,
+    "train": 8960
+  },
+  "datasets": {
+    "OP classifier": {
+      "file": "pooled_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm8_rev1/ml/classifier.jsonl",
+      "rows": 12800,
+      "designs": 12800,
+      "rows_by_split": {
+        "test": 1920,
+        "val": 1920,
+        "train": 8960
+      },
+      "designs_in_more_than_one_split": 0,
+      "designs_whose_split_differs_from_the_source_run": 0,
+      "test_rows": null,
+      "duplicates_7_transistor_inputs": {
+        "distinct_input_vectors": 12800,
+        "identical_inputs_in_more_than_one_split": 0,
+        "identical_inputs_under_more_than_one_id": 0
+      },
+      "pass": true
+    },
+    "OP classifier, train/val copy": {
+      "file": "pooled_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm8_rev1_trainval/ml/classifier.jsonl",
+      "rows": 10880,
+      "designs": 10880,
+      "rows_by_split": {
+        "val": 1920,
+        "train": 8960
+      },
+      "designs_in_more_than_one_split": 0,
+      "designs_whose_split_differs_from_the_source_run": 0,
+      "test_rows": 0,
+      "duplicates_7_transistor_inputs": {
+        "distinct_input_vectors": 10880,
+        "identical_inputs_in_more_than_one_split": 0,
+        "identical_inputs_under_more_than_one_id": 0
+      },
+      "pass": true
+    },
+    "AC classifier": {
+      "file": "acq_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm12_rev1/ml/classifier.jsonl",
+      "rows": 34586,
+      "designs": 7745,
+      "rows_by_split": {
+        "test": 5160,
+        "val": 5228,
+        "train": 24198
+      },
+      "designs_in_more_than_one_split": 0,
+      "designs_whose_split_differs_from_the_source_run": 0,
+      "test_rows": null,
+      "variant_rows_whose_split_differs_from_their_design_op_row": 0,
+      "variant_rows_of_op_invalid_designs": 0,
+      "duplicates_10_inputs": {
+        "distinct_input_vectors": 34586,
+        "identical_inputs_in_more_than_one_split": 0,
+        "identical_inputs_under_more_than_one_id": 0
+      },
+      "duplicates_7_transistor_inputs_across_designs": {
+        "distinct_input_vectors": 7745,
+        "identical_inputs_in_more_than_one_split": 0,
+        "identical_inputs_under_more_than_one_id": 0
+      },
+      "pass": true
+    },
+    "AC classifier, train/val copy": {
+      "file": "acq_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm12_rev1_trainval/ml/classifier.jsonl",
+      "rows": 29426,
+      "designs": 6596,
+      "rows_by_split": {
+        "val": 5228,
+        "train": 24198
+      },
+      "designs_in_more_than_one_split": 0,
+      "designs_whose_split_differs_from_the_source_run": 0,
+      "test_rows": 0,
+      "variant_rows_whose_split_differs_from_their_design_op_row": 0,
+      "variant_rows_of_op_invalid_designs": 0,
+      "duplicates_10_inputs": {
+        "distinct_input_vectors": 29426,
+        "identical_inputs_in_more_than_one_split": 0,
+        "identical_inputs_under_more_than_one_id": 0
+      },
+      "duplicates_7_transistor_inputs_across_designs": {
+        "distinct_input_vectors": 6596,
+        "identical_inputs_in_more_than_one_split": 0,
+        "identical_inputs_under_more_than_one_id": 0
+      },
+      "pass": true
+    },
+    "Regressor": {
+      "file": "pooled_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm8_rev1/ml/regressor.jsonl",
+      "rows": 21241,
+      "designs": 7243,
+      "rows_by_split": {
+        "test": 3166,
+        "val": 3159,
+        "train": 14916
+      },
+      "designs_in_more_than_one_split": 0,
+      "designs_whose_split_differs_from_the_source_run": 0,
+      "test_rows": null,
+      "variant_rows_whose_split_differs_from_their_design_op_row": 0,
+      "variant_rows_of_op_invalid_designs": 0,
+      "duplicates_10_inputs": {
+        "distinct_input_vectors": 21241,
+        "identical_inputs_in_more_than_one_split": 0,
+        "identical_inputs_under_more_than_one_id": 0
+      },
+      "duplicates_7_transistor_inputs_across_designs": {
+        "distinct_input_vectors": 7243,
+        "identical_inputs_in_more_than_one_split": 0,
+        "identical_inputs_under_more_than_one_id": 0
+      },
+      "pass": true
+    },
+    "Regressor, train/val copy": {
+      "file": "pooled_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm8_rev1_trainval/ml/regressor.jsonl",
+      "rows": 18075,
+      "designs": 6168,
+      "rows_by_split": {
+        "val": 3159,
+        "train": 14916
+      },
+      "designs_in_more_than_one_split": 0,
+      "designs_whose_split_differs_from_the_source_run": 0,
+      "test_rows": 0,
+      "variant_rows_whose_split_differs_from_their_design_op_row": 0,
+      "variant_rows_of_op_invalid_designs": 0,
+      "duplicates_10_inputs": {
+        "distinct_input_vectors": 18075,
+        "identical_inputs_in_more_than_one_split": 0,
+        "identical_inputs_under_more_than_one_id": 0
+      },
+      "duplicates_7_transistor_inputs_across_designs": {
+        "distinct_input_vectors": 6168,
+        "identical_inputs_in_more_than_one_split": 0,
+        "identical_inputs_under_more_than_one_id": 0
+      },
+      "pass": true
+    }
+  },
+  "all_pass": true,
+  "failures": []
+}

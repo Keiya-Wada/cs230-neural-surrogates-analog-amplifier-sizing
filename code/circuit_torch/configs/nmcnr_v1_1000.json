@@ -1,0 +1,206 @@
+{
+  "experiment_id": "nmcnr-v1-1000-torch",
+  "runs_root": "runs",
+  "data": {
+    "ml_dir": "data/generated/20261027T174038Z_cfd2124fc2/ml",
+    "validated_jsonl": "data/generated/20261027T174038Z_cfd2124fc2/validated/samples.jsonl"
+  },
+  "seeds": {
+    "select": 17,
+    "final": [
+      17,
+      29,
+      43
+    ]
+  },
+  "tasks": {
+    "classifier": {
+      "features": [
+        "W1_um",
+        "L1_um",
+        "W2_um",
+        "L2_um",
+        "W3_um",
+        "L3_um",
+        "Ibias_uA"
+      ],
+      "threshold": 0.5,
+      "model": {
+        "hidden": [
+          128,
+          128
+        ],
+        "activation": "relu",
+        "alpha": 0.01,
+        "dtype": "float64",
+        "device": "cpu",
+        "adam": {
+          "epochs": 500,
+          "batch_size": 64,
+          "learning_rate": 0.001,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08
+        },
+        "lbfgs": null
+      },
+      "select_grid": [
+        {
+          "activation": "relu",
+          "alpha": 0.0001
+        },
+        {
+          "activation": "relu",
+          "alpha": 0.001
+        },
+        {
+          "activation": "relu",
+          "alpha": 0.01
+        },
+        {
+          "activation": "tanh",
+          "alpha": 0.0001
+        },
+        {
+          "activation": "tanh",
+          "alpha": 0.001
+        },
+        {
+          "activation": "tanh",
+          "alpha": 0.01
+        }
+      ]
+    },
+    "regressor": {
+      "features": [
+        "W1_um",
+        "L1_um",
+        "W2_um",
+        "L2_um",
+        "W3_um",
+        "L3_um",
+        "Ibias_uA",
+        "C0_pF",
+        "C1_pF",
+        "R0_ohm"
+      ],
+      "targets": [
+        {
+          "key": "gain_db",
+          "name": "gain_db",
+          "log10": false,
+          "scale": 1.0,
+          "error": "abs",
+          "unit": "dB"
+        },
+        {
+          "key": "ugbw_hz",
+          "name": "ugbw_hz",
+          "log10": true,
+          "scale": 1.0,
+          "error": "rel",
+          "unit": "Hz"
+        },
+        {
+          "key": "phase_margin_deg",
+          "name": "pm_deg",
+          "log10": false,
+          "scale": 1.0,
+          "error": "abs",
+          "unit": "deg",
+          "spec_min": null
+        },
+        {
+          "key": "power_w",
+          "name": "power_uw",
+          "log10": true,
+          "scale": 1000000.0,
+          "error": "rel",
+          "unit": "uW"
+        }
+      ],
+      "worst_k": 10,
+      "model": {
+        "hidden": [
+          64,
+          64
+        ],
+        "activation": "tanh",
+        "alpha": 0.0001,
+        "dtype": "float64",
+        "device": "cpu",
+        "adam": {
+          "epochs": 4000,
+          "batch_size": 256,
+          "learning_rate": 0.001,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08
+        },
+        "lbfgs": {
+          "max_iter": 300,
+          "max_fun": 5000,
+          "tol": 1e-08,
+          "lr": 1.0,
+          "tolerance_change": 1e-09,
+          "history_size": 10
+        }
+      },
+      "select_grid": [
+        {
+          "alpha": 0.0,
+          "adam.epochs": 1000
+        },
+        {
+          "alpha": 0.0,
+          "adam.epochs": 4000
+        },
+        {
+          "alpha": 0.0001,
+          "adam.epochs": 1000
+        },
+        {
+          "alpha": 0.0001,
+          "adam.epochs": 4000
+        },
+        {
+          "alpha": 0.001,
+          "adam.epochs": 1000
+        },
+        {
+          "alpha": 0.001,
+          "adam.epochs": 4000
+        },
+        {
+          "alpha": 0.01,
+          "adam.epochs": 1000
+        },
+        {
+          "alpha": 0.01,
+          "adam.epochs": 4000
+        }
+      ]
+    }
+  },
+  "instrumentation": {
+    "tensorboard": true,
+    "classifier": {
+      "eval_every": 10,
+      "checkpoint_every": 25
+    },
+    "regressor": {
+      "eval_every": 25,
+      "checkpoint_every": 50
+    },
+    "warnings": {
+      "val_increase_frac": 0.05,
+      "patience_evals": 5,
+      "plateau_evals": 20,
+      "grad_norm": 1000.0
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "question": "are gate-excluded variants (multiple crossings etc.) used in model B training, validation or test?",
+  "variants_with_a_gate_record": 34586,
+  "gate_status_counts": {
+    "single_crossing_phase_margin_available": 33873,
+    "phase_margin_out_of_bounds": 187,
+    "ambiguous_multiple_crossings": 522,
+    "suspect_phase_response": 4
+  },
+  "excluded_variants_by_split_and_status": {
+    "test / ambiguous_multiple_crossings": 84,
+    "test / phase_margin_out_of_bounds": 19,
+    "train / ambiguous_multiple_crossings": 357,
+    "train / phase_margin_out_of_bounds": 135,
+    "train / suspect_phase_response": 3,
+    "val / ambiguous_multiple_crossings": 81,
+    "val / phase_margin_out_of_bounds": 33,
+    "val / suspect_phase_response": 1
+  },
+  "tables": {
+    "trainval_copy (training + validation)": {
+      "file": "data/generated/pooled_nmcnr_v2_v3_v4edges_v5a_12800_trainval/ml/regressor.jsonl",
+      "sha256": "b85a7cc3f172aad4d3ad93153b27c1748195a3a1be27e12dc71d3105ae4e14e0",
+      "by_split": {
+        "train": {
+          "rows": 23703,
+          "rows_without_gate_record": 0,
+          "rows_that_are_gate_excluded": 0,
+          "rows_with_status_multiple_crossings": 0,
+          "rows_with_more_than_one_stored_crossing": 0,
+          "rows_with_exactly_one_stored_crossing": 23703,
+          "rows_with_all_four_metrics_trusted": 23703,
+          "rows_with_measurement_valid_flag": 23703
+        },
+        "val": {
+          "rows": 5113,
+          "rows_without_gate_record": 0,
+          "rows_that_are_gate_excluded": 0,
+          "rows_with_status_multiple_crossings": 0,
+          "rows_with_more_than_one_stored_crossing": 0,
+          "rows_with_exactly_one_stored_crossing": 5113,
+          "rows_with_all_four_metrics_trusted": 5113,
+          "rows_with_measurement_valid_flag": 5113
+        }
+      }
+    },
+    "full_pool test rows (test evaluation)": {
+      "file": "data/generated/pooled_nmcnr_v2_v3_v4edges_v5a_12800/ml/regressor.jsonl",
+      "sha256": "0c19dc353c64f3c543237f04055d42eb4d612c24a74524575dce5d3b20f2e37a",
+      "by_split": {
+        "test": {
+          "rows": 5057,
+          "rows_without_gate_record": 0,
+          "rows_that_are_gate_excluded": 0,
+          "rows_with_status_multiple_crossings": 0,
+          "rows_with_more_than_one_stored_crossing": 0,
+          "rows_with_exactly_one_stored_crossing": 5057,
+          "rows_with_all_four_metrics_trusted": 5057,
+          "rows_with_measurement_valid_flag": 5057
+        }
+      }
+    }
+  },
+  "classifier_note": "the classifier is trained on design rows with the OP label only (no AC data). Designs that own an excluded variant are in it as OP-valid designs; the excluded variants themselves are not.",
+  "designs_owning_an_excluded_variant_by_split": {
+    "train": 365,
+    "test": 74,
+    "val": 83
+  },
+  "all_checks_pass": true,
+  "ensemble_sha256": "bbf4461bb7195a866d533938e599ea3b9fb0f7052ccf8728681a28dd2564953f"
+}

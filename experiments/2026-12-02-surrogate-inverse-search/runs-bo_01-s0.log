@@ -1,0 +1,8 @@
+evaluator ready: 44.2
+ L0_relaxed10                 bo s0: ok=True first=1 charged=16 best_v=0.000 spice=195.84s sur=0.0s
+           L1                 bo s0: ok=True first=6 charged=16 best_v=0.000 spice=177.75s sur=0.0s
+           L2                 bo s0: ok=True first=17 charged=32 best_v=0.000 spice=203.52s sur=43.41s
+           L3                 bo s0: ok=True first=49 charged=64 best_v=0.000 spice=46.01s sur=89.45s
+  L4_balanced                 bo s0: ok=True first=37 charged=48 best_v=0.000 spice=11.45s sur=58.41s
+         fast                 bo s0: ok=True first=50 charged=64 best_v=0.000 spice=15.91s sur=121.63s
+    high_gain                 bo s0: ok=False first=None charged=128 best_v=0.374 spice=30.51s sur=289.22s

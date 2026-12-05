@@ -1,0 +1,86 @@
+{
+ "rows": 3120,
+ "functional": 2949,
+ "per_topology": {
+  "amp_acbc": {
+   "rows": 195,
+   "functional": 177,
+   "ugbw_pm_reportable": 176
+  },
+  "amp_affc": {
+   "rows": 195,
+   "functional": 162,
+   "ugbw_pm_reportable": 151
+  },
+  "amp_az": {
+   "rows": 195,
+   "functional": 192,
+   "ugbw_pm_reportable": 146
+  },
+  "amp_azc": {
+   "rows": 195,
+   "functional": 195,
+   "ugbw_pm_reportable": 195
+  },
+  "amp_cfcc": {
+   "rows": 195,
+   "functional": 183,
+   "ugbw_pm_reportable": 145
+  },
+  "amp_clia": {
+   "rows": 195,
+   "functional": 195,
+   "ugbw_pm_reportable": 132
+  },
+  "amp_dacfc": {
+   "rows": 195,
+   "functional": 159,
+   "ugbw_pm_reportable": 103
+  },
+  "amp_dfcfc1": {
+   "rows": 195,
+   "functional": 195,
+   "ugbw_pm_reportable": 186
+  },
+  "amp_dfcfc2": {
+   "rows": 195,
+   "functional": 195,
+   "ugbw_pm_reportable": 195
+  },
+  "amp_iac": {
+   "rows": 195,
+   "functional": 195,
+   "ugbw_pm_reportable": 102
+  },
+  "amp_nmcf": {
+   "rows": 195,
+   "functional": 195,
+   "ugbw_pm_reportable": 191
+  },
+  "amp_nmcnr": {
+   "rows": 195,
+   "functional": 195,
+   "ugbw_pm_reportable": 162
+  },
+  "amp_pfc": {
+   "rows": 195,
+   "functional": 195,
+   "ugbw_pm_reportable": 189
+  },
+  "amp_raffc": {
+   "rows": 195,
+   "functional": 195,
+   "ugbw_pm_reportable": 167
+  },
+  "amp_smc": {
+   "rows": 195,
+   "functional": 126,
+   "ugbw_pm_reportable": 118
+  },
+  "amp_tcfc": {
+   "rows": 195,
+   "functional": 195,
+   "ugbw_pm_reportable": 195
+  }
+ }
+}

@@ -1,0 +1,2 @@
+3120 4107s Counter({('dc_ac_ok', 'unique_downward_crossing'): 2643, ('dc_ac_ok', 'multiple_crossings'): 219, ('dc_ac_ok', 'unexpected_polarity_or_upward_crossing'): 134, ('dc_ac_ok', 'no_crossing'): 81, ('dc_ac_ok', 'phase_out_of_reporting_range'): 43})
+rc=0

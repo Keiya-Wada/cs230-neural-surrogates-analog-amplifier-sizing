@@ -1,0 +1,4 @@
+{'circuits': 10000, 'topologies': 4541, 'bw_missing': 769, 'fold_test_topologies': [909, 908, 908, 908, 908]}
+folds done
+curve done
+exit=0

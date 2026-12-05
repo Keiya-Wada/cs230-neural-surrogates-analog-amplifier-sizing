@@ -1,0 +1,50 @@
+unseen_topology  gain_dB     M0 22.527
+unseen_topology  gain_dB     M1 21.068
+unseen_topology  gain_dB     M2 23.326  vs M0 +0.799 p=0.86 | vs M1 +2.258 p=0.706 | pass=False
+unseen_topology  gain_dB     M3 19.716  vs M0 -2.811 p=0.348 | vs M1 -1.352 p=1 | pass=False
+unseen_topology  gain_dB     M4 13.997  vs M0 -8.529 p=0.00763 | vs M1 -7.070 p=0.0934 | pass=False
+unseen_topology  log_ugbw    M0 0.382
+unseen_topology  log_ugbw    M1 0.368
+unseen_topology  log_ugbw    M2 0.499  vs M0 +0.117 p=0.211 | vs M1 +0.131 p=0.0443 | pass=False
+unseen_topology  log_ugbw    M3 0.332  vs M0 -0.050 p=0.562 | vs M1 -0.036 p=0.495 | pass=False
+unseen_topology  log_ugbw    M4 0.297  vs M0 -0.085 p=0.375 | vs M1 -0.071 p=0.464 | pass=False
+unseen_topology  pm_deg      M0 23.850
+unseen_topology  pm_deg      M1 26.136
+unseen_topology  pm_deg      M2 27.096  vs M0 +3.246 p=0.495 | vs M1 +0.960 p=0.744 | pass=False
+unseen_topology  pm_deg      M3 31.949  vs M0 +8.099 p=0.0577 | vs M1 +5.813 p=0.0739 | pass=False
+unseen_topology  pm_deg      M4 28.123  vs M0 +4.273 p=0.464 | vs M1 +1.987 p=0.86 | pass=False
+unseen_topology  log_power   M0 0.383
+unseen_topology  log_power   M1 0.240
+unseen_topology  log_power   M2 0.341  vs M0 -0.042 p=0.495 | vs M1 +0.101 p=0.348 | pass=False
+unseen_topology  log_power   M3 0.239  vs M0 -0.144 p=0.0155 | vs M1 -0.001 p=0.632 | pass=False
+unseen_topology  log_power   M4 0.329  vs M0 -0.054 p=0.464 | vs M1 +0.089 p=0.0335 | pass=False
+seen_topology    gain_dB     M0 20.912
+seen_topology    gain_dB     M1 18.901
+seen_topology    gain_dB     M2 14.375
+seen_topology    gain_dB     M3 8.410
+seen_topology    gain_dB     M4 6.753
+seen_topology    log_ugbw    M0 0.359
+seen_topology    log_ugbw    M1 0.346
+seen_topology    log_ugbw    M2 0.267
+seen_topology    log_ugbw    M3 0.144
+seen_topology    log_ugbw    M4 0.092
+seen_topology    pm_deg      M0 22.622
+seen_topology    pm_deg      M1 25.537
+seen_topology    pm_deg      M2 23.117
+seen_topology    pm_deg      M3 18.913
+seen_topology    pm_deg      M4 13.680
+seen_topology    log_power   M0 0.368
+seen_topology    log_power   M1 0.223
+seen_topology    log_power   M2 0.164
+seen_topology    log_power   M3 0.102
+seen_topology    log_power   M4 0.067
+unseen_topology  functional  M0 0.757
+unseen_topology  functional  M1 0.223
+unseen_topology  functional  M2 0.204
+unseen_topology  functional  M3 0.674
+unseen_topology  functional  M4 0.595
+seen_topology    functional  M0 0.648
+seen_topology    functional  M1 0.158
+seen_topology    functional  M2 0.129
+seen_topology    functional  M3 0.173
+seen_topology    functional  M4 0.307

@@ -1,0 +1,172 @@
+{
+  "experiment_id": "nmcnr-v2v3v4e5a-12800-nmc0p5-gm8-rev1-trainval-torch",
+  "runs_root": "runs",
+  "data": {
+    "ml_dir": "data/generated/pooled_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm8_rev1_trainval/ml",
+    "validated_jsonl": "data/generated/pooled_nmcnr_v2_v3_v4edges_v5a_12800_nmc0p5_gm8_rev1_trainval/validated/samples.jsonl"
+  },
+  "seeds": {
+    "select": 17,
+    "final": [
+      17,
+      29,
+      43
+    ]
+  },
+  "tasks": {
+    "classifier": {
+      "features": [
+        "W1_um",
+        "L1_um",
+        "W2_um",
+        "L2_um",
+        "W3_um",
+        "L3_um",
+        "Ibias_uA"
+      ],
+      "threshold": 0.5,
+      "model": {
+        "hidden": [
+          128,
+          128
+        ],
+        "activation": "relu",
+        "alpha": 0.01,
+        "dtype": "float64",
+        "device": "cpu",
+        "adam": {
+          "epochs": 500,
+          "batch_size": 64,
+          "learning_rate": 0.001,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08
+        },
+        "lbfgs": null
+      },
+      "select_grid": [
+        {
+          "activation": "relu",
+          "alpha": 0.0001
+        },
+        {
+          "activation": "relu",
+          "alpha": 0.001
+        },
+        {
+          "activation": "relu",
+          "alpha": 0.01
+        },
+        {
+          "activation": "tanh",
+          "alpha": 0.0001
+        },
+        {
+          "activation": "tanh",
+          "alpha": 0.001
+        },
+        {
+          "activation": "tanh",
+          "alpha": 0.01
+        }
+      ]
+    },
+    "regressor": {
+      "features": [
+        "W1_um",
+        "L1_um",
+        "W2_um",
+        "L2_um",
+        "W3_um",
+        "L3_um",
+        "Ibias_uA",
+        "C0_pF",
+        "C1_pF",
+        "R0_ohm"
+      ],
+      "targets": [
+        {
+          "key": "gain_db",
+          "name": "gain_db",
+          "log10": false,
+          "scale": 1.0,
+          "error": "abs",
+          "unit": "dB"
+        },
+        {
+          "key": "ugbw_hz",
+          "name": "ugbw_hz",
+          "log10": true,
+          "scale": 1.0,
+          "error": "rel",
+          "unit": "Hz"
+        },
+        {
+          "key": "phase_margin_deg",
+          "name": "pm_deg",
+          "log10": false,
+          "scale": 1.0,
+          "error": "abs",
+          "unit": "deg",
+          "spec_min": null
+        },
+        {
+          "key": "power_w",
+          "name": "power_uw",
+          "log10": true,
+          "scale": 1000000.0,
+          "error": "rel",
+          "unit": "uW"
+        }
+      ],
+      "worst_k": 10,
+      "model": {
+        "hidden": [
+          64,
+          64,
+          64
+        ],
+        "activation": "tanh",
+        "alpha": 0.0001,
+        "dtype": "float64",
+        "device": "cpu",
+        "adam": {
+          "epochs": 12000,
+          "batch_size": 256,
+          "learning_rate": 0.001,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "schedule": {
+            "type": "constant_then_cosine",
+            "decay_start": 9000,
+            "min_lr": 1e-05
+          }
+        },
+        "lbfgs": null
+      },
+      "select_grid": []
+    }
+  },
+  "instrumentation": {
+    "tensorboard": true,
+    "classifier": {
+      "eval_every": 10,
+      "checkpoint_every": 25
+    },
+    "regressor": {
+      "eval_every": 1,
+      "checkpoint_every": 50
+    },
+    "warnings": {
+      "val_increase_frac": 0.05,
+      "patience_evals": 125,
+      "plateau_evals": 500,
+      "grad_norm": 1000.0
+    }
+  }
+}

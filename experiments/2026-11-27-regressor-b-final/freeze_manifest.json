@@ -1,0 +1,48 @@
+{
+  "frozen_utc": "2026-11-27T17:08:10+00:00",
+  "model": "B = ha-C12k seeds 17/29/43, 3-member ensemble",
+  "note": "written before the test split was loaded; evaluate_test.py refuses to run if the hash differs",
+  "ensemble": "runs/nmcnr-v2v3v4e5a-12800-trainval-torch/final/regressor_ensemble.pt",
+  "ensemble_sha256": "bbf4461bb7195a866d533938e599ea3b9fb0f7052ccf8728681a28dd2564953f",
+  "ensemble_bytes": 235557,
+  "selection": "runs/nmcnr-v2v3v4e5a-12800-trainval-torch/final/regressor_selection.json",
+  "selection_sha256": "c5561d04ad87e744a7615d7dc5e887c5ab77eb1b41c47cdd40bc388e839bedaa",
+  "members": [
+    {
+      "seed": 17,
+      "run_id": "ha-C12k-86db3fda-s17-20261125T183318Z-bda5",
+      "final_pt": "runs/nmcnr-v2v3v4e5a-12800-trainval-torch/regressor/ha-C12k-86db3fda-s17-20261125T183318Z-bda5/checkpoints/final.pt",
+      "final_pt_sha256": "776c35b6a8a241ecfac0495c123bd8e92a4017f5ee45addfef74630d23d44e8a",
+      "final_val_loss_logged": 0.0006279415697572964
+    },
+    {
+      "seed": 29,
+      "run_id": "ha-C12k-86db3fda-s29-20261125T201940Z-f3d2",
+      "final_pt": "runs/nmcnr-v2v3v4e5a-12800-trainval-torch/regressor/ha-C12k-86db3fda-s29-20261125T201940Z-f3d2/checkpoints/final.pt",
+      "final_pt_sha256": "dc45b0245db9b7c05bd16fb1d1cdebe233df527c01d3b8c276b692175bc817a7",
+      "final_val_loss_logged": 0.0013926077910622454
+    },
+    {
+      "seed": 43,
+      "run_id": "ha-C12k-86db3fda-s43-20261125T215941Z-9d78",
+      "final_pt": "runs/nmcnr-v2v3v4e5a-12800-trainval-torch/regressor/ha-C12k-86db3fda-s43-20261125T215941Z-9d78/checkpoints/final.pt",
+      "final_pt_sha256": "1061f3c058c2f3235a3409efc3b38978f3aabf8851617dde828ca83a290ba869",
+      "final_val_loss_logged": 0.0006311541092840978
+    }
+  ],
+  "checks": {
+    "members_reproduce_logged_val_loss": true,
+    "ensemble_equals_member_mean_atol": 1e-12,
+    "val_ugbw_p99_by_pm_matches_diagnosis_bins": 7
+  },
+  "val_metrics": "runs/nmcnr-v2v3v4e5a-12800-trainval-torch/final/regressor_val_metrics.json",
+  "val_mse_std_total": 0.0006976190840860861,
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.3.5",
+    "torch": "2.15.0+cpu",
+    "torch_threads": 16,
+    "cuda_available": false
+  }
+}

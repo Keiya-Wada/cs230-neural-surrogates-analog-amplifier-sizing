@@ -1,0 +1,18 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.spice text eol=lf
+*.npz binary
+*.pdf binary
+
+# Stock-sizing pilot CSVs: keep the committed CRLF bytes, which their recorded hashes cover.
+experiments/2026-11-27-topology-stock-pilot/dense-check.csv -text
+experiments/2026-11-27-topology-stock-pilot/holdout-predictions.csv -text
+experiments/2026-11-27-topology-stock-pilot/holdout-summary.csv -text
+experiments/2026-11-27-topology-stock-pilot/input-manifest.csv -text
+experiments/2026-11-27-topology-stock-pilot/raw-grid-40.csv -text
+experiments/2026-11-27-topology-stock-pilot/results.csv -text
+experiments/2026-11-27-topology-stock-pilot/topology-features.csv -text
